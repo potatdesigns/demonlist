@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:15:12.543Z",
+  "generatedAt": "2026-11-29T00:53:54.590Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -326673,6 +326673,11 @@
         "date": "2026-11-23",
         "position": 772,
         "reason": "Moved down — Lunacide was placed at #742"
+      },
+      {
+        "date": "2026-11-28",
+        "position": 773,
+        "reason": "Moved down — Limerence was placed at #755"
       }
     ],
     "01e17fa2-f8e4-4639-b2db-3bac3101846a": [
@@ -369236,6 +369241,16 @@
         "date": "2026-11-23",
         "position": 1392,
         "reason": "Moved down — Lunacide was placed at #742"
+      },
+      {
+        "date": "2026-11-28",
+        "position": 1393,
+        "reason": "Moved down — Dance Of All Demons was placed at #1045"
+      },
+      {
+        "date": "2026-11-28",
+        "position": 1394,
+        "reason": "Moved down — Limerence was placed at #755"
       }
     ],
     "2b21bef2-3eba-489c-bac2-59ff8d74f0e1": [
@@ -427707,6 +427722,7 @@
       "7bb81cba-90e5-4b77-80af-538a762f3240",
       "e3e83096-3296-4b5b-ad3e-cf14d1efb4ff",
       "cdba2ba4-d07e-44bf-bc85-d169bb6afe0e",
+      "010d04fe-acb2-49e2-8ecb-35654433b500",
       "a6aa20db-7802-4695-8f5a-75e11f38c2c3",
       "db045ce3-d156-4777-96cc-d1a6689625d1",
       "80c290e6-e3f0-4b3f-98d4-64022647be2a",
@@ -427997,6 +428013,7 @@
       "cb0844f9-cff2-4d52-9a75-29435b72a7eb",
       "42ce4618-6f9a-48d6-b198-d61d5522db8e",
       "da4dc2bb-6d76-40df-8c48-8c49f304e14c",
+      "3be678bf-a1cd-4269-89f3-8518678ede1e",
       "979cbbab-569b-4b3b-8f1d-298a6356fc31",
       "64141484-064b-4e24-8faf-6171d9e6f809",
       "30b73d22-a4f2-40ce-88f6-49285c6c0444",
@@ -428491,6 +428508,7 @@
       "aa784d2f-cbf2-445c-8c2d-de7cee237fc7",
       "31bd60ca-2fe7-4ce8-9ca8-d0d0f0e9db57",
       "1e5de489-307d-48cb-a842-2421a14bfb9c",
+      "d3a66a03-aca7-4402-b5a7-70b7cafbb4d5",
       "a86c295f-1209-4354-8618-18d643704a74",
       "65c96da2-0179-49b3-836b-ab115885bd0d",
       "6cfbbd3e-ad13-435b-8c2e-090889b2e64a",
@@ -428549,6 +428567,7 @@
       "edeceaa0-5044-49c6-ae4b-2467201643cf",
       "5829b4d3-07b8-4cdb-9f88-5681624e9441",
       "54b04e75-8eed-4e8e-9eab-84e625ea515c",
+      "56ac8281-de5a-40de-8f8a-e7a401d00415",
       "a029ec62-dfd2-4f04-9521-bc8f2fa8d1b4",
       "84b58614-9743-4ad8-bff8-8a2f49a645df",
       "bf13d405-5786-430e-82db-831ec802fb09",
@@ -430775,8 +430794,13 @@
       "5095bed6-806c-4963-9b0d-d120e9a0e7f4": "Amok",
       "ca7ed15f-97a3-4650-bf4a-66c0e4558509": "tunnel rat",
       "7b027458-cf0a-4f52-8bec-2dc03ab3b2f7": "Bisharp Minor",
-      "74b0d351-3c2c-401b-968b-55ab157382a5": "Hyper Ascend"
+      "74b0d351-3c2c-401b-968b-55ab157382a5": "Hyper Ascend",
+      "56ac8281-de5a-40de-8f8a-e7a401d00415": "Dragonlocked",
+      "6025837e-1fea-47d6-9041-93d8c8c11c86": "Pharmacodynamix",
+      "f838b890-09c6-47a2-ab08-1383251b483a": "castle crashers",
+      "bd8bbff0-8f97-4b3c-ad58-4c0285d29cc7": "Caesar Cipher",
+      "7b4caea0-4e4f-49ed-8a4e-ad677eefab40": "Shatterblue"
     },
-    "lastEventFingerprint": "2026-11-28T15:33:56.271119Z|c9062aa5-2ee5-4957-802e-fddfbd4f1182|{\"Lowered\":{\"new_position\":240,\"old_position\":213}}"
+    "lastEventFingerprint": "2026-11-28T23:26:41.549007Z|7b4caea0-4e4f-49ed-8a4e-ad677eefab40|\"Pending\""
   }
 }
