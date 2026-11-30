@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:53:55.268Z",
+  "generatedAt": "2026-11-30T16:22:16.616Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -765,19 +765,9 @@
           "global_name": "Radical."
         },
         {
-          "id": "36b41fab-3de1-4255-b534-58f6a0e26a59",
-          "username": "plolek",
-          "global_name": "PLoLek"
-        },
-        {
           "id": "36effe11-c490-41ea-80e6-d3d198f5ccb1",
           "username": "7697b4161",
           "global_name": "Zenn"
-        },
-        {
-          "id": "37106d3c-7e0f-4791-8c5f-4e8d9a0c0dea",
-          "username": "dubbyball",
-          "global_name": "DubbyBall"
         },
         {
           "id": "37b3d526-3692-4ee3-b469-526537785330",
@@ -1208,6 +1198,16 @@
           "id": "fd7da55d-ae36-4700-b2aa-699bf8d06da7",
           "username": "43b6ccb3a",
           "global_name": "Lris"
+        },
+        {
+          "id": "37106d3c-7e0f-4791-8c5f-4e8d9a0c0dea",
+          "username": "dubbyball",
+          "global_name": "DubbyBall"
+        },
+        {
+          "id": "36b41fab-3de1-4255-b534-58f6a0e26a59",
+          "username": "plolek",
+          "global_name": "PLoLek"
         }
       ]
     },
