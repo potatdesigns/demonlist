@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:27:42.353Z",
+  "generatedAt": "2026-11-30T02:54:50.182Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -934,6 +934,16 @@
         "date": "2026-10-18",
         "position": 17,
         "reason": "Moved down — Artemis 13 was placed at #2"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 18,
+        "reason": "Moved down — KILLSTEALER was raised to #17"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 19,
+        "reason": "Moved down — Subsuming Vortex was raised to #18"
       }
     ],
     "007000f3-c6b4-440a-a4b3-af7e86e132e9": [
@@ -406200,6 +406210,16 @@
         "date": "2026-10-18",
         "position": 20,
         "reason": "Moved down — Artemis 13 was placed at #2"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 21,
+        "reason": "Moved down — KILLSTEALER was raised to #17"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 22,
+        "reason": "Moved down — Subsuming Vortex was raised to #18"
       }
     ],
     "7236da3d-a27b-4a7d-b3ac-aa2a6aff1119": [
@@ -418182,6 +418202,11 @@
         "date": "2026-10-18",
         "position": 22,
         "reason": "Moved down — Artemis 13 was placed at #2"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 18,
+        "reason": "Raised from #22 to #18"
       }
     ],
     "5dd207e6-8773-471c-a153-4fae56250ad4": [
@@ -423774,6 +423799,21 @@
         "date": "2026-10-18",
         "position": 19,
         "reason": "Moved down — Artemis 13 was placed at #2"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 20,
+        "reason": "Moved down — KILLSTEALER was raised to #17"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 21,
+        "reason": "Moved down — Subsuming Vortex was raised to #18"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 20,
+        "reason": "Swapped with Ultra Paracosm — moved from #21 to #20"
       }
     ],
     "68f7dca1-2735-431b-84f5-5fe940e27da8": [
@@ -425398,6 +425438,11 @@
         "date": "2026-10-18",
         "position": 21,
         "reason": "Moved down — Artemis 13 was placed at #2"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 17,
+        "reason": "Raised from #21 to #17"
       }
     ],
     "68de8323-1894-46b9-9d39-cda105d81155": [
@@ -425864,6 +425909,21 @@
         "date": "2026-10-18",
         "position": 18,
         "reason": "Moved down — Artemis 13 was placed at #2"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 19,
+        "reason": "Moved down — KILLSTEALER was raised to #17"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 20,
+        "reason": "Moved down — Subsuming Vortex was raised to #18"
+      },
+      {
+        "date": "2026-11-29",
+        "position": 21,
+        "reason": "Swapped with Penumbral — moved from #20 to #21"
       }
     ],
     "51200df7-7a51-455c-b2c8-25cc6f6f0114": [
@@ -426984,12 +427044,12 @@
       "b986f5e6-2368-40df-9082-060d509d14f1",
       "458bbbdb-a121-4a8f-a7a4-5ea68be04484",
       "7b90f819-624d-461a-9987-f1b6a0a54ef2",
-      "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
-      "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
-      "9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c",
-      "45036980-77db-4bb5-9720-59ef3001a12e",
       "7274331e-37b4-4e90-8711-dec7a5d0f00f",
       "596c8672-afa6-43c3-83f2-2078756a0554",
+      "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
+      "9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c",
+      "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
+      "45036980-77db-4bb5-9720-59ef3001a12e",
       "298bb7f4-38e4-4376-b8b6-8659cf2d2c00",
       "9d96d090-5022-4cde-801d-72e03e0b1a1b",
       "dbafbb7d-f925-406c-95e1-7298733def71",
@@ -430804,6 +430864,6 @@
       "01dfd479-3428-42b2-b624-1efc5ebb4fa3": "Sludge",
       "b0a2ff7f-116e-43ce-afe4-3451f560275d": "IJX"
     },
-    "lastEventFingerprint": "2026-11-29T20:14:40.846756Z|c1c6ad7f-8514-4b7d-8246-59a9a017b50b|{\"Raised\":{\"new_position\":1580,\"old_position\":1613}}"
+    "lastEventFingerprint": "2026-11-29T23:59:28.721896Z|9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c|{\"Swapped\":{\"upper_position\":20,\"upper_level\":{\"id\":\"9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c\",\"name\":\"Penumbral\",\"level_id\":134942736,\"two_player\":false},\"other_level\":{\"id\":\"4736d3e3-6166-44eb-941d-d94a5f2d6cc4\",\"name\":\"Ultra Paracosm\",\"level_id\":138704906,\"two_player\":false}}}"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:27:42.114Z",
+  "generatedAt": "2026-11-30T02:54:49.945Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -2110,234 +2110,11 @@
       "creators": []
     },
     {
-      "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
-      "name": "Silent clubstep",
-      "position": 17,
-      "publisher_id": "6d399cd6-916c-4b49-9dc9-14d1235e548d",
-      "points": 4194,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 4125776,
-      "two_player": false,
-      "tags": [
-        "1.8",
-        "Long",
-        "Timings",
-        "Chokepoints",
-        "Unbalanced",
-        "Mirror",
-        "Cube",
-        "Ship"
-      ],
-      "description": "One of the most legendary and recognizable levels in Geometry Dash. Formerly impossible and was initially hack-verified by Sailent in 1.8. Houses the \"8 Jumps of Hell\" and the infamous 6% ship part, among other classic sections.",
-      "song": -14,
-      "edel_enjoyment": 32.15,
-      "is_edel_pending": false,
-      "gddl_tier": 39,
-      "nlw_tier": null,
-      "publisher": {
-        "id": "6d399cd6-916c-4b49-9dc9-14d1235e548d",
-        "username": "bbaa0aa3a",
-        "global_name": "TheRealSailent"
-      },
-      "verifications": [
-        {
-          "id": "3c653428-f53b-4815-8b7b-d783ec88dfdf",
-          "submitted_by": {
-            "id": "ef70493c-1712-4897-8ccf-1db1660bbe46",
-            "username": "1a575965a",
-            "global_name": "paqoe"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=GR4OMkS3SN8",
-          "hide_video": false,
-          "achieved_at": "2022-07-17T23:15:11Z",
-          "created_at": "2022-10-25T16:03:01Z",
-          "updated_at": "2022-10-25T16:03:01Z"
-        }
-      ],
-      "creators": []
-    },
-    {
-      "id": "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
-      "name": "Ultra Paracosm",
-      "position": 18,
-      "publisher_id": "c0a81a47-ef0f-46a4-9c1e-c8eda0412dc9",
-      "points": 4154,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 138704906,
-      "two_player": false,
-      "tags": [
-        "2.2",
-        "Long",
-        "Circles",
-        "Timings",
-        "Chokepoints",
-        "Unbalanced",
-        "High CPS",
-        "Nerve Control",
-        "Wave"
-      ],
-      "description": "Superbuffed remake of Hyper Paracosm, created by declanlc and Renn241. Notably extremely first half heavy, with most of the difficulty concentrated in the first wave parts. Sadly not the easy demon",
-      "song": 469490,
-      "edel_enjoyment": 75.28571429,
-      "is_edel_pending": false,
-      "gddl_tier": 39,
-      "nlw_tier": null,
-      "publisher": {
-        "id": "c0a81a47-ef0f-46a4-9c1e-c8eda0412dc9",
-        "username": "declan_lc",
-        "global_name": "declanlc"
-      },
-      "verifications": [
-        {
-          "id": "58f252ad-e669-4548-8a78-126c158987c0",
-          "submitted_by": {
-            "id": "139b7c0a-4004-43dd-999e-0d7abe928a47",
-            "username": "wity26",
-            "global_name": "Wity"
-          },
-          "mobile": false,
-          "video_url": "https://youtu.be/4V24spYQWuE?si=n4Fq0ruT3bSFK4M8",
-          "hide_video": false,
-          "achieved_at": "2026-04-21T12:44:04Z",
-          "created_at": "2026-08-05T22:21:43.526086Z",
-          "updated_at": "2026-08-05T22:21:43.526086Z"
-        }
-      ],
-      "creators": [
-        {
-          "id": "b03cf94a-6c18-4bc2-83bf-e912f0535b17",
-          "username": "f7183736b",
-          "global_name": "Renn241"
-        },
-        {
-          "id": "c0a81a47-ef0f-46a4-9c1e-c8eda0412dc9",
-          "username": "declan_lc",
-          "global_name": "declanlc"
-        }
-      ]
-    },
-    {
-      "id": "9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c",
-      "name": "Penumbral",
-      "position": 19,
-      "publisher_id": "37c3bea0-827e-4d08-b8ae-93a5a4cbe746",
-      "points": 4115,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 134942736,
-      "two_player": false,
-      "tags": [
-        "2.2",
-        "Long",
-        "Timings",
-        "Ship",
-        "Wave"
-      ],
-      "description": "Currently the second-hardest CherryTeam level on the list, featuring an intense, flashy monochromatic palette and brutal ship and wave chokepoints. The first extreme demon to use xStep as its song.",
-      "song": -9,
-      "edel_enjoyment": 80.71428571,
-      "is_edel_pending": false,
-      "gddl_tier": 39,
-      "nlw_tier": null,
-      "publisher": {
-        "id": "37c3bea0-827e-4d08-b8ae-93a5a4cbe746",
-        "username": "0993c47a5",
-        "global_name": "cherryteam"
-      },
-      "verifications": [
-        {
-          "id": "4a256924-046a-4d76-af76-c5390b8f0193",
-          "submitted_by": {
-            "id": "fd9820de-205a-4877-ab04-d837efc63cef",
-            "username": "cf15be364",
-            "global_name": "w3rty"
-          },
-          "mobile": false,
-          "video_url": "https://youtu.be/nVHPFf13M-I?si=zNulBrekPbU0q6aA",
-          "hide_video": false,
-          "achieved_at": "2026-03-05T13:42:22Z",
-          "created_at": "2026-04-29T22:14:33.838657Z",
-          "updated_at": "2026-04-29T22:14:33.838657Z"
-        }
-      ],
-      "creators": [
-        {
-          "id": "71b61dff-9954-40a8-83c9-832d3db240e2",
-          "username": "realkalih",
-          "global_name": "Hexy"
-        },
-        {
-          "id": "97eece3d-a247-4b1c-82e2-52ce423e3802",
-          "username": "aa17e3d22",
-          "global_name": "_ego11"
-        },
-        {
-          "id": "eec2160a-6e49-454f-9aa9-a77fa4f931ca",
-          "username": "9b187e7f0",
-          "global_name": "nxhtrise"
-        }
-      ]
-    },
-    {
-      "id": "45036980-77db-4bb5-9720-59ef3001a12e",
-      "name": "andromeda",
-      "position": 20,
-      "publisher_id": "b379f08f-f08a-4562-8a7f-53237d4eb6fd",
-      "points": 4076,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 114283297,
-      "two_player": false,
-      "tags": [
-        "2.2",
-        "Long",
-        "NONG",
-        "Fast-Paced",
-        "Timings",
-        "Chokepoints",
-        "Unbalanced",
-        "Learny",
-        "High CPS",
-        "Wave"
-      ],
-      "description": "Relatively unknown considering its difficulty. Pink and purple space themed level with incredibly high-CPS gameplay and flashy visuals. Took over a year to be completed.",
-      "song": null,
-      "edel_enjoyment": 72.6875,
-      "is_edel_pending": false,
-      "gddl_tier": 39,
-      "nlw_tier": null,
-      "publisher": {
-        "id": "b379f08f-f08a-4562-8a7f-53237d4eb6fd",
-        "username": "7017c8ee9",
-        "global_name": "Insxne97"
-      },
-      "verifications": [
-        {
-          "id": "997b4b63-5a36-455c-9899-0863e44eea91",
-          "submitted_by": {
-            "id": "76723fe8-0c98-43a6-b4db-95f8383c2a3b",
-            "username": "taiago_",
-            "global_name": "taiago"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=mk3TDemdkC0",
-          "hide_video": false,
-          "achieved_at": "2025-01-19T13:02:04Z",
-          "created_at": "2025-03-13T19:33:30Z",
-          "updated_at": "2025-03-13T19:33:30Z"
-        }
-      ],
-      "creators": []
-    },
-    {
       "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
       "name": "KILLSTEALER",
-      "position": 21,
+      "position": 17,
       "publisher_id": "dd6585cb-1733-4872-85e0-dd9ca8fb4392",
-      "points": 4039,
+      "points": 4194,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 138781722,
@@ -2553,9 +2330,9 @@
     {
       "id": "596c8672-afa6-43c3-83f2-2078756a0554",
       "name": "Subsuming Vortex",
-      "position": 22,
+      "position": 18,
       "publisher_id": "93553653-af79-456e-ba66-abc82becd2e5",
-      "points": 4002,
+      "points": 4154,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 127997391,
@@ -2606,6 +2383,229 @@
           "global_name": "Renn241"
         }
       ]
+    },
+    {
+      "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
+      "name": "Silent clubstep",
+      "position": 19,
+      "publisher_id": "6d399cd6-916c-4b49-9dc9-14d1235e548d",
+      "points": 4115,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 4125776,
+      "two_player": false,
+      "tags": [
+        "1.8",
+        "Long",
+        "Timings",
+        "Chokepoints",
+        "Unbalanced",
+        "Mirror",
+        "Cube",
+        "Ship"
+      ],
+      "description": "One of the most legendary and recognizable levels in Geometry Dash. Formerly impossible and was initially hack-verified by Sailent in 1.8. Houses the \"8 Jumps of Hell\" and the infamous 6% ship part, among other classic sections.",
+      "song": -14,
+      "edel_enjoyment": 32.15,
+      "is_edel_pending": false,
+      "gddl_tier": 39,
+      "nlw_tier": null,
+      "publisher": {
+        "id": "6d399cd6-916c-4b49-9dc9-14d1235e548d",
+        "username": "bbaa0aa3a",
+        "global_name": "TheRealSailent"
+      },
+      "verifications": [
+        {
+          "id": "3c653428-f53b-4815-8b7b-d783ec88dfdf",
+          "submitted_by": {
+            "id": "ef70493c-1712-4897-8ccf-1db1660bbe46",
+            "username": "1a575965a",
+            "global_name": "paqoe"
+          },
+          "mobile": false,
+          "video_url": "https://www.youtube.com/watch?v=GR4OMkS3SN8",
+          "hide_video": false,
+          "achieved_at": "2022-07-17T23:15:11Z",
+          "created_at": "2022-10-25T16:03:01Z",
+          "updated_at": "2022-10-25T16:03:01Z"
+        }
+      ],
+      "creators": []
+    },
+    {
+      "id": "9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c",
+      "name": "Penumbral",
+      "position": 20,
+      "publisher_id": "37c3bea0-827e-4d08-b8ae-93a5a4cbe746",
+      "points": 4076,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 134942736,
+      "two_player": false,
+      "tags": [
+        "2.2",
+        "Long",
+        "Timings",
+        "Ship",
+        "Wave"
+      ],
+      "description": "Currently the second-hardest CherryTeam level on the list, featuring an intense, flashy monochromatic palette and brutal ship and wave chokepoints. The first extreme demon to use xStep as its song.",
+      "song": -9,
+      "edel_enjoyment": 80.71428571,
+      "is_edel_pending": false,
+      "gddl_tier": 39,
+      "nlw_tier": null,
+      "publisher": {
+        "id": "37c3bea0-827e-4d08-b8ae-93a5a4cbe746",
+        "username": "0993c47a5",
+        "global_name": "cherryteam"
+      },
+      "verifications": [
+        {
+          "id": "4a256924-046a-4d76-af76-c5390b8f0193",
+          "submitted_by": {
+            "id": "fd9820de-205a-4877-ab04-d837efc63cef",
+            "username": "cf15be364",
+            "global_name": "w3rty"
+          },
+          "mobile": false,
+          "video_url": "https://youtu.be/nVHPFf13M-I?si=zNulBrekPbU0q6aA",
+          "hide_video": false,
+          "achieved_at": "2026-03-05T13:42:22Z",
+          "created_at": "2026-04-29T22:14:33.838657Z",
+          "updated_at": "2026-04-29T22:14:33.838657Z"
+        }
+      ],
+      "creators": [
+        {
+          "id": "71b61dff-9954-40a8-83c9-832d3db240e2",
+          "username": "realkalih",
+          "global_name": "Hexy"
+        },
+        {
+          "id": "97eece3d-a247-4b1c-82e2-52ce423e3802",
+          "username": "aa17e3d22",
+          "global_name": "_ego11"
+        },
+        {
+          "id": "eec2160a-6e49-454f-9aa9-a77fa4f931ca",
+          "username": "9b187e7f0",
+          "global_name": "nxhtrise"
+        }
+      ]
+    },
+    {
+      "id": "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
+      "name": "Ultra Paracosm",
+      "position": 21,
+      "publisher_id": "c0a81a47-ef0f-46a4-9c1e-c8eda0412dc9",
+      "points": 4039,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 138704906,
+      "two_player": false,
+      "tags": [
+        "2.2",
+        "Long",
+        "Circles",
+        "Timings",
+        "Chokepoints",
+        "Unbalanced",
+        "High CPS",
+        "Nerve Control",
+        "Wave"
+      ],
+      "description": "Superbuffed remake of Hyper Paracosm, created by declanlc and Renn241. Notably extremely first half heavy, with most of the difficulty concentrated in the first wave parts. Sadly not the easy demon",
+      "song": 469490,
+      "edel_enjoyment": 75.28571429,
+      "is_edel_pending": false,
+      "gddl_tier": 39,
+      "nlw_tier": null,
+      "publisher": {
+        "id": "c0a81a47-ef0f-46a4-9c1e-c8eda0412dc9",
+        "username": "declan_lc",
+        "global_name": "declanlc"
+      },
+      "verifications": [
+        {
+          "id": "58f252ad-e669-4548-8a78-126c158987c0",
+          "submitted_by": {
+            "id": "139b7c0a-4004-43dd-999e-0d7abe928a47",
+            "username": "wity26",
+            "global_name": "Wity"
+          },
+          "mobile": false,
+          "video_url": "https://youtu.be/4V24spYQWuE?si=n4Fq0ruT3bSFK4M8",
+          "hide_video": false,
+          "achieved_at": "2026-04-21T12:44:04Z",
+          "created_at": "2026-08-05T22:21:43.526086Z",
+          "updated_at": "2026-08-05T22:21:43.526086Z"
+        }
+      ],
+      "creators": [
+        {
+          "id": "b03cf94a-6c18-4bc2-83bf-e912f0535b17",
+          "username": "f7183736b",
+          "global_name": "Renn241"
+        },
+        {
+          "id": "c0a81a47-ef0f-46a4-9c1e-c8eda0412dc9",
+          "username": "declan_lc",
+          "global_name": "declanlc"
+        }
+      ]
+    },
+    {
+      "id": "45036980-77db-4bb5-9720-59ef3001a12e",
+      "name": "andromeda",
+      "position": 22,
+      "publisher_id": "b379f08f-f08a-4562-8a7f-53237d4eb6fd",
+      "points": 4002,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 114283297,
+      "two_player": false,
+      "tags": [
+        "2.2",
+        "Long",
+        "NONG",
+        "Fast-Paced",
+        "Timings",
+        "Chokepoints",
+        "Unbalanced",
+        "Learny",
+        "High CPS",
+        "Wave"
+      ],
+      "description": "Relatively unknown considering its difficulty. Pink and purple space themed level with incredibly high-CPS gameplay and flashy visuals. Took over a year to be completed.",
+      "song": null,
+      "edel_enjoyment": 72.6875,
+      "is_edel_pending": false,
+      "gddl_tier": 39,
+      "nlw_tier": null,
+      "publisher": {
+        "id": "b379f08f-f08a-4562-8a7f-53237d4eb6fd",
+        "username": "7017c8ee9",
+        "global_name": "Insxne97"
+      },
+      "verifications": [
+        {
+          "id": "997b4b63-5a36-455c-9899-0863e44eea91",
+          "submitted_by": {
+            "id": "76723fe8-0c98-43a6-b4db-95f8383c2a3b",
+            "username": "taiago_",
+            "global_name": "taiago"
+          },
+          "mobile": false,
+          "video_url": "https://www.youtube.com/watch?v=mk3TDemdkC0",
+          "hide_video": false,
+          "achieved_at": "2025-01-19T13:02:04Z",
+          "created_at": "2025-03-13T19:33:30Z",
+          "updated_at": "2025-03-13T19:33:30Z"
+        }
+      ],
+      "creators": []
     },
     {
       "id": "298bb7f4-38e4-4376-b8b6-8659cf2d2c00",
@@ -10311,11 +10311,6 @@
           "global_name": "Stilluetto"
         },
         {
-          "id": "313e2378-43ee-4f5e-a1c5-e264b233591e",
-          "username": "minishoey",
-          "global_name": "MiniShoey"
-        },
-        {
           "id": "37b3d526-3692-4ee3-b469-526537785330",
           "username": "xsolarion",
           "global_name": "solarion"
@@ -10441,11 +10436,6 @@
           "global_name": "VamP"
         },
         {
-          "id": "71913106-dba1-475a-97a9-f0029482ef59",
-          "username": "tunaxgd",
-          "global_name": "Tunax"
-        },
-        {
           "id": "76156283-b5c5-45e7-b008-080067e80cf5",
           "username": "74fb2a427",
           "global_name": "JHdash77"
@@ -10506,11 +10496,6 @@
           "global_name": "Kaza"
         },
         {
-          "id": "96f38ab5-c1f3-4346-acc6-9cf7fa6d6e18",
-          "username": "mc.crisp",
-          "global_name": "Crispy"
-        },
-        {
           "id": "9a55bf05-427d-411e-bcd7-75e2c34269d9",
           "username": "c922ec363",
           "global_name": "Remy"
@@ -10559,6 +10544,11 @@
           "id": "b3a8d110-d1c3-4bd1-b803-18fb8719231a",
           "username": "flufflebag",
           "global_name": "Zeronium"
+        },
+        {
+          "id": "313e2378-43ee-4f5e-a1c5-e264b233591e",
+          "username": "minishoey",
+          "global_name": "MiniShoey"
         },
         {
           "id": "ba868ce7-d23b-43d5-8a15-64623770ab36",
@@ -10671,11 +10661,6 @@
           "global_name": "diamond"
         },
         {
-          "id": "ec62c885-31be-4e68-a66a-d016a7fe7b4c",
-          "username": "dorvict",
-          "global_name": "dorvict"
-        },
-        {
           "id": "ef055506-aacb-4e3e-a75a-4ab3b592cbba",
           "username": "4ad3ffa2b",
           "global_name": "rose;"
@@ -10704,6 +10689,21 @@
           "id": "fb0a184e-77c6-492b-abce-b91f531b7343",
           "username": "997a90b54",
           "global_name": "Laniakea"
+        },
+        {
+          "id": "71913106-dba1-475a-97a9-f0029482ef59",
+          "username": "tunaxgd",
+          "global_name": "Tunax"
+        },
+        {
+          "id": "96f38ab5-c1f3-4346-acc6-9cf7fa6d6e18",
+          "username": "mc.crisp",
+          "global_name": "Crispy"
+        },
+        {
+          "id": "ec62c885-31be-4e68-a66a-d016a7fe7b4c",
+          "username": "dorvict",
+          "global_name": "dorvict"
         }
       ]
     },
@@ -12857,7 +12857,7 @@
       ],
       "description": null,
       "song": 1561028,
-      "edel_enjoyment": 20,
+      "edel_enjoyment": 37.5,
       "is_edel_pending": true,
       "gddl_tier": null,
       "nlw_tier": null,
