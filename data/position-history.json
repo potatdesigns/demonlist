@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:22:16.878Z",
+  "generatedAt": "2026-12-01T22:29:42.133Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -369601,6 +369601,11 @@
         "date": "2026-11-30",
         "position": 1397,
         "reason": "Moved down — The Moon was placed at #491"
+      },
+      {
+        "date": "2026-12-01",
+        "position": 1398,
+        "reason": "Moved down — SOAP was placed at #1272"
       }
     ],
     "2b21bef2-3eba-489c-bac2-59ff8d74f0e1": [
@@ -394598,6 +394603,11 @@
         "date": "2026-11-21",
         "position": 58,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-01",
+        "position": 59,
+        "reason": "Moved down — NervHell was raised to #58"
       }
     ],
     "9c12bb17-9512-4771-b6e9-9e51c819ed01": [
@@ -422628,6 +422638,11 @@
         "date": "2026-11-21",
         "position": 60,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-01",
+        "position": 61,
+        "reason": "Moved down — NervHell was raised to #58"
       }
     ],
     "ae0be266-2806-4af8-9cb1-d962a8a83010": [
@@ -423265,6 +423280,11 @@
         "date": "2026-11-21",
         "position": 61,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-01",
+        "position": 62,
+        "reason": "Moved down — NervHell was raised to #58"
       }
     ],
     "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47": [
@@ -426326,6 +426346,11 @@
         "date": "2026-11-21",
         "position": 62,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-01",
+        "position": 58,
+        "reason": "Raised from #62 to #58"
       }
     ],
     "7dd584da-369a-4bb8-86d3-68312926c102": [
@@ -426913,6 +426938,11 @@
         "date": "2026-11-21",
         "position": 59,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-01",
+        "position": 60,
+        "reason": "Moved down — NervHell was raised to #58"
       }
     ],
     "5a7db296-3286-4056-8ed6-5dd92658125f": [
@@ -427425,11 +427455,11 @@
       "213ff25e-eac6-47fb-baee-6180b436ec8d",
       "f79695b9-ddb2-46ab-bef6-a231917db6d5",
       "01746dbe-64c3-486a-ba55-e2008bedaed1",
+      "51200df7-7a51-455c-b2c8-25cc6f6f0114",
       "72bf2c18-1299-408b-bca2-3da986956632",
       "db14f08e-b813-475f-8518-6cdcd7db20b9",
       "210ae17a-e6bf-4851-91be-85501194dbf3",
       "56d52163-e3e2-4357-9843-29002b100e07",
-      "51200df7-7a51-455c-b2c8-25cc6f6f0114",
       "c40aeba7-841e-47e8-8c05-9e02dddedb83",
       "68f7dca1-2735-431b-84f5-5fe940e27da8",
       "c586d155-f78c-43f6-933c-3c11c4aa6600",
@@ -428639,6 +428669,7 @@
       "d68412da-bf66-412b-b881-641c02a16df2",
       "df91fec0-8e56-4494-b130-44bca40da1af",
       "1e1e1954-d8ae-43c5-8acc-2287b98a8ecc",
+      "1cf7e679-4c25-479b-9a8f-c45e5c5048bf",
       "11bf2cb1-e0d5-4c95-8205-7f55122163ae",
       "00623d40-aa57-4a71-9bd0-8f17b31b8e3b",
       "33c56922-a5da-4041-9139-6b07a6e0de4c",
@@ -431206,8 +431237,10 @@
       "7b4caea0-4e4f-49ed-8a4e-ad677eefab40": "Shatterblue",
       "d16ebc6f-e0ad-48fd-9a8b-3778d630822d": "Frrrostbite",
       "01dfd479-3428-42b2-b624-1efc5ebb4fa3": "Sludge",
-      "b0a2ff7f-116e-43ce-afe4-3451f560275d": "IJX"
+      "b0a2ff7f-116e-43ce-afe4-3451f560275d": "IJX",
+      "488d1d33-47df-4e76-af49-915eccc315fa": "Forever Fantasy",
+      "8366ee71-16fc-4508-b80b-5dd9f97890e1": "Funky Bober"
     },
-    "lastEventFingerprint": "2026-11-30T05:52:05.550790Z|47a24320-764d-484b-951b-4f9ab91f1b52|{\"Raised\":{\"new_position\":1138,\"old_position\":1271}}"
+    "lastEventFingerprint": "2026-12-01T22:19:06.543359Z|1cf7e679-4c25-479b-9a8f-c45e5c5048bf|{\"Placed\":{\"new_position\":1272,\"status\":\"MainList\"}}"
   }
 }
