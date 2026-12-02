@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:08:10.046Z",
+  "generatedAt": "2026-12-02T17:49:14.302Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -457,7 +457,7 @@
       "name": "Amethyst",
       "position": 5,
       "publisher_id": "6d9d44c3-4058-4ac0-94c6-41ce57f8f655",
-      "points": 4764,
+      "points": 4765,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 119550490,
@@ -765,19 +765,9 @@
           "global_name": "Radical."
         },
         {
-          "id": "36b41fab-3de1-4255-b534-58f6a0e26a59",
-          "username": "plolek",
-          "global_name": "PLoLek"
-        },
-        {
           "id": "36effe11-c490-41ea-80e6-d3d198f5ccb1",
           "username": "7697b4161",
           "global_name": "Zenn"
-        },
-        {
-          "id": "37106d3c-7e0f-4791-8c5f-4e8d9a0c0dea",
-          "username": "dubbyball",
-          "global_name": "DubbyBall"
         },
         {
           "id": "37b3d526-3692-4ee3-b469-526537785330",
@@ -1208,6 +1198,16 @@
           "id": "fd7da55d-ae36-4700-b2aa-699bf8d06da7",
           "username": "43b6ccb3a",
           "global_name": "Lris"
+        },
+        {
+          "id": "37106d3c-7e0f-4791-8c5f-4e8d9a0c0dea",
+          "username": "dubbyball",
+          "global_name": "DubbyBall"
+        },
+        {
+          "id": "36b41fab-3de1-4255-b534-58f6a0e26a59",
+          "username": "plolek",
+          "global_name": "PLoLek"
         }
       ]
     },
@@ -1751,7 +1751,7 @@
       "name": "BOOBAWAMBA",
       "position": 13,
       "publisher_id": "9256cd1d-a5df-449e-a0fe-84d44536c25e",
-      "points": 4366,
+      "points": 4367,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 110816181,
@@ -2389,7 +2389,7 @@
       "name": "Silent clubstep",
       "position": 19,
       "publisher_id": "6d399cd6-916c-4b49-9dc9-14d1235e548d",
-      "points": 4116,
+      "points": 4117,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 4125776,
@@ -2438,7 +2438,7 @@
       "name": "Penumbral",
       "position": 20,
       "publisher_id": "37c3bea0-827e-4d08-b8ae-93a5a4cbe746",
-      "points": 4078,
+      "points": 4079,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 134942736,
@@ -3385,7 +3385,7 @@
       "name": "Abyss of Darkness",
       "position": 31,
       "publisher_id": "9dbaf984-c39a-407a-8093-f11b9ca2e86e",
-      "points": 3706,
+      "points": 3707,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 49896559,
@@ -3515,7 +3515,7 @@
       "name": "Tunnel of Despair",
       "position": 32,
       "publisher_id": "9dbaf984-c39a-407a-8093-f11b9ca2e86e",
-      "points": 3676,
+      "points": 3677,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 91351939,
@@ -3577,7 +3577,7 @@
       "name": "Kyouki",
       "position": 33,
       "publisher_id": "893da248-1b80-4581-ad27-eb8cf0b3db3b",
-      "points": 3647,
+      "points": 3648,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 86018142,
@@ -3626,7 +3626,7 @@
       "name": "Sacrifice",
       "position": 34,
       "publisher_id": "fb0a184e-77c6-492b-abce-b91f531b7343",
-      "points": 3618,
+      "points": 3619,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 141052363,
@@ -3790,7 +3790,7 @@
       "name": "Based After Based",
       "position": 35,
       "publisher_id": "9256cd1d-a5df-449e-a0fe-84d44536c25e",
-      "points": 3590,
+      "points": 3591,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 110534288,
@@ -3875,7 +3875,7 @@
       "name": "cognitohazard",
       "position": 36,
       "publisher_id": "03f93163-3147-4174-880f-b0b3e8c26ad4",
-      "points": 3562,
+      "points": 3563,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 130891319,
@@ -4025,7 +4025,7 @@
       "name": "The Lightning Rod",
       "position": 37,
       "publisher_id": "648141fe-e34a-40a8-9231-e05e773602a2",
-      "points": 3535,
+      "points": 3536,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93917076,
@@ -4075,7 +4075,7 @@
       "name": "Maniacal Chains",
       "position": 38,
       "publisher_id": "450ca74b-3df0-4f2f-a229-8ce0eda3a405",
-      "points": 3508,
+      "points": 3509,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 48991380,
@@ -4129,7 +4129,7 @@
       "name": "Slaughterhouse ",
       "position": 39,
       "publisher_id": "22c603cc-a546-4ef6-8229-e9c1fc6af6a4",
-      "points": 3482,
+      "points": 3483,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 27690100,
@@ -4216,7 +4216,7 @@
       "name": "Subterminal Point",
       "position": 40,
       "publisher_id": "11f6083f-3304-481c-865a-ee4e4d7b31f3",
-      "points": 3456,
+      "points": 3457,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113599729,
@@ -4431,7 +4431,7 @@
       "name": "Deimos (ItsHybrid)",
       "position": 43,
       "publisher_id": "aee4daad-8c6e-45a6-8174-5748cbb8d4d0",
-      "points": 3381,
+      "points": 3382,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93091893,
@@ -4621,61 +4621,11 @@
       ]
     },
     {
-      "id": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
-      "name": "CHIL",
-      "position": 44,
-      "publisher_id": "9bbc6706-d4b6-4a41-8dda-5b5ca0740763",
-      "points": 3357,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 114281093,
-      "two_player": false,
-      "tags": [
-        "2.2",
-        "Long",
-        "Clicksync",
-        "Fast-Paced",
-        "Timings",
-        "Learny",
-        "High CPS",
-        "Flow",
-        "Overall"
-      ],
-      "description": "A pure solo project which started out in early 2.2 and took over a year to verify. To fit its Camellia song, the visuals are extremely trippy with relentless camera effect usage and rapid pulses, which are especially apparent in the second half.",
-      "song": null,
-      "edel_enjoyment": 81.36363636,
-      "is_edel_pending": false,
-      "gddl_tier": 38,
-      "nlw_tier": null,
-      "publisher": {
-        "id": "9bbc6706-d4b6-4a41-8dda-5b5ca0740763",
-        "username": "mccoco1",
-        "global_name": "McCoco"
-      },
-      "verifications": [
-        {
-          "id": "e1156bf6-d6e7-4eef-9a0d-70fbeb030b4b",
-          "submitted_by": {
-            "id": "9bbc6706-d4b6-4a41-8dda-5b5ca0740763",
-            "username": "mccoco1",
-            "global_name": "McCoco"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=DROMiCc2ZRM",
-          "hide_video": false,
-          "achieved_at": "2025-08-31T13:22:11Z",
-          "created_at": "2025-12-26T17:15:48.821610Z",
-          "updated_at": "2025-12-26T17:15:48.821610Z"
-        }
-      ],
-      "creators": []
-    },
-    {
       "id": "ca07a223-dd23-437a-8aed-03a5df95f863",
       "name": "zorin",
-      "position": 45,
+      "position": 44,
       "publisher_id": "ca0f48b4-167c-4197-b563-a4e9175618da",
-      "points": 3333,
+      "points": 3358,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 134541844,
@@ -4721,9 +4671,9 @@
     {
       "id": "a7dce4c2-1503-4a62-94b5-15afaf40e0dc",
       "name": "Prismline",
-      "position": 46,
+      "position": 45,
       "publisher_id": "eed0f940-93e3-446f-a4a3-f1ae568b2c0e",
-      "points": 3310,
+      "points": 3334,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 135148907,
@@ -4824,11 +4774,61 @@
       ]
     },
     {
+      "id": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
+      "name": "CHIL",
+      "position": 46,
+      "publisher_id": "9bbc6706-d4b6-4a41-8dda-5b5ca0740763",
+      "points": 3311,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 114281093,
+      "two_player": false,
+      "tags": [
+        "2.2",
+        "Long",
+        "Clicksync",
+        "Fast-Paced",
+        "Timings",
+        "Learny",
+        "High CPS",
+        "Flow",
+        "Overall"
+      ],
+      "description": "A pure solo project which started out in early 2.2 and took over a year to verify. To fit its Camellia song, the visuals are extremely trippy with relentless camera effect usage and rapid pulses, which are especially apparent in the second half.",
+      "song": null,
+      "edel_enjoyment": 81.36363636,
+      "is_edel_pending": false,
+      "gddl_tier": 38,
+      "nlw_tier": null,
+      "publisher": {
+        "id": "9bbc6706-d4b6-4a41-8dda-5b5ca0740763",
+        "username": "mccoco1",
+        "global_name": "McCoco"
+      },
+      "verifications": [
+        {
+          "id": "e1156bf6-d6e7-4eef-9a0d-70fbeb030b4b",
+          "submitted_by": {
+            "id": "9bbc6706-d4b6-4a41-8dda-5b5ca0740763",
+            "username": "mccoco1",
+            "global_name": "McCoco"
+          },
+          "mobile": false,
+          "video_url": "https://www.youtube.com/watch?v=DROMiCc2ZRM",
+          "hide_video": false,
+          "achieved_at": "2025-08-31T13:22:11Z",
+          "created_at": "2025-12-26T17:15:48.821610Z",
+          "updated_at": "2025-12-26T17:15:48.821610Z"
+        }
+      ],
+      "creators": []
+    },
+    {
       "id": "b0f62595-314d-4648-b23e-12756382c126",
       "name": "Sakupen Circles",
       "position": 47,
       "publisher_id": "a286ea51-3df8-4d7f-af75-2c26fcf61335",
-      "points": 3287,
+      "points": 3288,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 76962930,
@@ -4922,7 +4922,7 @@
       "name": "The Salt Factory",
       "position": 48,
       "publisher_id": "80f67a7e-d8b7-4ec9-b96f-cb2fc64bba1c",
-      "points": 3264,
+      "points": 3265,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113045735,
@@ -5034,7 +5034,7 @@
       "name": "Master of Puppets",
       "position": 49,
       "publisher_id": "641c4703-3fdf-46db-85cb-e11b7fa67b26",
-      "points": 3242,
+      "points": 3243,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 136396693,
@@ -5080,6 +5080,11 @@
       ],
       "creators": [
         {
+          "id": "1a4a7ff6-3fe7-4c24-8123-8c21c0db529d",
+          "username": "taintedsloggy",
+          "global_name": "noxiom"
+        },
+        {
           "id": "0368660e-5388-4333-b840-002f2558bc7b",
           "username": "53146d6c0",
           "global_name": "DreamLightGD"
@@ -5118,11 +5123,6 @@
           "id": "12d218a6-2fbc-4a31-acab-cccff5f6e445",
           "username": "z3phlin",
           "global_name": "Zephlin"
-        },
-        {
-          "id": "1a4a7ff6-3fe7-4c24-8123-8c21c0db529d",
-          "username": "taintedsloggy",
-          "global_name": "noxiom"
         },
         {
           "id": "203fceae-7267-4a81-8d32-1659d5147454",
@@ -5335,6 +5335,11 @@
           "global_name": "Catani"
         },
         {
+          "id": "d0f07739-fe44-41db-a220-c3c52e5ed461",
+          "username": "samanthavh",
+          "global_name": "valentine"
+        },
+        {
           "id": "a03addbe-414a-4814-a2ec-2cf3cbb38278",
           "username": "e7d408ace",
           "global_name": "GhostVandalf"
@@ -5450,11 +5455,6 @@
           "global_name": "Goobfrudla"
         },
         {
-          "id": "d0f07739-fe44-41db-a220-c3c52e5ed461",
-          "username": "samanthavh",
-          "global_name": "valentine"
-        },
-        {
           "id": "d2dac604-3c26-40df-8cd5-e662f8fa94b5",
           "username": "3fae1e396",
           "global_name": "haizenberg"
@@ -5536,7 +5536,7 @@
       "name": "Silentlocked",
       "position": 50,
       "publisher_id": "418ed10c-c59b-4b58-b3a2-e91ca0c5e05e",
-      "points": 3220,
+      "points": 3221,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113959291,
@@ -5726,7 +5726,7 @@
       "name": "CONVULSION",
       "position": 52,
       "publisher_id": "c092e36a-1acb-47a8-878a-4ea71b58e359",
-      "points": 3177,
+      "points": 3178,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113322063,
@@ -5775,7 +5775,7 @@
       "name": "Snowbound",
       "position": 53,
       "publisher_id": "a1ac4924-9f5d-416b-8a21-991aea45a2b4",
-      "points": 3156,
+      "points": 3157,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 120289520,
@@ -5944,7 +5944,7 @@
       "name": "Through The Gates",
       "position": 55,
       "publisher_id": "937fa816-514d-402b-82e7-6b2bac38f687",
-      "points": 3115,
+      "points": 3116,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 49072489,
@@ -6033,7 +6033,7 @@
       "name": "Apocalyptic Trilogy",
       "position": 56,
       "publisher_id": "4ef985cc-a731-47a5-9b3e-05bf5a6f15de",
-      "points": 3095,
+      "points": 3096,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113443235,
@@ -6335,7 +6335,7 @@
       "name": "NervHell",
       "position": 58,
       "publisher_id": "4a14bc77-490f-42c8-80bb-fb8cf22e706c",
-      "points": 3056,
+      "points": 3057,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 143718114,
@@ -6422,7 +6422,7 @@
       "name": "KOSETSU",
       "position": 59,
       "publisher_id": "f4790ea2-5e3f-4fc5-bb8f-05bd60a61f39",
-      "points": 3037,
+      "points": 3038,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 109439644,
@@ -6521,7 +6521,7 @@
       "name": "BLAZEIT",
       "position": 60,
       "publisher_id": "876e4a2c-d236-4892-86fd-c645e720bb53",
-      "points": 3018,
+      "points": 3019,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 143757358,
@@ -6569,7 +6569,7 @@
       "name": "Voltage (ThePurgatory)",
       "position": 61,
       "publisher_id": "6e69711c-3e57-4683-960a-e656a6f61496",
-      "points": 2999,
+      "points": 3000,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 131599104,
@@ -6705,7 +6705,7 @@
       "name": "NOMAD",
       "position": 62,
       "publisher_id": "273b5bf9-0435-411f-9334-bce2b96016f4",
-      "points": 2981,
+      "points": 2982,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 115077305,
@@ -6767,7 +6767,7 @@
       "name": "Loops of Fury",
       "position": 63,
       "publisher_id": "3bcbd3fc-29f1-4bfa-bcfb-08bdb624dcc2",
-      "points": 2963,
+      "points": 2964,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 126571887,
@@ -6824,7 +6824,7 @@
       "name": "Fracture",
       "position": 64,
       "publisher_id": "17b5671c-d45b-4ad9-aa14-017160e571d2",
-      "points": 2945,
+      "points": 2946,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 99703915,
@@ -6882,7 +6882,7 @@
       "name": "poocubed",
       "position": 65,
       "publisher_id": "415a3d97-c50c-4088-b770-aaaf054a3c7a",
-      "points": 2927,
+      "points": 2928,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 85133223,
@@ -6971,7 +6971,7 @@
       "name": "Calibrate",
       "position": 66,
       "publisher_id": "91577fea-d9c1-48bd-8d5c-bf616fd9eb92",
-      "points": 2910,
+      "points": 2911,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 136981369,
@@ -7189,7 +7189,7 @@
       "name": "The Hallucination",
       "position": 69,
       "publisher_id": "11f6083f-3304-481c-865a-ee4e4d7b31f3",
-      "points": 2859,
+      "points": 2860,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 81139702,
@@ -7252,7 +7252,7 @@
       "name": "COMBUSTION",
       "position": 70,
       "publisher_id": "abc98d79-6d79-48f9-9343-cb1a48092908",
-      "points": 2842,
+      "points": 2843,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 94359172,
@@ -7312,7 +7312,7 @@
       "name": "Saul Goodman",
       "position": 71,
       "publisher_id": "b03cf94a-6c18-4bc2-83bf-e912f0535b17",
-      "points": 2826,
+      "points": 2827,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 90477539,
@@ -7401,7 +7401,7 @@
       "name": "BRITNEY NO SCLEARS",
       "position": 72,
       "publisher_id": "99a5a491-422a-46d9-882a-10a1fd6cb05e",
-      "points": 2810,
+      "points": 2811,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 125317359,
@@ -7452,7 +7452,7 @@
       "name": "Stellar Night",
       "position": 73,
       "publisher_id": "22c603cc-a546-4ef6-8229-e9c1fc6af6a4",
-      "points": 2794,
+      "points": 2795,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 83244159,
@@ -7506,7 +7506,7 @@
       "name": "Gaggatrondra",
       "position": 74,
       "publisher_id": "3e2396d0-3bbd-49e3-8fb3-146fab51446a",
-      "points": 2778,
+      "points": 2779,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 114990369,
@@ -7560,7 +7560,7 @@
       "name": "Sevvend Clubstep",
       "position": 75,
       "publisher_id": "37c3bea0-827e-4d08-b8ae-93a5a4cbe746",
-      "points": 2763,
+      "points": 2764,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 120255728,
@@ -7798,7 +7798,7 @@
       "name": "Losing Your Mind",
       "position": 77,
       "publisher_id": "9e29d980-d0ce-4d36-8ebb-f88d4d18aec5",
-      "points": 2732,
+      "points": 2733,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 139508889,
@@ -7846,7 +7846,7 @@
       "name": "Haunted Ship",
       "position": 78,
       "publisher_id": "e80a7aee-3c73-4286-85f0-c2f9147d9153",
-      "points": 2717,
+      "points": 2718,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 143523624,
@@ -7992,7 +7992,7 @@
       "name": "Solar Flare",
       "position": 80,
       "publisher_id": "7d9efb4f-8259-40eb-b123-41785a461e58",
-      "points": 2688,
+      "points": 2689,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 90390075,
@@ -8101,7 +8101,7 @@
       "name": "LIMBO",
       "position": 82,
       "publisher_id": "843a11c3-925d-4044-bc08-7c0ca34ff653",
-      "points": 2659,
+      "points": 2660,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 86084399,
@@ -8332,7 +8332,7 @@
       "name": "Codependence (Solo)",
       "position": 83,
       "publisher_id": "2efddc48-22f0-4f9a-a4a4-3312a18b8ade",
-      "points": 2645,
+      "points": 2646,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 62556400,
@@ -8532,7 +8532,7 @@
       "name": "Collapse (Nexel)",
       "position": 84,
       "publisher_id": "8cdfe741-4e79-4b6b-8580-ca0f1be6a53e",
-      "points": 2631,
+      "points": 2632,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113256247,
@@ -8584,7 +8584,7 @@
       "name": "Belladonna",
       "position": 85,
       "publisher_id": "37c3bea0-827e-4d08-b8ae-93a5a4cbe746",
-      "points": 2617,
+      "points": 2618,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 94969889,
@@ -8642,7 +8642,7 @@
       "name": "Mayhem",
       "position": 86,
       "publisher_id": "5c5b6f01-c097-4c3a-9985-80ebe4dba31e",
-      "points": 2604,
+      "points": 2605,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 82544060,
@@ -8737,7 +8737,7 @@
       "name": "CHROMACAVE",
       "position": 87,
       "publisher_id": "258a0bfc-7f9e-47a3-9a0e-5f47e2b0467b",
-      "points": 2590,
+      "points": 2591,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 131497860,
@@ -8816,7 +8816,7 @@
       "name": "Wavterminal",
       "position": 88,
       "publisher_id": "0ac2cb3d-63a7-4fa4-9986-77c6cce2de67",
-      "points": 2577,
+      "points": 2578,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 128093374,
@@ -8872,7 +8872,7 @@
       "name": "walter white",
       "position": 89,
       "publisher_id": "b03cf94a-6c18-4bc2-83bf-e912f0535b17",
-      "points": 2564,
+      "points": 2565,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 81011195,
@@ -8931,7 +8931,7 @@
       "name": "Infinite Chaos",
       "position": 90,
       "publisher_id": "5f09095d-0f0b-4113-a79c-3b5728898d91",
-      "points": 2551,
+      "points": 2552,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 119689515,
@@ -9088,7 +9088,7 @@
       "name": "Make Paul Dance",
       "position": 91,
       "publisher_id": "e31b58fc-c828-4545-a4cc-e50548e3995f",
-      "points": 2538,
+      "points": 2539,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 115860808,
@@ -9137,7 +9137,7 @@
       "name": "Operation Evolution",
       "position": 92,
       "publisher_id": "e531c894-36a5-4974-93b5-9f1211112c4c",
-      "points": 2525,
+      "points": 2526,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 114999625,
@@ -9357,319 +9357,9 @@
           "global_name": "Nahuel2998"
         },
         {
-          "id": "0af6b541-db32-4306-b253-9bf445b485b6",
-          "username": "3d91ffe97",
-          "global_name": "LassiBoy"
-        },
-        {
-          "id": "1bedc6b3-af15-41c4-a815-745e61d684cd",
-          "username": "b5762f800",
-          "global_name": "Rob Buck"
-        },
-        {
-          "id": "1f5f720e-93e6-4d06-b64e-e59f804a6bf9",
-          "username": "6233bf2a0",
-          "global_name": "Alter"
-        },
-        {
-          "id": "29688d0a-ed8f-480b-ac4a-61f3402163fb",
-          "username": "0c3eac25e",
-          "global_name": "Oskux"
-        },
-        {
-          "id": "29b6a96d-66fc-4e1c-943f-66971ae02e14",
-          "username": "a32339d89",
-          "global_name": "Logik"
-        },
-        {
-          "id": "2ac7d361-53e9-4aec-a92d-efcb1f0fb594",
-          "username": "5e37c7680",
-          "global_name": "Megaman9"
-        },
-        {
-          "id": "2c43641b-2282-4a20-93cc-e9978eb63382",
-          "username": "02913ff57",
-          "global_name": "Flaksy"
-        },
-        {
-          "id": "2c722221-bbc0-40e5-b24f-09982e5c1cc3",
-          "username": "5a12c209c",
-          "global_name": "TheTrueEclipse"
-        },
-        {
-          "id": "2e3c53e4-7c5e-48da-b781-f54bc150cdbf",
-          "username": "50af4664a",
-          "global_name": "LIEB"
-        },
-        {
           "id": "316b1068-d193-4b95-b945-e6900301e33b",
           "username": "821f54217",
           "global_name": "Jo2000"
-        },
-        {
-          "id": "33c7af17-6ffc-4764-8084-1baac9dcff10",
-          "username": "13cbcd694",
-          "global_name": "Fury0313"
-        },
-        {
-          "id": "36c13bb2-a8fe-4c99-978c-e93a29ee8e51",
-          "username": "iblade",
-          "global_name": "iBlade"
-        },
-        {
-          "id": "3a3977c5-e270-4ae7-8d78-1f15d800f513",
-          "username": "3a81263d6",
-          "global_name": "Dasher3000"
-        },
-        {
-          "id": "3a438ae5-8c74-4fe1-9b50-0f2d3ff905ca",
-          "username": "07c489eeb",
-          "global_name": "PG1004"
-        },
-        {
-          "id": "3c55b173-30d0-4d6e-8387-11127bb0de86",
-          "username": "df6a1f5bc",
-          "global_name": "Metsho"
-        },
-        {
-          "id": "413b6992-10fa-45ec-a96f-02ecf68e02a3",
-          "username": "d098c207f",
-          "global_name": "Blitzmister"
-        },
-        {
-          "id": "418ed10c-c59b-4b58-b3a2-e91ca0c5e05e",
-          "username": "gdskele",
-          "global_name": "Skele"
-        },
-        {
-          "id": "43df0a0e-78e7-4d83-9b8e-85a45ee56779",
-          "username": "604728ba8",
-          "global_name": "Findexi"
-        },
-        {
-          "id": "48b0f253-15da-439f-813e-0954dbe6199a",
-          "username": "c0b405705",
-          "global_name": "Avery"
-        },
-        {
-          "id": "49f7216c-5f81-4d5f-a703-5beb432d68aa",
-          "username": "2d851d7dd",
-          "global_name": "Tygrysek"
-        },
-        {
-          "id": "4f253214-c863-437f-a83a-37a102add8b1",
-          "username": "8bd50b15b",
-          "global_name": "Toxic"
-        },
-        {
-          "id": "54e04276-3c19-448a-b6a8-2cd9e32eb53f",
-          "username": "cb82940cb",
-          "global_name": "Dzeser"
-        },
-        {
-          "id": "59f9940e-05d6-4a9e-83c0-2c16e32e40ee",
-          "username": "a1db2504b",
-          "global_name": "IronDofus435"
-        },
-        {
-          "id": "5c5b508e-8d8f-4ee9-a45d-e8c38a310f7b",
-          "username": "0821bb181",
-          "global_name": "Platnuu"
-        },
-        {
-          "id": "651a7de6-5f71-43ab-8fad-57ab7fb4b531",
-          "username": "ea613f1f3",
-          "global_name": "Allan"
-        },
-        {
-          "id": "65953aad-0af0-4183-942e-183de66aa7b6",
-          "username": "zkazia",
-          "global_name": "Kazia"
-        },
-        {
-          "id": "674ba9ba-d5fd-4235-b1c0-9600644a5936",
-          "username": "51642a9e9",
-          "global_name": "Kruso"
-        },
-        {
-          "id": "7a7db2a4-fa20-489c-86d5-2f62f8efe364",
-          "username": "542b4ed44",
-          "global_name": "Nicki1202"
-        },
-        {
-          "id": "7d4deed4-bc9a-48de-acda-f6626c0b92e1",
-          "username": "69b11143e",
-          "global_name": "Ozix"
-        },
-        {
-          "id": "84b762f0-7288-476d-8e86-a81f1bd8bc1c",
-          "username": "4e7c807c6",
-          "global_name": "VERSU5"
-        },
-        {
-          "id": "84bd56f4-4d96-41a2-8482-6e48b62b221a",
-          "username": "thejosiahturner",
-          "global_name": "josi"
-        },
-        {
-          "id": "89a49649-649a-4ce8-b851-d874d4101acd",
-          "username": "1b78add82",
-          "global_name": "Jeyzor"
-        },
-        {
-          "id": "9410dd27-437a-4982-8400-e83abe6103f3",
-          "username": "5282568dd",
-          "global_name": "Koolboom"
-        },
-        {
-          "id": "94b12249-cde4-46ee-bb02-59158232a200",
-          "username": "8e92a2917",
-          "global_name": "vArctic99"
-        },
-        {
-          "id": "96cde31b-56e9-4f80-a1db-ca75a0f375d0",
-          "username": "3af0d5ae3",
-          "global_name": "KFAOpitar"
-        },
-        {
-          "id": "97b94b31-a92e-46ab-a35c-414ed775de1b",
-          "username": "85002d976",
-          "global_name": "Brittank88"
-        },
-        {
-          "id": "987f5e77-0bde-4d52-a548-2c8fc5e29ded",
-          "username": "5a12e9df7",
-          "global_name": "Adiale"
-        },
-        {
-          "id": "9d37762e-7043-468e-bfc7-e5cff45588be",
-          "username": "482d0cb64",
-          "global_name": "Surv"
-        },
-        {
-          "id": "9f4d28f4-27e6-4dd6-a57b-b740501d1bf3",
-          "username": "df682bd3d",
-          "global_name": "Inactive"
-        },
-        {
-          "id": "aba9bdb0-baf7-404f-a01b-895ce4346311",
-          "username": "cc15aa858",
-          "global_name": "Chromatik"
-        },
-        {
-          "id": "b51f4c25-ba34-41d2-a8bf-244aee4bc1a3",
-          "username": "a3070f601",
-          "global_name": "TDChris02"
-        },
-        {
-          "id": "b9551314-a9a2-48a1-8ab8-5918748068ca",
-          "username": "1c15536b6",
-          "global_name": "Disp"
-        },
-        {
-          "id": "ba65840f-9d87-4b18-b67f-3f544779481b",
-          "username": "413bbc242",
-          "global_name": "JaredKawaii"
-        },
-        {
-          "id": "c2c8ce1c-8197-4582-aaaa-7c217bd54535",
-          "username": "286364b66",
-          "global_name": "Wod"
-        },
-        {
-          "id": "c64db5cc-e2a6-491b-8c5b-659116ff2b6a",
-          "username": "4603ab9cc",
-          "global_name": "Obsidium"
-        },
-        {
-          "id": "c79a9a87-73e9-4b70-9b1e-5862070ca647",
-          "username": "a38fcc368",
-          "global_name": "Loogiah"
-        },
-        {
-          "id": "c9e9678a-9c93-4968-aa9b-4e2133d971ec",
-          "username": "83c658862",
-          "global_name": "ErisethSP"
-        },
-        {
-          "id": "ca86844f-8d04-4419-b100-1050c759b704",
-          "username": "4d6c9b1eb",
-          "global_name": "PhantomX"
-        },
-        {
-          "id": "ce0e45f4-02c1-4c62-bfd6-970ceab4acb4",
-          "username": "b45922ecc",
-          "global_name": "Norcda"
-        },
-        {
-          "id": "ce8b2a68-4fb0-4f85-8a1c-1a0ddc46cae4",
-          "username": "xsmokes71",
-          "global_name": "Smokes"
-        },
-        {
-          "id": "d014b0ba-f8cc-4873-911c-6b7d55ecc0df",
-          "username": "d9f3b7489",
-          "global_name": "Ninetales"
-        },
-        {
-          "id": "d032e20c-02a9-4589-9a7a-0a1c8af1fa13",
-          "username": "de4d254f3",
-          "global_name": "ILRELL"
-        },
-        {
-          "id": "d8804acd-1bb2-4888-bf20-5682978902a9",
-          "username": "4eaca9fe5",
-          "global_name": "weoweoteo"
-        },
-        {
-          "id": "dd2b3727-a319-43f7-b8c0-e2ca4c73b2f1",
-          "username": "alrexx",
-          "global_name": "AlrexX"
-        },
-        {
-          "id": "e1719fd7-1604-4323-9a7a-d57445a4d221",
-          "username": "83d97d64e",
-          "global_name": "Dehznik"
-        },
-        {
-          "id": "e25f3e13-ee68-4eaf-b5b4-fecf00f731fc",
-          "username": "61a55d586",
-          "global_name": "fin"
-        },
-        {
-          "id": "e2edc318-a34d-4cb1-8da2-ac5dce83d07f",
-          "username": "41fe37752",
-          "global_name": "FozaeKitty"
-        },
-        {
-          "id": "e37bc609-6ce0-448e-8bd8-88d867ea9b11",
-          "username": "ca2348b55",
-          "global_name": "Yozyo"
-        },
-        {
-          "id": "e811eef5-0fc4-475f-a92f-e78924f8e45d",
-          "username": "whitepythor",
-          "global_name": "WhitePythor"
-        },
-        {
-          "id": "e8a6dcaa-e94e-4aa0-aadf-1f90283049ad",
-          "username": "d84edc8ee",
-          "global_name": "Megantwoo"
-        },
-        {
-          "id": "e8b1bee1-5abc-4997-8f11-7600aed97536",
-          "username": "67fef2130",
-          "global_name": "AirForce"
-        },
-        {
-          "id": "ec6ddf02-a8cf-4d09-a86c-b172be1bff8a",
-          "username": "053babd3d",
-          "global_name": "SuperSNSD"
-        },
-        {
-          "id": "efe3dfa5-6a34-4601-a2cf-19040946ccb1",
-          "username": "e5b4f366d",
-          "global_name": "Cookieszs"
         },
         {
           "id": "f0e10f5f-2770-46a6-ada0-57a9a8305108",
@@ -9677,14 +9367,74 @@
           "global_name": "Gusearth"
         },
         {
-          "id": "f2151ffa-df21-499c-8aa3-47f33e060f5e",
-          "username": "705d2a10b",
-          "global_name": "Wolfstar"
+          "id": "d8804acd-1bb2-4888-bf20-5682978902a9",
+          "username": "4eaca9fe5",
+          "global_name": "weoweoteo"
         },
         {
-          "id": "f3b9d61f-0f2a-494c-8c60-e3e7a940af48",
-          "username": "dooorami",
-          "global_name": "Dorami"
+          "id": "674ba9ba-d5fd-4235-b1c0-9600644a5936",
+          "username": "51642a9e9",
+          "global_name": "Kruso"
+        },
+        {
+          "id": "2e3c53e4-7c5e-48da-b781-f54bc150cdbf",
+          "username": "50af4664a",
+          "global_name": "LIEB"
+        },
+        {
+          "id": "33c7af17-6ffc-4764-8084-1baac9dcff10",
+          "username": "13cbcd694",
+          "global_name": "Fury0313"
+        },
+        {
+          "id": "7a7db2a4-fa20-489c-86d5-2f62f8efe364",
+          "username": "542b4ed44",
+          "global_name": "Nicki1202"
+        },
+        {
+          "id": "48b0f253-15da-439f-813e-0954dbe6199a",
+          "username": "c0b405705",
+          "global_name": "Avery"
+        },
+        {
+          "id": "1f5f720e-93e6-4d06-b64e-e59f804a6bf9",
+          "username": "6233bf2a0",
+          "global_name": "Alter"
+        },
+        {
+          "id": "efe3dfa5-6a34-4601-a2cf-19040946ccb1",
+          "username": "e5b4f366d",
+          "global_name": "Cookieszs"
+        },
+        {
+          "id": "29b6a96d-66fc-4e1c-943f-66971ae02e14",
+          "username": "a32339d89",
+          "global_name": "Logik"
+        },
+        {
+          "id": "e8a6dcaa-e94e-4aa0-aadf-1f90283049ad",
+          "username": "d84edc8ee",
+          "global_name": "Megantwoo"
+        },
+        {
+          "id": "89a49649-649a-4ce8-b851-d874d4101acd",
+          "username": "1b78add82",
+          "global_name": "Jeyzor"
+        },
+        {
+          "id": "ca86844f-8d04-4419-b100-1050c759b704",
+          "username": "4d6c9b1eb",
+          "global_name": "PhantomX"
+        },
+        {
+          "id": "4f253214-c863-437f-a83a-37a102add8b1",
+          "username": "8bd50b15b",
+          "global_name": "Toxic"
+        },
+        {
+          "id": "59f9940e-05d6-4a9e-83c0-2c16e32e40ee",
+          "username": "a1db2504b",
+          "global_name": "IronDofus435"
         },
         {
           "id": "fcc865f4-75e7-422a-8b00-dae2eee79f2f",
@@ -9692,9 +9442,259 @@
           "global_name": "Thomartin"
         },
         {
+          "id": "c2c8ce1c-8197-4582-aaaa-7c217bd54535",
+          "username": "286364b66",
+          "global_name": "Wod"
+        },
+        {
+          "id": "3a3977c5-e270-4ae7-8d78-1f15d800f513",
+          "username": "3a81263d6",
+          "global_name": "Dasher3000"
+        },
+        {
+          "id": "2c722221-bbc0-40e5-b24f-09982e5c1cc3",
+          "username": "5a12c209c",
+          "global_name": "TheTrueEclipse"
+        },
+        {
+          "id": "ba65840f-9d87-4b18-b67f-3f544779481b",
+          "username": "413bbc242",
+          "global_name": "JaredKawaii"
+        },
+        {
+          "id": "ce0e45f4-02c1-4c62-bfd6-970ceab4acb4",
+          "username": "b45922ecc",
+          "global_name": "Norcda"
+        },
+        {
+          "id": "54e04276-3c19-448a-b6a8-2cd9e32eb53f",
+          "username": "cb82940cb",
+          "global_name": "Dzeser"
+        },
+        {
+          "id": "49f7216c-5f81-4d5f-a703-5beb432d68aa",
+          "username": "2d851d7dd",
+          "global_name": "Tygrysek"
+        },
+        {
+          "id": "3a438ae5-8c74-4fe1-9b50-0f2d3ff905ca",
+          "username": "07c489eeb",
+          "global_name": "PG1004"
+        },
+        {
+          "id": "413b6992-10fa-45ec-a96f-02ecf68e02a3",
+          "username": "d098c207f",
+          "global_name": "Blitzmister"
+        },
+        {
+          "id": "9f4d28f4-27e6-4dd6-a57b-b740501d1bf3",
+          "username": "df682bd3d",
+          "global_name": "Inactive"
+        },
+        {
           "id": "fdb9bde1-596c-42f0-a45b-9704f2b66246",
           "username": "156e89f28",
           "global_name": "Mazl"
+        },
+        {
+          "id": "1bedc6b3-af15-41c4-a815-745e61d684cd",
+          "username": "b5762f800",
+          "global_name": "Rob Buck"
+        },
+        {
+          "id": "5c5b508e-8d8f-4ee9-a45d-e8c38a310f7b",
+          "username": "0821bb181",
+          "global_name": "Platnuu"
+        },
+        {
+          "id": "e25f3e13-ee68-4eaf-b5b4-fecf00f731fc",
+          "username": "61a55d586",
+          "global_name": "fin"
+        },
+        {
+          "id": "d014b0ba-f8cc-4873-911c-6b7d55ecc0df",
+          "username": "d9f3b7489",
+          "global_name": "Ninetales"
+        },
+        {
+          "id": "94b12249-cde4-46ee-bb02-59158232a200",
+          "username": "8e92a2917",
+          "global_name": "vArctic99"
+        },
+        {
+          "id": "c64db5cc-e2a6-491b-8c5b-659116ff2b6a",
+          "username": "4603ab9cc",
+          "global_name": "Obsidium"
+        },
+        {
+          "id": "651a7de6-5f71-43ab-8fad-57ab7fb4b531",
+          "username": "ea613f1f3",
+          "global_name": "Allan"
+        },
+        {
+          "id": "9d37762e-7043-468e-bfc7-e5cff45588be",
+          "username": "482d0cb64",
+          "global_name": "Surv"
+        },
+        {
+          "id": "e1719fd7-1604-4323-9a7a-d57445a4d221",
+          "username": "83d97d64e",
+          "global_name": "Dehznik"
+        },
+        {
+          "id": "dd2b3727-a319-43f7-b8c0-e2ca4c73b2f1",
+          "username": "alrexx",
+          "global_name": "AlrexX"
+        },
+        {
+          "id": "65953aad-0af0-4183-942e-183de66aa7b6",
+          "username": "zkazia",
+          "global_name": "Kazia"
+        },
+        {
+          "id": "84bd56f4-4d96-41a2-8482-6e48b62b221a",
+          "username": "thejosiahturner",
+          "global_name": "josi"
+        },
+        {
+          "id": "7d4deed4-bc9a-48de-acda-f6626c0b92e1",
+          "username": "69b11143e",
+          "global_name": "Ozix"
+        },
+        {
+          "id": "d032e20c-02a9-4589-9a7a-0a1c8af1fa13",
+          "username": "de4d254f3",
+          "global_name": "ILRELL"
+        },
+        {
+          "id": "e2edc318-a34d-4cb1-8da2-ac5dce83d07f",
+          "username": "41fe37752",
+          "global_name": "FozaeKitty"
+        },
+        {
+          "id": "96cde31b-56e9-4f80-a1db-ca75a0f375d0",
+          "username": "3af0d5ae3",
+          "global_name": "KFAOpitar"
+        },
+        {
+          "id": "f2151ffa-df21-499c-8aa3-47f33e060f5e",
+          "username": "705d2a10b",
+          "global_name": "Wolfstar"
+        },
+        {
+          "id": "2ac7d361-53e9-4aec-a92d-efcb1f0fb594",
+          "username": "5e37c7680",
+          "global_name": "Megaman9"
+        },
+        {
+          "id": "97b94b31-a92e-46ab-a35c-414ed775de1b",
+          "username": "85002d976",
+          "global_name": "Brittank88"
+        },
+        {
+          "id": "84b762f0-7288-476d-8e86-a81f1bd8bc1c",
+          "username": "4e7c807c6",
+          "global_name": "VERSU5"
+        },
+        {
+          "id": "c79a9a87-73e9-4b70-9b1e-5862070ca647",
+          "username": "a38fcc368",
+          "global_name": "Loogiah"
+        },
+        {
+          "id": "987f5e77-0bde-4d52-a548-2c8fc5e29ded",
+          "username": "5a12e9df7",
+          "global_name": "Adiale"
+        },
+        {
+          "id": "c9e9678a-9c93-4968-aa9b-4e2133d971ec",
+          "username": "83c658862",
+          "global_name": "ErisethSP"
+        },
+        {
+          "id": "e8b1bee1-5abc-4997-8f11-7600aed97536",
+          "username": "67fef2130",
+          "global_name": "AirForce"
+        },
+        {
+          "id": "43df0a0e-78e7-4d83-9b8e-85a45ee56779",
+          "username": "604728ba8",
+          "global_name": "Findexi"
+        },
+        {
+          "id": "b51f4c25-ba34-41d2-a8bf-244aee4bc1a3",
+          "username": "a3070f601",
+          "global_name": "TDChris02"
+        },
+        {
+          "id": "ec6ddf02-a8cf-4d09-a86c-b172be1bff8a",
+          "username": "053babd3d",
+          "global_name": "SuperSNSD"
+        },
+        {
+          "id": "b9551314-a9a2-48a1-8ab8-5918748068ca",
+          "username": "1c15536b6",
+          "global_name": "Disp"
+        },
+        {
+          "id": "9410dd27-437a-4982-8400-e83abe6103f3",
+          "username": "5282568dd",
+          "global_name": "Koolboom"
+        },
+        {
+          "id": "aba9bdb0-baf7-404f-a01b-895ce4346311",
+          "username": "cc15aa858",
+          "global_name": "Chromatik"
+        },
+        {
+          "id": "e37bc609-6ce0-448e-8bd8-88d867ea9b11",
+          "username": "ca2348b55",
+          "global_name": "Yozyo"
+        },
+        {
+          "id": "29688d0a-ed8f-480b-ac4a-61f3402163fb",
+          "username": "0c3eac25e",
+          "global_name": "Oskux"
+        },
+        {
+          "id": "2c43641b-2282-4a20-93cc-e9978eb63382",
+          "username": "02913ff57",
+          "global_name": "Flaksy"
+        },
+        {
+          "id": "3c55b173-30d0-4d6e-8387-11127bb0de86",
+          "username": "df6a1f5bc",
+          "global_name": "Metsho"
+        },
+        {
+          "id": "f3b9d61f-0f2a-494c-8c60-e3e7a940af48",
+          "username": "dooorami",
+          "global_name": "Dorami"
+        },
+        {
+          "id": "36c13bb2-a8fe-4c99-978c-e93a29ee8e51",
+          "username": "iblade",
+          "global_name": "iBlade"
+        },
+        {
+          "id": "0af6b541-db32-4306-b253-9bf445b485b6",
+          "username": "3d91ffe97",
+          "global_name": "LassiBoy"
+        },
+        {
+          "id": "e811eef5-0fc4-475f-a92f-e78924f8e45d",
+          "username": "whitepythor",
+          "global_name": "WhitePythor"
+        },
+        {
+          "id": "418ed10c-c59b-4b58-b3a2-e91ca0c5e05e",
+          "username": "gdskele",
+          "global_name": "Skele"
+        },
+        {
+          "id": "ce8b2a68-4fb0-4f85-8a1c-1a0ddc46cae4",
+          "username": "xsmokes71",
+          "global_name": "Smokes"
         }
       ]
     },
@@ -9703,7 +9703,7 @@
       "name": "Decks Dark",
       "position": 94,
       "publisher_id": "78b8a38d-b7ed-4c99-99d2-3e8745992f9c",
-      "points": 2500,
+      "points": 2501,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 95719795,
@@ -10027,7 +10027,7 @@
       "name": "Climax",
       "position": 97,
       "publisher_id": "5fa42946-e1eb-4e15-8d34-3aa39f70e8d7",
-      "points": 2463,
+      "points": 2464,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 95049815,
@@ -10088,7 +10088,7 @@
       "name": "ORDINARY",
       "position": 98,
       "publisher_id": "6483b731-b07d-4d47-8846-8917005f59cc",
-      "points": 2451,
+      "points": 2452,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 105593215,
@@ -10266,11 +10266,6 @@
           "global_name": "Artsi"
         },
         {
-          "id": "154f455e-e649-4f0d-872d-7eed41f697df",
-          "username": "6b4bb3f20",
-          "global_name": "Echo"
-        },
-        {
           "id": "1674ed99-6892-4ab3-9b63-f3a6b1c2426f",
           "username": "fakeblast",
           "global_name": "fakeblast"
@@ -10314,11 +10309,6 @@
           "id": "2e275e57-97d0-454c-869d-9ec564fc63be",
           "username": "c54ce8441",
           "global_name": "Stilluetto"
-        },
-        {
-          "id": "313e2378-43ee-4f5e-a1c5-e264b233591e",
-          "username": "minishoey",
-          "global_name": "MiniShoey"
         },
         {
           "id": "37b3d526-3692-4ee3-b469-526537785330",
@@ -10446,11 +10436,6 @@
           "global_name": "VamP"
         },
         {
-          "id": "71913106-dba1-475a-97a9-f0029482ef59",
-          "username": "tunaxgd",
-          "global_name": "Tunax"
-        },
-        {
           "id": "76156283-b5c5-45e7-b008-080067e80cf5",
           "username": "74fb2a427",
           "global_name": "JHdash77"
@@ -10511,11 +10496,6 @@
           "global_name": "Kaza"
         },
         {
-          "id": "96f38ab5-c1f3-4346-acc6-9cf7fa6d6e18",
-          "username": "mc.crisp",
-          "global_name": "Crispy"
-        },
-        {
           "id": "9a55bf05-427d-411e-bcd7-75e2c34269d9",
           "username": "c922ec363",
           "global_name": "Remy"
@@ -10564,6 +10544,16 @@
           "id": "b3a8d110-d1c3-4bd1-b803-18fb8719231a",
           "username": "flufflebag",
           "global_name": "Zeronium"
+        },
+        {
+          "id": "313e2378-43ee-4f5e-a1c5-e264b233591e",
+          "username": "minishoey",
+          "global_name": "MiniShoey"
+        },
+        {
+          "id": "154f455e-e649-4f0d-872d-7eed41f697df",
+          "username": "6b4bb3f20",
+          "global_name": "Echo"
         },
         {
           "id": "ba868ce7-d23b-43d5-8a15-64623770ab36",
@@ -10671,11 +10661,6 @@
           "global_name": "diamond"
         },
         {
-          "id": "ec62c885-31be-4e68-a66a-d016a7fe7b4c",
-          "username": "dorvict",
-          "global_name": "dorvict"
-        },
-        {
           "id": "ef055506-aacb-4e3e-a75a-4ab3b592cbba",
           "username": "4ad3ffa2b",
           "global_name": "rose;"
@@ -10704,6 +10689,21 @@
           "id": "fb0a184e-77c6-492b-abce-b91f531b7343",
           "username": "997a90b54",
           "global_name": "Laniakea"
+        },
+        {
+          "id": "71913106-dba1-475a-97a9-f0029482ef59",
+          "username": "tunaxgd",
+          "global_name": "Tunax"
+        },
+        {
+          "id": "96f38ab5-c1f3-4346-acc6-9cf7fa6d6e18",
+          "username": "mc.crisp",
+          "global_name": "Crispy"
+        },
+        {
+          "id": "ec62c885-31be-4e68-a66a-d016a7fe7b4c",
+          "username": "dorvict",
+          "global_name": "dorvict"
         }
       ]
     },
@@ -10712,7 +10712,7 @@
       "name": "THE JET ENGINE",
       "position": 100,
       "publisher_id": "94f74a2c-2671-494a-a230-df20e396d61a",
-      "points": 2428,
+      "points": 2429,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 122941596,
@@ -10759,7 +10759,7 @@
       "name": "Coalescence",
       "position": 101,
       "publisher_id": "a1ac4924-9f5d-416b-8a21-991aea45a2b4",
-      "points": 2416,
+      "points": 2417,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 108708033,
@@ -10838,7 +10838,7 @@
       "name": "Midnight",
       "position": 102,
       "publisher_id": "78b8a38d-b7ed-4c99-99d2-3e8745992f9c",
-      "points": 2405,
+      "points": 2406,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 96083028,
@@ -10886,7 +10886,7 @@
       "name": "Doppler (Solo)",
       "position": 103,
       "publisher_id": "32b23a68-efe8-493e-b0a2-da9ff051a5c9",
-      "points": 2393,
+      "points": 2394,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 133489881,
@@ -10949,7 +10949,7 @@
       "name": "Cimmerian Shade",
       "position": 104,
       "publisher_id": "497f9f43-afc4-4fd7-891f-ba45b6c12691",
-      "points": 2382,
+      "points": 2383,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93340783,
@@ -11006,7 +11006,7 @@
       "name": "PSYCHOPATH (DeniPol)",
       "position": 105,
       "publisher_id": "9f3ac7f4-ee5c-4694-9104-9cb8f9b196b0",
-      "points": 2371,
+      "points": 2372,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 103925676,
@@ -11053,7 +11053,7 @@
       "name": "TrakineS",
       "position": 106,
       "publisher_id": "40a3584c-e2f1-4656-a7e0-1ef6f77f2a93",
-      "points": 2360,
+      "points": 2361,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 125788781,
@@ -11145,7 +11145,7 @@
       "name": "Between Duality",
       "position": 107,
       "publisher_id": "8cdfe741-4e79-4b6b-8580-ca0f1be6a53e",
-      "points": 2349,
+      "points": 2350,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 137757402,
@@ -11196,7 +11196,7 @@
       "name": "arcturus",
       "position": 108,
       "publisher_id": "2edc113d-9af5-45cb-a57c-fa65055bc4c0",
-      "points": 2338,
+      "points": 2339,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 72315402,
@@ -11299,7 +11299,7 @@
       "name": "BEELINE (Solo)",
       "position": 110,
       "publisher_id": "ece4e7c8-79ab-494f-83aa-9dd45bfe506a",
-      "points": 2317,
+      "points": 2318,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93792764,
@@ -11373,7 +11373,7 @@
       "name": "DreamStep",
       "position": 111,
       "publisher_id": "ec24d705-358a-48cd-9e90-2fca0002ef97",
-      "points": 2306,
+      "points": 2307,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 129235528,
@@ -11434,7 +11434,7 @@
       "name": "Sonic Wave Infinity",
       "position": 112,
       "publisher_id": "4ef985cc-a731-47a5-9b3e-05bf5a6f15de",
-      "points": 2296,
+      "points": 2297,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 69685815,
@@ -11704,7 +11704,7 @@
       "name": "Waterfall",
       "position": 114,
       "publisher_id": "37c3bea0-827e-4d08-b8ae-93a5a4cbe746",
-      "points": 2275,
+      "points": 2276,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 110991117,
@@ -11894,7 +11894,7 @@
       "name": "Jigsaw",
       "position": 115,
       "publisher_id": "1d316e4d-f0ca-4e3d-b00d-c0ca6db0be7d",
-      "points": 2265,
+      "points": 2266,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 95031870,
@@ -12085,7 +12085,7 @@
       "name": "Delta",
       "position": 116,
       "publisher_id": "fa35ea6b-81e5-42d6-ab78-dff77001df0b",
-      "points": 2255,
+      "points": 2256,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93917362,
@@ -12260,7 +12260,7 @@
       "name": "Trickshot",
       "position": 117,
       "publisher_id": "21608db7-7015-4558-aa56-6ab08f0e1873",
-      "points": 2245,
+      "points": 2246,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 136135870,
@@ -12308,7 +12308,7 @@
       "name": "BPATA MPAKA",
       "position": 118,
       "publisher_id": "a321cb86-4754-4953-ab4b-8858e46bc243",
-      "points": 2235,
+      "points": 2236,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 109947627,
@@ -12569,7 +12569,7 @@
       "name": "The Wonder of You",
       "position": 120,
       "publisher_id": "6e429916-832e-4cc5-b0d3-1244e2f6d023",
-      "points": 2216,
+      "points": 2217,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 94858072,
@@ -12638,7 +12638,7 @@
       "name": "Dualist (Solo)",
       "position": 121,
       "publisher_id": "379e46f0-5141-42c2-85fe-ee77bad26c6d",
-      "points": 2206,
+      "points": 2207,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 130464801,
@@ -12700,7 +12700,7 @@
       "name": "Sanctity",
       "position": 122,
       "publisher_id": "a1ac4924-9f5d-416b-8a21-991aea45a2b4",
-      "points": 2197,
+      "points": 2198,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 135547923,
@@ -12843,7 +12843,7 @@
       "name": "frame reframe",
       "position": 124,
       "publisher_id": "122633b8-12d2-4104-9272-ca673a1f865d",
-      "points": 2178,
+      "points": 2179,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 148183384,
@@ -12889,7 +12889,7 @@
       "name": "Oblivion",
       "position": 125,
       "publisher_id": "c3a17a45-2581-4ebc-a46e-da89f60e75d8",
-      "points": 2169,
+      "points": 2170,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 71025973,
@@ -13243,7 +13243,7 @@
       "name": "Verdant Landscape",
       "position": 130,
       "publisher_id": "1ba228c1-c2de-458a-a896-fdbb2f6f2060",
-      "points": 2124,
+      "points": 2125,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 76543324,
@@ -13292,7 +13292,7 @@
       "name": "Levigo",
       "position": 131,
       "publisher_id": "eaf3a165-3b5e-436d-b3eb-366ae4e9ab0e",
-      "points": 2115,
+      "points": 2116,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 97086864,
@@ -13345,7 +13345,7 @@
       "name": "Checked Steam",
       "position": 132,
       "publisher_id": "dfa2096a-79b1-432a-a5ac-21ae7e3414ad",
-      "points": 2106,
+      "points": 2107,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 105748155,
@@ -13482,7 +13482,7 @@
       "name": "UNKNOWN",
       "position": 134,
       "publisher_id": "41b7f949-fbe4-4aa6-9a56-45e37009f53c",
-      "points": 2089,
+      "points": 2090,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 88203501,
@@ -13622,7 +13622,7 @@
       "name": "azure blast",
       "position": 136,
       "publisher_id": "7f35ad3f-addb-4680-9dde-5188d73956f9",
-      "points": 2072,
+      "points": 2073,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 120060187,
@@ -13735,7 +13735,7 @@
       "name": "Shukketsu",
       "position": 137,
       "publisher_id": "78b8a38d-b7ed-4c99-99d2-3e8745992f9c",
-      "points": 2064,
+      "points": 2065,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 75286957,
@@ -13860,7 +13860,7 @@
       "name": "idontknowwhatthisis",
       "position": 139,
       "publisher_id": "69394575-3534-49bf-8dab-f9c34be511e6",
-      "points": 2047,
+      "points": 2048,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 137334994,
@@ -13915,7 +13915,7 @@
       "name": "Aerial Gleam",
       "position": 140,
       "publisher_id": "2eacf839-529f-455b-a3f3-a3a10cee38ad",
-      "points": 2039,
+      "points": 2040,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 79771070,
@@ -13984,7 +13984,7 @@
       "name": "Critical Heat",
       "position": 141,
       "publisher_id": "b346ac5e-5694-4ad1-97de-d085f889e202",
-      "points": 2031,
+      "points": 2032,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 88442157,
@@ -14043,7 +14043,7 @@
       "name": "WOBBLING MACHINE (Solo)",
       "position": 142,
       "publisher_id": "f474ba2b-e0e1-4374-a4c2-ddebcebc2ec5",
-      "points": 2023,
+      "points": 2024,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 87130877,
@@ -14098,7 +14098,7 @@
       "name": "Crystal Crusher (Solo)",
       "position": 143,
       "publisher_id": "b346ac5e-5694-4ad1-97de-d085f889e202",
-      "points": 2015,
+      "points": 2016,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93732702,
@@ -14155,7 +14155,7 @@
       "name": "limbo but uwu ig idk",
       "position": 144,
       "publisher_id": "9256cd1d-a5df-449e-a0fe-84d44536c25e",
-      "points": 2007,
+      "points": 2008,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 110705712,
@@ -14211,7 +14211,7 @@
       "name": "Graceful",
       "position": 145,
       "publisher_id": "bcf70952-3e75-4708-bf98-738f9908a56a",
-      "points": 1999,
+      "points": 2000,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 71885708,
@@ -14388,7 +14388,7 @@
       "name": "Starlit Stroll",
       "position": 147,
       "publisher_id": "3bcbd3fc-29f1-4bfa-bcfb-08bdb624dcc2",
-      "points": 1984,
+      "points": 1985,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 115380769,
@@ -14447,7 +14447,7 @@
       "name": "The Paroxysm of Rage",
       "position": 148,
       "publisher_id": "48bc2cab-81bb-4c63-a653-bf1c31ddacfb",
-      "points": 1976,
+      "points": 1977,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 87071894,
@@ -14577,7 +14577,7 @@
       "name": "DISCONNECT",
       "position": 150,
       "publisher_id": "249ca75a-8d0b-4c23-a57a-2185b62e35cd",
-      "points": 1961,
+      "points": 1962,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 127023313,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:29:42.133Z",
+  "generatedAt": "2026-12-02T17:49:14.629Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -419238,6 +419238,11 @@
         "date": "2026-11-21",
         "position": 44,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-02",
+        "position": 46,
+        "reason": "Lowered from #44 to #46"
       }
     ],
     "2c273751-18cc-4871-87e4-5a1a9879e05e": [
@@ -423868,6 +423873,11 @@
         "date": "2026-11-21",
         "position": 45,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-02",
+        "position": 44,
+        "reason": "Moved up — CHIL was lowered to #46"
       }
     ],
     "be331419-aac0-449a-aac3-b5bc78d3c2bd": [
@@ -426502,6 +426512,11 @@
         "date": "2026-11-21",
         "position": 46,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-02",
+        "position": 45,
+        "reason": "Moved up — CHIL was lowered to #46"
       }
     ],
     "1085c65b-4d52-45d0-b7dd-f29e94266f4b": [
@@ -427441,9 +427456,9 @@
       "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
       "8bc567c3-7110-499a-b4bf-d0c5a2d5ac7c",
       "92b9d057-f34a-4358-820e-f8bb0af88a43",
-      "51a1538a-b53a-4f31-9fed-715b4e9e5951",
       "ca07a223-dd23-437a-8aed-03a5df95f863",
       "a7dce4c2-1503-4a62-94b5-15afaf40e0dc",
+      "51a1538a-b53a-4f31-9fed-715b4e9e5951",
       "b0f62595-314d-4648-b23e-12756382c126",
       "61ade6ee-e274-45b9-9537-3362259f8625",
       "70810896-8147-445f-82d0-028cce2297da",
@@ -431239,8 +431254,12 @@
       "01dfd479-3428-42b2-b624-1efc5ebb4fa3": "Sludge",
       "b0a2ff7f-116e-43ce-afe4-3451f560275d": "IJX",
       "488d1d33-47df-4e76-af49-915eccc315fa": "Forever Fantasy",
-      "8366ee71-16fc-4508-b80b-5dd9f97890e1": "Funky Bober"
+      "8366ee71-16fc-4508-b80b-5dd9f97890e1": "Funky Bober",
+      "86d47112-33e8-494d-8282-c630da1c086c": "FirePower UNLEASHED",
+      "0f466e33-c430-47c6-ad43-7ccfeb6757cb": "GRAPH PAPER X",
+      "d1eff989-5c3f-4c16-b32f-5e82600a55d0": "Ichor (GabriV4)",
+      "22f3a628-3d0b-4bfb-aa95-b73fb19c3899": "Nine Circles"
     },
-    "lastEventFingerprint": "2026-12-01T22:19:06.543359Z|1cf7e679-4c25-479b-9a8f-c45e5c5048bf|{\"Placed\":{\"new_position\":1272,\"status\":\"MainList\"}}"
+    "lastEventFingerprint": "2026-12-02T13:15:37.003172Z|22f3a628-3d0b-4bfb-aa95-b73fb19c3899|\"Pending\""
   }
 }
