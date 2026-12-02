@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:47:23.311Z",
+  "generatedAt": "2026-12-02T14:48:30.049Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -308,7 +308,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-03-30T23:14:57Z",
           "videoUrl": "https://www.youtube.com/watch?v=vysPZseBZsQ",
           "verified": false
@@ -1606,19 +1606,19 @@
           "verified": false
         },
         {
-          "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
-          "levelName": "CHIL",
+          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
+          "levelName": "zorin",
           "position": 44,
-          "achievedAt": "2026-04-01T08:15:06Z",
-          "videoUrl": "https://www.youtube.com/watch?v=Fpthjrq8PEc",
+          "achievedAt": "2026-04-18T02:36:42Z",
+          "videoUrl": "https://www.youtube.com/watch?v=erGOEfS6A4k",
           "verified": false
         },
         {
-          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
-          "levelName": "zorin",
-          "position": 45,
-          "achievedAt": "2026-04-18T02:36:42Z",
-          "videoUrl": "https://www.youtube.com/watch?v=erGOEfS6A4k",
+          "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
+          "levelName": "CHIL",
+          "position": 46,
+          "achievedAt": "2026-04-01T08:15:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Fpthjrq8PEc",
           "verified": false
         },
         {
@@ -2902,7 +2902,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-06-20T00:38:19Z",
           "videoUrl": "https://www.youtube.com/watch?v=ulP9HmDiUws",
           "verified": false
@@ -4018,7 +4018,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-08-03T08:05:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=n1yArJbf8cc",
           "verified": false
@@ -4321,7 +4321,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-07-06T23:42:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=B_8U0RIMd_8",
           "verified": false
@@ -5386,7 +5386,7 @@
         {
           "levelId": "a7dce4c2-1503-4a62-94b5-15afaf40e0dc",
           "levelName": "Prismline",
-          "position": 46,
+          "position": 45,
           "achievedAt": "2026-03-07T13:33:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=pIHOHz3i0Rw",
           "verified": true
@@ -7248,7 +7248,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-09-10T02:10:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=jhD26Jw409I",
           "verified": false
@@ -8050,7 +8050,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-04-27T05:52:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=4FLuvm06Trc",
           "verified": false
@@ -8534,7 +8534,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-03-11T21:47:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=LRYbjp1-Mhw",
           "verified": false
@@ -9308,7 +9308,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-04-22T20:11:38Z",
           "videoUrl": "https://www.youtube.com/watch?v=QGjzU_Df1j0",
           "verified": false
@@ -9846,7 +9846,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-11-28T05:11:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=XuCMWyL7XJs",
           "verified": false
@@ -10767,7 +10767,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-07-23T20:55:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=F32qxfO6KSk",
           "verified": false
@@ -12302,19 +12302,19 @@
           "verified": false
         },
         {
-          "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
-          "levelName": "CHIL",
+          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
+          "levelName": "zorin",
           "position": 44,
-          "achievedAt": "2026-10-21T15:11:51Z",
-          "videoUrl": "https://www.youtube.com/watch?v=O2PkNxZTwHw",
+          "achievedAt": "2026-09-24T02:59:31Z",
+          "videoUrl": "https://www.youtube.com/watch?v=QPUmWOoCgao",
           "verified": false
         },
         {
-          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
-          "levelName": "zorin",
-          "position": 45,
-          "achievedAt": "2026-09-24T02:59:31Z",
-          "videoUrl": "https://www.youtube.com/watch?v=QPUmWOoCgao",
+          "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
+          "levelName": "CHIL",
+          "position": 46,
+          "achievedAt": "2026-10-21T15:11:51Z",
+          "videoUrl": "https://www.youtube.com/watch?v=O2PkNxZTwHw",
           "verified": false
         },
         {
@@ -12801,7 +12801,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-02-21T06:42:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=rANsnDYVQz0",
           "verified": false
@@ -13999,19 +13999,19 @@
           "verified": false
         },
         {
-          "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
-          "levelName": "CHIL",
+          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
+          "levelName": "zorin",
           "position": 44,
-          "achievedAt": "2026-04-28T00:38:37Z",
-          "videoUrl": "https://www.youtube.com/watch?v=XAbPCwnbqpY",
+          "achievedAt": "2026-09-28T20:49:52Z",
+          "videoUrl": "https://www.youtube.com/watch?v=KW4LK0q10Io",
           "verified": false
         },
         {
-          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
-          "levelName": "zorin",
-          "position": 45,
-          "achievedAt": "2026-09-28T20:49:52Z",
-          "videoUrl": "https://www.youtube.com/watch?v=KW4LK0q10Io",
+          "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
+          "levelName": "CHIL",
+          "position": 46,
+          "achievedAt": "2026-04-28T00:38:37Z",
+          "videoUrl": "https://www.youtube.com/watch?v=XAbPCwnbqpY",
           "verified": false
         },
         {
@@ -14514,7 +14514,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-02-01T19:56:08Z",
           "videoUrl": "https://www.youtube.com/watch?v=TNT7mD06zXY",
           "verified": false
@@ -19675,7 +19675,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-08-04T13:53:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=e0tBqBRIGmA",
           "verified": false
@@ -19903,7 +19903,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2025-12-27T18:20:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=YXsbBLpxhH8",
           "verified": false
@@ -20589,7 +20589,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-02-15T14:57:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=jIEdigq8V5M",
           "verified": false
@@ -21745,7 +21745,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-08-23T14:22:51Z",
           "videoUrl": "https://www.youtube.com/watch?v=-IA0jGAUf40",
           "verified": false
@@ -21846,7 +21846,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-09-27T23:12:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=XXINKZznyMQ",
           "verified": false
@@ -25089,7 +25089,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-04-11T20:05:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=NULSLwDINaI",
           "verified": false
@@ -25532,7 +25532,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-10-20T19:00:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=J1xU9YxWr_w",
           "verified": false
@@ -26280,7 +26280,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-09-14T21:43:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=B53grJC4bDU",
           "verified": false
@@ -26849,7 +26849,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-08-04T23:54:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=-yO8Ti1pTZg",
           "verified": false
@@ -29003,7 +29003,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-11-13T15:05:29Z",
           "videoUrl": "https://www.youtube.com/watch?v=iIYGpf3Ltqs",
           "verified": false
@@ -29062,6 +29062,27 @@
           "position": 134,
           "achievedAt": "2026-06-14T11:46:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=M3u4mnEs9uY",
+          "verified": false
+        }
+      ]
+    },
+    "1e58b20b-5bc8-4fbb-ba16-57086796905a": {
+      "name": "Multi",
+      "levels": [
+        {
+          "levelId": "67708587-274e-4de8-9be9-55385bbcbc9f",
+          "levelName": "Slaughterhouse ",
+          "position": 39,
+          "achievedAt": "2026-11-22T19:37:53Z",
+          "videoUrl": "https://www.youtube.com/watch?v=yLxlmn4tZIU",
+          "verified": false
+        },
+        {
+          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+          "levelName": "Tartarus",
+          "position": 113,
+          "achievedAt": "2026-02-15T01:54:42Z",
+          "videoUrl": "https://www.youtube.com/watch?v=n9t6sGWcapg",
           "verified": false
         }
       ]
@@ -29876,7 +29897,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-04-25T00:17:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=XdPVlvjgnh0",
           "verified": false
@@ -30397,7 +30418,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-06-08T21:37:24Z",
           "videoUrl": "https://www.youtube.com/watch?v=VdLakfCavVM",
           "verified": false
@@ -32353,13 +32374,233 @@
         }
       ]
     },
+    "6964849a-ca06-4310-a1e7-f3e2fd4bf112": {
+      "name": "[개섹스] 구아이",
+      "levels": [
+        {
+          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
+          "levelName": "zorin",
+          "position": 44,
+          "achievedAt": "2026-02-28T03:46:23Z",
+          "videoUrl": "https://www.youtube.com/watch?v=U19vmpenb9g&t=2s",
+          "verified": true
+        }
+      ]
+    },
+    "04f053a0-634f-4503-8b03-bd8c4d7539e5": {
+      "name": "chayok",
+      "levels": [
+        {
+          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
+          "levelName": "zorin",
+          "position": 44,
+          "achievedAt": "2026-04-05T12:00:05Z",
+          "videoUrl": "https://www.youtube.com/watch?v=VOsoC3ugCsI",
+          "verified": false
+        },
+        {
+          "levelId": "56d52163-e3e2-4357-9843-29002b100e07",
+          "levelName": "NOMAD",
+          "position": 62,
+          "achievedAt": "2026-06-13T12:00:39Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ou0ShR089is",
+          "verified": false
+        },
+        {
+          "levelId": "fe68a17e-503f-4d9c-bec0-fde6bd847a69",
+          "levelName": "Make Paul Dance",
+          "position": 91,
+          "achievedAt": "2026-11-11T12:00:35Z",
+          "videoUrl": "https://www.youtube.com/watch?v=fRkzkp1tQSE",
+          "verified": false
+        },
+        {
+          "levelId": "6f662d8e-ce54-4d7d-855d-d8fef3d3d13a",
+          "levelName": "Sanctity",
+          "position": 122,
+          "achievedAt": "2026-10-26T12:35:44Z",
+          "videoUrl": "https://www.youtube.com/watch?v=qL7pwAsPKEk",
+          "verified": false
+        },
+        {
+          "levelId": "f8b060e5-3bda-43ec-ba57-1b439863caa5",
+          "levelName": "NETWORK (Agat3)",
+          "position": 127,
+          "achievedAt": "2025-08-01T12:00:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=arO9j1krohY",
+          "verified": false
+        },
+        {
+          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
+          "levelName": "Shukketsu",
+          "position": 137,
+          "achievedAt": "2025-10-01T13:00:09Z",
+          "videoUrl": "https://www.youtube.com/watch?v=4XmMrOrQqWY",
+          "verified": false
+        },
+        {
+          "levelId": "b158e365-0f31-485e-816d-be35f8623bf2",
+          "levelName": "idontknowwhatthisis",
+          "position": 139,
+          "achievedAt": "2026-10-08T12:00:14Z",
+          "videoUrl": "https://www.youtube.com/watch?v=QYAXXxC7j7w",
+          "verified": false
+        },
+        {
+          "levelId": "c43eb1e4-b38d-466a-8da5-987204999072",
+          "levelName": "limbo but uwu ig idk",
+          "position": 144,
+          "achievedAt": "2026-05-17T12:00:22Z",
+          "videoUrl": "https://www.youtube.com/watch?v=m_aWdiJ6y_w",
+          "verified": false
+        }
+      ]
+    },
+    "5dd879ec-7ccb-40e6-935b-3667b4178af3": {
+      "name": "Vankley",
+      "levels": [
+        {
+          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
+          "levelName": "zorin",
+          "position": 44,
+          "achievedAt": "2026-05-06T20:54:30Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ZvLKrSQ6ois",
+          "verified": false
+        },
+        {
+          "levelId": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
+          "levelName": "THE JET ENGINE",
+          "position": 100,
+          "achievedAt": "2026-03-01T15:44:54Z",
+          "videoUrl": "https://www.youtube.com/watch?v=cHLTKGNhYok",
+          "verified": false
+        },
+        {
+          "levelId": "174221f2-19ab-48b4-8a81-50733db8bd3f",
+          "levelName": "Midnight",
+          "position": 102,
+          "achievedAt": "2026-01-23T17:50:12Z",
+          "videoUrl": "https://www.youtube.com/watch?v=K6oTsR2sSJ0",
+          "verified": false
+        },
+        {
+          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
+          "levelName": "Oblivion",
+          "position": 125,
+          "achievedAt": "2025-10-09T13:39:24Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Ne1b-zS88u4",
+          "verified": false
+        },
+        {
+          "levelId": "f8b060e5-3bda-43ec-ba57-1b439863caa5",
+          "levelName": "NETWORK (Agat3)",
+          "position": 127,
+          "achievedAt": "2025-11-29T16:03:55Z",
+          "videoUrl": "https://www.youtube.com/watch?v=14EY1wl4OMU",
+          "verified": false
+        },
+        {
+          "levelId": "2f954949-01cb-4946-be55-a8cb76b04794",
+          "levelName": "azure blast",
+          "position": 136,
+          "achievedAt": "2026-01-17T11:37:44Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Zb7OEbTjVME",
+          "verified": false
+        },
+        {
+          "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
+          "levelName": "Starlit Stroll",
+          "position": 147,
+          "achievedAt": "2025-09-10T16:21:05Z",
+          "videoUrl": "https://www.youtube.com/watch?v=nQ_HfUQ4jZ0",
+          "verified": false
+        },
+        {
+          "levelId": "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
+          "levelName": "DISCONNECT",
+          "position": 150,
+          "achievedAt": "2025-10-26T14:20:59Z",
+          "videoUrl": "https://www.youtube.com/watch?v=RvNkzNIKU7Q",
+          "verified": false
+        }
+      ]
+    },
+    "49f6415c-4067-48c4-b648-8f7a88454fad": {
+      "name": "Jarmuż",
+      "levels": [
+        {
+          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
+          "levelName": "zorin",
+          "position": 44,
+          "achievedAt": "2026-10-19T19:47:09Z",
+          "videoUrl": "https://www.youtube.com/watch?v=KCLPtdPVLW8",
+          "verified": false
+        },
+        {
+          "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
+          "levelName": "Saul Goodman",
+          "position": 71,
+          "achievedAt": "2026-01-15T10:47:59Z",
+          "videoUrl": "https://www.youtube.com/watch?v=u0BQ8UrGd-o",
+          "verified": false
+        },
+        {
+          "levelId": "4cfb07b5-3e6e-4d7e-9833-d7f013a85064",
+          "levelName": "The Plunge",
+          "position": 79,
+          "achievedAt": "2026-04-04T19:57:50Z",
+          "videoUrl": "https://www.youtube.com/watch?v=IMeI8_CE5X0",
+          "verified": false
+        },
+        {
+          "levelId": "46351fca-4eee-46c3-a8ac-c9f3d930e89d",
+          "levelName": "Belladonna",
+          "position": 85,
+          "achievedAt": "2026-11-14T23:07:02Z",
+          "videoUrl": "https://www.youtube.com/watch?v=a8Z4ZAjtNlA",
+          "verified": false
+        },
+        {
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 116,
+          "achievedAt": "2026-05-25T14:48:32Z",
+          "videoUrl": "https://www.youtube.com/watch?v=FZgGPptayrw",
+          "verified": false
+        },
+        {
+          "levelId": "f8b060e5-3bda-43ec-ba57-1b439863caa5",
+          "levelName": "NETWORK (Agat3)",
+          "position": 127,
+          "achievedAt": "2025-07-15T17:18:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Kw5PaXZtze4",
+          "verified": false
+        },
+        {
+          "levelId": "e1ac9cab-8dd7-438e-98c9-fd844b1f3da3",
+          "levelName": "SPIRIT OVERCLOCK",
+          "position": 135,
+          "achievedAt": "2026-08-21T22:05:27Z",
+          "videoUrl": "https://www.youtube.com/watch?v=tfWZ450HFKw",
+          "verified": false
+        },
+        {
+          "levelId": "7f6345fe-1f7b-4aaf-8cf6-a1e8f611f5bd",
+          "levelName": "Graceful",
+          "position": 145,
+          "achievedAt": "2026-04-27T15:36:14Z",
+          "videoUrl": "https://www.youtube.com/watch?v=kuY1NSewYp0",
+          "verified": false
+        }
+      ]
+    },
     "9bbc6706-d4b6-4a41-8dda-5b5ca0740763": {
       "name": "McCoco",
       "levels": [
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2025-08-31T13:22:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=DROMiCc2ZRM",
           "verified": true
@@ -32372,7 +32613,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-01-04T22:51:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=D0DhiKXeGXA",
           "verified": false
@@ -32513,7 +32754,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-02-28T22:56:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=j2DUNQBHbDU",
           "verified": false
@@ -32662,7 +32903,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-03-05T16:45:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=NYtJXK0w1ik",
           "verified": false
@@ -32699,7 +32940,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-04-03T07:57:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=M_yLnjuQSOA",
           "verified": false
@@ -32768,7 +33009,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-04-03T20:53:39Z",
           "videoUrl": "https://www.youtube.com/watch?v=cwHWYOG6ZfY",
           "verified": false
@@ -32965,7 +33206,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-04-11T10:37:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=Ts655SMIu1E",
           "verified": false
@@ -32994,7 +33235,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-05-30T04:15:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=c77oE0CN4R8",
           "verified": false
@@ -33007,7 +33248,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-06-27T00:50:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=0j-BqJnXJkc",
           "verified": false
@@ -33036,7 +33277,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-07-05T15:28:20Z",
           "videoUrl": "https://www.youtube.com/watch?v=J3cUBwWuuCY",
           "verified": false
@@ -33089,7 +33330,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-08-14T02:53:22Z",
           "videoUrl": "https://www.youtube.com/watch?v=jK28OxOT9NM",
           "verified": false
@@ -33158,7 +33399,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-09-22T18:00:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=WXCuG5Y8hxk",
           "verified": false
@@ -33203,7 +33444,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-09-23T20:13:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=5_Ff07wQNKM",
           "verified": false
@@ -33224,7 +33465,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-09-29T10:30:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=lW16tpyLBZE",
           "verified": false
@@ -33253,7 +33494,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-09-29T17:38:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=iVOEn-9EKmY",
           "verified": false
@@ -33354,7 +33595,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-09-30T18:00:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=po3KmLdMhuE",
           "verified": false
@@ -33399,7 +33640,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-10-20T18:43:51Z",
           "videoUrl": "https://www.youtube.com/watch?v=gLiGRvVKKOM",
           "verified": false
@@ -33412,7 +33653,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-10-26T20:00:09Z",
           "videoUrl": "https://www.youtube.com/watch?v=HAEufsF8ESI",
           "verified": false
@@ -33433,7 +33674,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-11-07T13:06:34Z",
           "videoUrl": "https://www.youtube.com/watch?v=VemCy0Hlazk",
           "verified": false
@@ -33486,7 +33727,7 @@
         {
           "levelId": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
           "levelName": "CHIL",
-          "position": 44,
+          "position": 46,
           "achievedAt": "2026-11-11T12:03:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=C-IxVUcC678",
           "verified": false
@@ -33521,226 +33762,6 @@
           "position": 147,
           "achievedAt": "2026-09-08T21:17:36Z",
           "videoUrl": "https://www.youtube.com/watch?v=0X7Vx8iUPEU",
-          "verified": false
-        }
-      ]
-    },
-    "6964849a-ca06-4310-a1e7-f3e2fd4bf112": {
-      "name": "[개섹스] 구아이",
-      "levels": [
-        {
-          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
-          "levelName": "zorin",
-          "position": 45,
-          "achievedAt": "2026-02-28T03:46:23Z",
-          "videoUrl": "https://www.youtube.com/watch?v=U19vmpenb9g&t=2s",
-          "verified": true
-        }
-      ]
-    },
-    "04f053a0-634f-4503-8b03-bd8c4d7539e5": {
-      "name": "chayok",
-      "levels": [
-        {
-          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
-          "levelName": "zorin",
-          "position": 45,
-          "achievedAt": "2026-04-05T12:00:05Z",
-          "videoUrl": "https://www.youtube.com/watch?v=VOsoC3ugCsI",
-          "verified": false
-        },
-        {
-          "levelId": "56d52163-e3e2-4357-9843-29002b100e07",
-          "levelName": "NOMAD",
-          "position": 62,
-          "achievedAt": "2026-06-13T12:00:39Z",
-          "videoUrl": "https://www.youtube.com/watch?v=ou0ShR089is",
-          "verified": false
-        },
-        {
-          "levelId": "fe68a17e-503f-4d9c-bec0-fde6bd847a69",
-          "levelName": "Make Paul Dance",
-          "position": 91,
-          "achievedAt": "2026-11-11T12:00:35Z",
-          "videoUrl": "https://www.youtube.com/watch?v=fRkzkp1tQSE",
-          "verified": false
-        },
-        {
-          "levelId": "6f662d8e-ce54-4d7d-855d-d8fef3d3d13a",
-          "levelName": "Sanctity",
-          "position": 122,
-          "achievedAt": "2026-10-26T12:35:44Z",
-          "videoUrl": "https://www.youtube.com/watch?v=qL7pwAsPKEk",
-          "verified": false
-        },
-        {
-          "levelId": "f8b060e5-3bda-43ec-ba57-1b439863caa5",
-          "levelName": "NETWORK (Agat3)",
-          "position": 127,
-          "achievedAt": "2025-08-01T12:00:06Z",
-          "videoUrl": "https://www.youtube.com/watch?v=arO9j1krohY",
-          "verified": false
-        },
-        {
-          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
-          "levelName": "Shukketsu",
-          "position": 137,
-          "achievedAt": "2025-10-01T13:00:09Z",
-          "videoUrl": "https://www.youtube.com/watch?v=4XmMrOrQqWY",
-          "verified": false
-        },
-        {
-          "levelId": "b158e365-0f31-485e-816d-be35f8623bf2",
-          "levelName": "idontknowwhatthisis",
-          "position": 139,
-          "achievedAt": "2026-10-08T12:00:14Z",
-          "videoUrl": "https://www.youtube.com/watch?v=QYAXXxC7j7w",
-          "verified": false
-        },
-        {
-          "levelId": "c43eb1e4-b38d-466a-8da5-987204999072",
-          "levelName": "limbo but uwu ig idk",
-          "position": 144,
-          "achievedAt": "2026-05-17T12:00:22Z",
-          "videoUrl": "https://www.youtube.com/watch?v=m_aWdiJ6y_w",
-          "verified": false
-        }
-      ]
-    },
-    "5dd879ec-7ccb-40e6-935b-3667b4178af3": {
-      "name": "Vankley",
-      "levels": [
-        {
-          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
-          "levelName": "zorin",
-          "position": 45,
-          "achievedAt": "2026-05-06T20:54:30Z",
-          "videoUrl": "https://www.youtube.com/watch?v=ZvLKrSQ6ois",
-          "verified": false
-        },
-        {
-          "levelId": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
-          "levelName": "THE JET ENGINE",
-          "position": 100,
-          "achievedAt": "2026-03-01T15:44:54Z",
-          "videoUrl": "https://www.youtube.com/watch?v=cHLTKGNhYok",
-          "verified": false
-        },
-        {
-          "levelId": "174221f2-19ab-48b4-8a81-50733db8bd3f",
-          "levelName": "Midnight",
-          "position": 102,
-          "achievedAt": "2026-01-23T17:50:12Z",
-          "videoUrl": "https://www.youtube.com/watch?v=K6oTsR2sSJ0",
-          "verified": false
-        },
-        {
-          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
-          "levelName": "Oblivion",
-          "position": 125,
-          "achievedAt": "2025-10-09T13:39:24Z",
-          "videoUrl": "https://www.youtube.com/watch?v=Ne1b-zS88u4",
-          "verified": false
-        },
-        {
-          "levelId": "f8b060e5-3bda-43ec-ba57-1b439863caa5",
-          "levelName": "NETWORK (Agat3)",
-          "position": 127,
-          "achievedAt": "2025-11-29T16:03:55Z",
-          "videoUrl": "https://www.youtube.com/watch?v=14EY1wl4OMU",
-          "verified": false
-        },
-        {
-          "levelId": "2f954949-01cb-4946-be55-a8cb76b04794",
-          "levelName": "azure blast",
-          "position": 136,
-          "achievedAt": "2026-01-17T11:37:44Z",
-          "videoUrl": "https://www.youtube.com/watch?v=Zb7OEbTjVME",
-          "verified": false
-        },
-        {
-          "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
-          "levelName": "Starlit Stroll",
-          "position": 147,
-          "achievedAt": "2025-09-10T16:21:05Z",
-          "videoUrl": "https://www.youtube.com/watch?v=nQ_HfUQ4jZ0",
-          "verified": false
-        },
-        {
-          "levelId": "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
-          "levelName": "DISCONNECT",
-          "position": 150,
-          "achievedAt": "2025-10-26T14:20:59Z",
-          "videoUrl": "https://www.youtube.com/watch?v=RvNkzNIKU7Q",
-          "verified": false
-        }
-      ]
-    },
-    "49f6415c-4067-48c4-b648-8f7a88454fad": {
-      "name": "Jarmuż",
-      "levels": [
-        {
-          "levelId": "ca07a223-dd23-437a-8aed-03a5df95f863",
-          "levelName": "zorin",
-          "position": 45,
-          "achievedAt": "2026-10-19T19:47:09Z",
-          "videoUrl": "https://www.youtube.com/watch?v=KCLPtdPVLW8",
-          "verified": false
-        },
-        {
-          "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
-          "levelName": "Saul Goodman",
-          "position": 71,
-          "achievedAt": "2026-01-15T10:47:59Z",
-          "videoUrl": "https://www.youtube.com/watch?v=u0BQ8UrGd-o",
-          "verified": false
-        },
-        {
-          "levelId": "4cfb07b5-3e6e-4d7e-9833-d7f013a85064",
-          "levelName": "The Plunge",
-          "position": 79,
-          "achievedAt": "2026-04-04T19:57:50Z",
-          "videoUrl": "https://www.youtube.com/watch?v=IMeI8_CE5X0",
-          "verified": false
-        },
-        {
-          "levelId": "46351fca-4eee-46c3-a8ac-c9f3d930e89d",
-          "levelName": "Belladonna",
-          "position": 85,
-          "achievedAt": "2026-11-14T23:07:02Z",
-          "videoUrl": "https://www.youtube.com/watch?v=a8Z4ZAjtNlA",
-          "verified": false
-        },
-        {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2026-05-25T14:48:32Z",
-          "videoUrl": "https://www.youtube.com/watch?v=FZgGPptayrw",
-          "verified": false
-        },
-        {
-          "levelId": "f8b060e5-3bda-43ec-ba57-1b439863caa5",
-          "levelName": "NETWORK (Agat3)",
-          "position": 127,
-          "achievedAt": "2025-07-15T17:18:06Z",
-          "videoUrl": "https://www.youtube.com/watch?v=Kw5PaXZtze4",
-          "verified": false
-        },
-        {
-          "levelId": "e1ac9cab-8dd7-438e-98c9-fd844b1f3da3",
-          "levelName": "SPIRIT OVERCLOCK",
-          "position": 135,
-          "achievedAt": "2026-08-21T22:05:27Z",
-          "videoUrl": "https://www.youtube.com/watch?v=tfWZ450HFKw",
-          "verified": false
-        },
-        {
-          "levelId": "7f6345fe-1f7b-4aaf-8cf6-a1e8f611f5bd",
-          "levelName": "Graceful",
-          "position": 145,
-          "achievedAt": "2026-04-27T15:36:14Z",
-          "videoUrl": "https://www.youtube.com/watch?v=kuY1NSewYp0",
           "verified": false
         }
       ]
@@ -51698,6 +51719,35 @@
         }
       ]
     },
+    "4214ced3-8f25-4bf6-8ca8-f11781961af5": {
+      "name": "Rezac",
+      "levels": [
+        {
+          "levelId": "46351fca-4eee-46c3-a8ac-c9f3d930e89d",
+          "levelName": "Belladonna",
+          "position": 85,
+          "achievedAt": "2026-10-13T09:16:53Z",
+          "videoUrl": "https://www.youtube.com/watch?v=aPlgnYypYGE",
+          "verified": false
+        },
+        {
+          "levelId": "994ebf0f-e54e-49e4-bb7d-24097535d19d",
+          "levelName": "Sonic Wave Infinity",
+          "position": 112,
+          "achievedAt": "2026-07-28T23:59:57Z",
+          "videoUrl": "https://www.youtube.com/watch?v=l7P2eG-kfgU",
+          "verified": false
+        },
+        {
+          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
+          "levelName": "Oblivion",
+          "position": 125,
+          "achievedAt": "2026-07-03T22:07:37Z",
+          "videoUrl": "https://www.youtube.com/watch?v=eJdWM8Kv0ws",
+          "verified": false
+        }
+      ]
+    },
     "b309057a-89a1-4044-9500-b27c68b46019": {
       "name": "Zoink Doink",
       "levels": [
@@ -55106,7 +55156,7 @@
       ]
     },
     "0679521b-3f0d-4682-82f4-56e490b3ac66": {
-      "name": "Detrezo",
+      "name": "Bradley",
       "levels": [
         {
           "levelId": "5ff9fbb4-05b0-42cf-87f0-808e3482f29a",
@@ -57572,19 +57622,6 @@
           "position": 134,
           "achievedAt": "2026-03-01T00:06:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=eguXqRnu_8M",
-          "verified": false
-        }
-      ]
-    },
-    "1e58b20b-5bc8-4fbb-ba16-57086796905a": {
-      "name": "Multi",
-      "levels": [
-        {
-          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
-          "levelName": "Tartarus",
-          "position": 113,
-          "achievedAt": "2026-02-15T01:54:42Z",
-          "videoUrl": "https://www.youtube.com/watch?v=n9t6sGWcapg",
           "verified": false
         }
       ]
@@ -60377,6 +60414,19 @@
           "position": 118,
           "achievedAt": "2026-06-29T17:41:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=8t1FWljgow4",
+          "verified": false
+        }
+      ]
+    },
+    "900e39bd-5cca-4b08-8788-0287a152feb9": {
+      "name": "windowentity",
+      "levels": [
+        {
+          "levelId": "7e39c9be-cbcc-4aff-a23c-08add685a336",
+          "levelName": "BPATA MPAKA",
+          "position": 118,
+          "achievedAt": "2026-12-01T03:42:38Z",
+          "videoUrl": "https://www.youtube.com/watch?v=E7v0JoBRQro",
           "verified": false
         }
       ]
