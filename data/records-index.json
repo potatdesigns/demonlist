@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:48:30.049Z",
+  "generatedAt": "2026-12-03T19:15:01.807Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -7820,6 +7820,14 @@
           "verified": false
         },
         {
+          "levelId": "c586d155-f78c-43f6-933c-3c11c4aa6600",
+          "levelName": "poocubed",
+          "position": 65,
+          "achievedAt": "2026-11-30T21:17:21Z",
+          "videoUrl": "https://www.youtube.com/watch?v=PH3nZipd5jE",
+          "verified": false
+        },
+        {
           "levelId": "0e3577a5-b567-4ea0-b39b-43920d3b7caf",
           "levelName": "Sevvend Clubstep",
           "position": 75,
@@ -7968,6 +7976,14 @@
           "verified": false
         },
         {
+          "levelId": "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
+          "levelName": "Ultra Paracosm",
+          "position": 21,
+          "achievedAt": "2026-12-01T18:00:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=2D2T8G9uMLM",
+          "verified": false
+        },
+        {
           "levelId": "45036980-77db-4bb5-9720-59ef3001a12e",
           "levelName": "andromeda",
           "position": 22,
@@ -7997,6 +8013,14 @@
           "position": 27,
           "achievedAt": "2025-03-25T17:38:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=-86PbtsEWv8",
+          "verified": false
+        },
+        {
+          "levelId": "c9227a33-a5d4-47d3-a025-a07781f228e1",
+          "levelName": "Abyss of Darkness",
+          "position": 31,
+          "achievedAt": "2026-11-24T18:00:07Z",
+          "videoUrl": "https://www.youtube.com/watch?v=vAeOO3LJ__Y",
           "verified": false
         },
         {
@@ -8069,6 +8093,14 @@
           "position": 51,
           "achievedAt": "2026-07-11T04:43:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=tL5lG172rr0",
+          "verified": false
+        },
+        {
+          "levelId": "7081880b-fe8c-4d3f-8557-a895b7aee521",
+          "levelName": "Snowbound",
+          "position": 53,
+          "achievedAt": "2026-11-16T18:00:08Z",
+          "videoUrl": "https://www.youtube.com/watch?v=enFFZ21MMgc",
           "verified": false
         },
         {
@@ -8192,6 +8224,14 @@
           "verified": false
         },
         {
+          "levelId": "345a0d2d-b272-4f17-9264-4ef3407f5314",
+          "levelName": "walter white",
+          "position": 89,
+          "achievedAt": "2026-09-26T02:31:12Z",
+          "videoUrl": "https://www.youtube.com/watch?v=aTk8kFgMBXM",
+          "verified": false
+        },
+        {
           "levelId": "52df535a-4674-4af7-8004-bcd5453883a9",
           "levelName": "The Yangire",
           "position": 96,
@@ -8253,6 +8293,14 @@
           "position": 116,
           "achievedAt": "2025-08-18T23:49:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=cagbJkg6NLo",
+          "verified": false
+        },
+        {
+          "levelId": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
+          "levelName": "Trickshot",
+          "position": 117,
+          "achievedAt": "2026-10-27T20:00:33Z",
+          "videoUrl": "https://www.youtube.com/watch?v=NxEI9ueJEr8",
           "verified": false
         },
         {
@@ -10246,6 +10294,14 @@
           "position": 41,
           "achievedAt": "2026-11-09T12:31:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=6kwJmpTItjY",
+          "verified": false
+        },
+        {
+          "levelId": "c586d155-f78c-43f6-933c-3c11c4aa6600",
+          "levelName": "poocubed",
+          "position": 65,
+          "achievedAt": "2026-11-27T15:28:39Z",
+          "videoUrl": "https://www.youtube.com/watch?v=f4Tai78ymAQ",
           "verified": false
         },
         {
@@ -16840,6 +16896,14 @@
           "achievedAt": "2025-03-15T19:53:23Z",
           "videoUrl": "https://www.youtube.com/watch?v=KRrgSi2E6Ps",
           "verified": false
+        },
+        {
+          "levelId": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
+          "levelName": "UNKNOWN",
+          "position": 134,
+          "achievedAt": "2026-11-26T15:52:16Z",
+          "videoUrl": "https://www.youtube.com/watch?v=RyWHefWMq1k",
+          "verified": false
         }
       ]
     },
@@ -19134,6 +19198,14 @@
           "position": 59,
           "achievedAt": "2025-12-21T20:08:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=GCdhBw9H76E",
+          "verified": false
+        },
+        {
+          "levelId": "c586d155-f78c-43f6-933c-3c11c4aa6600",
+          "levelName": "poocubed",
+          "position": 65,
+          "achievedAt": "2026-11-29T00:30:11Z",
+          "videoUrl": "https://www.youtube.com/watch?v=DGTZaJnpw_0",
           "verified": false
         },
         {
@@ -21767,6 +21839,14 @@
           "verified": false
         },
         {
+          "levelId": "68f7dca1-2735-431b-84f5-5fe940e27da8",
+          "levelName": "Fracture",
+          "position": 64,
+          "achievedAt": "2026-12-03T08:24:30Z",
+          "videoUrl": "https://www.youtube.com/watch?v=zGHDHtAxd38",
+          "verified": false
+        },
+        {
           "levelId": "c586d155-f78c-43f6-933c-3c11c4aa6600",
           "levelName": "poocubed",
           "position": 65,
@@ -21910,6 +21990,14 @@
           "position": 33,
           "achievedAt": "2026-08-12T21:50:49Z",
           "videoUrl": "https://www.youtube.com/watch?v=9dOZk275548",
+          "verified": false
+        },
+        {
+          "levelId": "007000f3-c6b4-440a-a4b3-af7e86e132e9",
+          "levelName": "Firework",
+          "position": 54,
+          "achievedAt": "2026-11-25T13:16:46Z",
+          "videoUrl": "https://www.youtube.com/watch?v=pfRK8TvXKkY",
           "verified": false
         },
         {
@@ -25578,6 +25666,14 @@
           "verified": false
         },
         {
+          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+          "levelName": "Tartarus",
+          "position": 113,
+          "achievedAt": "2026-08-03T17:26:11Z",
+          "videoUrl": "https://www.youtube.com/watch?v=UEdcS0jEXjs&t=1s",
+          "verified": false
+        },
+        {
           "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
           "levelName": "The Golden",
           "position": 123,
@@ -27316,6 +27412,14 @@
           "verified": false
         },
         {
+          "levelId": "c586d155-f78c-43f6-933c-3c11c4aa6600",
+          "levelName": "poocubed",
+          "position": 65,
+          "achievedAt": "2026-12-03T02:19:49Z",
+          "videoUrl": "https://www.youtube.com/watch?v=rF8EQSm9KxM",
+          "verified": false
+        },
+        {
           "levelId": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
           "levelName": "UNKNOWN",
           "position": 134,
@@ -27342,6 +27446,14 @@
           "position": 39,
           "achievedAt": "2026-08-11T16:26:09Z",
           "videoUrl": "https://www.youtube.com/watch?v=0tvTTumrexg",
+          "verified": false
+        },
+        {
+          "levelId": "94000633-1b00-4e52-ae77-48fab8aecf9d",
+          "levelName": "Edge of Destiny",
+          "position": 76,
+          "achievedAt": "2026-11-22T14:53:21Z",
+          "videoUrl": "https://www.youtube.com/watch?v=gWqMC9csZ9s",
           "verified": false
         },
         {
@@ -29109,6 +29221,19 @@
           "position": 39,
           "achievedAt": "2026-11-24T14:29:31Z",
           "videoUrl": "https://www.youtube.com/watch?v=AyT84fSd2rI",
+          "verified": false
+        }
+      ]
+    },
+    "af2046ac-4641-442e-82b2-e4a853ff6d78": {
+      "name": "RwandanRhubarb",
+      "levels": [
+        {
+          "levelId": "67708587-274e-4de8-9be9-55385bbcbc9f",
+          "levelName": "Slaughterhouse ",
+          "position": 39,
+          "achievedAt": "2026-11-26T21:27:30Z",
+          "videoUrl": "https://www.youtube.com/watch?v=rAKgWfPkLiI",
           "verified": false
         }
       ]
@@ -33733,6 +33858,14 @@
           "verified": false
         },
         {
+          "levelId": "51200df7-7a51-455c-b2c8-25cc6f6f0114",
+          "levelName": "NervHell",
+          "position": 58,
+          "achievedAt": "2026-12-03T01:58:37Z",
+          "videoUrl": "https://www.youtube.com/watch?v=KYzDoKryawI",
+          "verified": false
+        },
+        {
           "levelId": "7236da3d-a27b-4a7d-b3ac-aa2a6aff1119",
           "levelName": "Gaggatrondra",
           "position": 74,
@@ -34436,6 +34569,14 @@
           "position": 47,
           "achievedAt": "2026-10-08T19:48:01Z",
           "videoUrl": "https://www.youtube.com/watch?v=3Y7vrrgrluI",
+          "verified": false
+        },
+        {
+          "levelId": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
+          "levelName": "UNKNOWN",
+          "position": 134,
+          "achievedAt": "2026-11-27T17:33:23Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Yj0ufftQT_Y",
           "verified": false
         }
       ]
@@ -39761,6 +39902,43 @@
         }
       ]
     },
+    "4aa7953e-3983-4b0b-88ea-62bc7a0895c9": {
+      "name": "Alejandro17",
+      "levels": [
+        {
+          "levelId": "c40aeba7-841e-47e8-8c05-9e02dddedb83",
+          "levelName": "Loops of Fury",
+          "position": 63,
+          "achievedAt": "2026-11-27T20:00:08Z",
+          "videoUrl": "https://www.youtube.com/watch?v=EsXgBU8iVTY",
+          "verified": false
+        },
+        {
+          "levelId": "52df535a-4674-4af7-8004-bcd5453883a9",
+          "levelName": "The Yangire",
+          "position": 96,
+          "achievedAt": "2025-06-25T22:00:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=NoZ-Yn7U5Ow",
+          "verified": false
+        },
+        {
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 116,
+          "achievedAt": "2026-02-28T20:02:31Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ukTc6oqfdpM",
+          "verified": false
+        },
+        {
+          "levelId": "e8324cab-fc88-47c0-993d-87ce9de64a00",
+          "levelName": "paranoia (amplitron)",
+          "position": 146,
+          "achievedAt": "2026-04-16T18:46:42Z",
+          "videoUrl": "https://www.youtube.com/watch?v=2yqKiPY4oEE",
+          "verified": false
+        }
+      ]
+    },
     "b3d6b4a4-88b2-4dd9-bee9-46fa7cd2333e": {
       "name": "nik14k",
       "levels": [
@@ -41648,6 +41826,19 @@
         }
       ]
     },
+    "4f3e8d31-3564-47e7-8a63-a9ee7c8d44b5": {
+      "name": "Batthumbs",
+      "levels": [
+        {
+          "levelId": "c586d155-f78c-43f6-933c-3c11c4aa6600",
+          "levelName": "poocubed",
+          "position": 65,
+          "achievedAt": "2026-11-27T06:21:40Z",
+          "videoUrl": "https://www.youtube.com/watch?v=rUa941gPuW8",
+          "verified": false
+        }
+      ]
+    },
     "5a57a762-dce8-4a6a-b18c-5832a8eee55c": {
       "name": "Blebae",
       "levels": [
@@ -42574,6 +42765,35 @@
           "position": 67,
           "achievedAt": "2026-10-09T20:25:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=2s4aWdsT0x4",
+          "verified": false
+        }
+      ]
+    },
+    "60ea5157-7b7f-488d-b73d-0581d682f710": {
+      "name": "Liz",
+      "levels": [
+        {
+          "levelId": "4fac9298-93ae-4553-abe9-72a562567318",
+          "levelName": "MINUSdry",
+          "position": 67,
+          "achievedAt": "2026-12-02T01:29:11Z",
+          "videoUrl": "https://www.youtube.com/watch?v=F1zH_-JaVQw",
+          "verified": false
+        },
+        {
+          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+          "levelName": "Tartarus",
+          "position": 113,
+          "achievedAt": "2026-08-20T21:41:08Z",
+          "videoUrl": "https://www.youtube.com/watch?v=qrm-rf2Uh9A",
+          "verified": false
+        },
+        {
+          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
+          "levelName": "Oblivion",
+          "position": 125,
+          "achievedAt": "2026-10-18T08:08:58Z",
+          "videoUrl": "https://www.youtube.com/watch?v=TvKQIgp4t68",
           "verified": false
         }
       ]
@@ -45253,6 +45473,14 @@
           "verified": false
         },
         {
+          "levelId": "6f662d8e-ce54-4d7d-855d-d8fef3d3d13a",
+          "levelName": "Sanctity",
+          "position": 122,
+          "achievedAt": "2026-11-29T01:07:17Z",
+          "videoUrl": "https://www.youtube.com/watch?v=RXeK8z4yY0c",
+          "verified": false
+        },
+        {
           "levelId": "aa141ae4-eb2e-4fa2-a26b-a244d070e54b",
           "levelName": "Verdant Landscape",
           "position": 130,
@@ -47104,6 +47332,14 @@
           "position": 93,
           "achievedAt": "2026-06-25T03:23:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=WpuUCrA5Jso",
+          "verified": false
+        },
+        {
+          "levelId": "d7373b5b-fa60-4b67-9683-cf3c1f088a8d",
+          "levelName": "Climax",
+          "position": 97,
+          "achievedAt": "2026-11-27T22:34:10Z",
+          "videoUrl": "https://www.youtube.com/watch?v=bNr1-PIQUKU",
           "verified": false
         },
         {
@@ -51702,6 +51938,14 @@
           "verified": false
         },
         {
+          "levelId": "6f662d8e-ce54-4d7d-855d-d8fef3d3d13a",
+          "levelName": "Sanctity",
+          "position": 122,
+          "achievedAt": "2026-11-27T18:30:29Z",
+          "videoUrl": "https://www.youtube.com/watch?v=EFu3J6MFrPA",
+          "verified": false
+        },
+        {
           "levelId": "f8b060e5-3bda-43ec-ba57-1b439863caa5",
           "levelName": "NETWORK (Agat3)",
           "position": 127,
@@ -52150,6 +52394,27 @@
           "position": 146,
           "achievedAt": "2026-04-16T11:32:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=O2wfla_1JjI",
+          "verified": false
+        }
+      ]
+    },
+    "2acc7ee3-172b-484d-a931-09a662cf4cd1": {
+      "name": "KoHzi",
+      "levels": [
+        {
+          "levelId": "5dd207e6-8773-471c-a153-4fae56250ad4",
+          "levelName": "Wavterminal",
+          "position": 88,
+          "achievedAt": "2026-11-28T09:08:41Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ZAoaO9-ub6o",
+          "verified": false
+        },
+        {
+          "levelId": "c43eb1e4-b38d-466a-8da5-987204999072",
+          "levelName": "limbo but uwu ig idk",
+          "position": 144,
+          "achievedAt": "2026-08-03T11:13:40Z",
+          "videoUrl": "https://www.youtube.com/watch?v=A5JABOOqNWs",
           "verified": false
         }
       ]
@@ -52894,35 +53159,6 @@
           "position": 96,
           "achievedAt": "2025-03-22T00:38:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=j6wBRcy7PjE",
-          "verified": false
-        }
-      ]
-    },
-    "4aa7953e-3983-4b0b-88ea-62bc7a0895c9": {
-      "name": "Alejandro17",
-      "levels": [
-        {
-          "levelId": "52df535a-4674-4af7-8004-bcd5453883a9",
-          "levelName": "The Yangire",
-          "position": 96,
-          "achievedAt": "2025-06-25T22:00:06Z",
-          "videoUrl": "https://www.youtube.com/watch?v=NoZ-Yn7U5Ow",
-          "verified": false
-        },
-        {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2026-02-28T20:02:31Z",
-          "videoUrl": "https://www.youtube.com/watch?v=ukTc6oqfdpM",
-          "verified": false
-        },
-        {
-          "levelId": "e8324cab-fc88-47c0-993d-87ce9de64a00",
-          "levelName": "paranoia (amplitron)",
-          "position": 146,
-          "achievedAt": "2026-04-16T18:46:42Z",
-          "videoUrl": "https://www.youtube.com/watch?v=2yqKiPY4oEE",
           "verified": false
         }
       ]
@@ -56341,6 +56577,14 @@
           "achievedAt": "2026-10-20T02:15:52Z",
           "videoUrl": "https://www.youtube.com/watch?v=WKKozkO-T1k",
           "verified": false
+        },
+        {
+          "levelId": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
+          "levelName": "UNKNOWN",
+          "position": 134,
+          "achievedAt": "2026-11-29T01:20:21Z",
+          "videoUrl": "https://www.youtube.com/watch?v=uKfx4Z3cYxg",
+          "verified": false
         }
       ]
     },
@@ -56495,6 +56739,19 @@
           "position": 112,
           "achievedAt": "2026-11-19T05:05:39.647595Z",
           "videoUrl": "https://www.bilibili.com/video/BV1aEW96AEhg",
+          "verified": false
+        }
+      ]
+    },
+    "4e7d6d27-ca3f-4bc4-8b43-6f03e0f0504b": {
+      "name": "Fidevur",
+      "levels": [
+        {
+          "levelId": "994ebf0f-e54e-49e4-bb7d-24097535d19d",
+          "levelName": "Sonic Wave Infinity",
+          "position": 112,
+          "achievedAt": "2026-11-20T03:42:04Z",
+          "videoUrl": "https://www.youtube.com/watch?v=12E1LH8o3NA",
           "verified": false
         }
       ]
@@ -58453,27 +58710,6 @@
         }
       ]
     },
-    "60ea5157-7b7f-488d-b73d-0581d682f710": {
-      "name": "Liz",
-      "levels": [
-        {
-          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
-          "levelName": "Tartarus",
-          "position": 113,
-          "achievedAt": "2026-08-20T21:41:08Z",
-          "videoUrl": "https://www.youtube.com/watch?v=qrm-rf2Uh9A",
-          "verified": false
-        },
-        {
-          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
-          "levelName": "Oblivion",
-          "position": 125,
-          "achievedAt": "2026-10-18T08:08:58Z",
-          "videoUrl": "https://www.youtube.com/watch?v=TvKQIgp4t68",
-          "verified": false
-        }
-      ]
-    },
     "8cbfd068-cc61-488b-8488-2a88d1da9d6b": {
       "name": "hydraniac",
       "levels": [
@@ -59586,6 +59822,19 @@
           "position": 114,
           "achievedAt": "2026-11-15T22:20:52Z",
           "videoUrl": "https://www.youtube.com/watch?v=vTJkr60mSQg&t=29s",
+          "verified": false
+        }
+      ]
+    },
+    "5aa53945-4249-4a50-9e56-f0348363de11": {
+      "name": "BURST",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 114,
+          "achievedAt": "2026-12-02T01:54:35Z",
+          "videoUrl": "https://www.youtube.com/watch?v=AwHmLYYCHx4",
           "verified": false
         }
       ]
@@ -66642,6 +66891,14 @@
           "achievedAt": "2026-08-13T20:04:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=Jvar0ALEqWQ",
           "verified": false
+        },
+        {
+          "levelId": "e8324cab-fc88-47c0-993d-87ce9de64a00",
+          "levelName": "paranoia (amplitron)",
+          "position": 146,
+          "achievedAt": "2026-11-25T04:36:11Z",
+          "videoUrl": "https://www.youtube.com/watch?v=2GkZ3TvEzbM",
+          "verified": false
         }
       ]
     },
@@ -67990,19 +68247,6 @@
           "position": 144,
           "achievedAt": "2026-06-23T07:32:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=i8e7qoj7jCk",
-          "verified": false
-        }
-      ]
-    },
-    "2acc7ee3-172b-484d-a931-09a662cf4cd1": {
-      "name": "KoHzi",
-      "levels": [
-        {
-          "levelId": "c43eb1e4-b38d-466a-8da5-987204999072",
-          "levelName": "limbo but uwu ig idk",
-          "position": 144,
-          "achievedAt": "2026-08-03T11:13:40Z",
-          "videoUrl": "https://www.youtube.com/watch?v=A5JABOOqNWs",
           "verified": false
         }
       ]
