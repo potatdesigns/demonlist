@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:30:50.613Z",
+  "generatedAt": "2026-12-04T22:51:44.928Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -227873,6 +227873,11 @@
         "date": "2026-12-03",
         "position": 594,
         "reason": "Moved down — Harmony was placed at #199"
+      },
+      {
+        "date": "2026-12-04",
+        "position": 595,
+        "reason": "Moved down — TIGERS EYE was placed at #579"
       }
     ],
     "2e3ab25d-7517-48f4-a319-0dcaee9dd55e": [
@@ -276401,6 +276406,11 @@
         "date": "2026-12-03",
         "position": 652,
         "reason": "Moved down — Harmony was placed at #199"
+      },
+      {
+        "date": "2026-12-04",
+        "position": 653,
+        "reason": "Moved down — TIGERS EYE was placed at #579"
       }
     ],
     "6e4aa435-2b39-44c4-9788-396a98487c4d": [
@@ -307680,6 +307690,11 @@
         "date": "2026-12-03",
         "position": 612,
         "reason": "Moved down — Harmony was placed at #199"
+      },
+      {
+        "date": "2026-12-04",
+        "position": 613,
+        "reason": "Moved down — TIGERS EYE was placed at #579"
       }
     ],
     "eb481554-c20d-4d2f-8465-054ce87a1a2d": [
@@ -328443,6 +328458,11 @@
         "date": "2026-12-03",
         "position": 777,
         "reason": "Moved down — Harmony was placed at #199"
+      },
+      {
+        "date": "2026-12-04",
+        "position": 778,
+        "reason": "Moved down — TIGERS EYE was placed at #579"
       }
     ],
     "01e17fa2-f8e4-4639-b2db-3bac3101846a": [
@@ -371241,6 +371261,21 @@
         "date": "2026-12-03",
         "position": 1401,
         "reason": "Moved down — Harmony was placed at #199"
+      },
+      {
+        "date": "2026-12-04",
+        "position": 1402,
+        "reason": "Moved down — R o s e was placed at #1266"
+      },
+      {
+        "date": "2026-12-04",
+        "position": 1403,
+        "reason": "Moved down — Pharmacodynamix was placed at #1200"
+      },
+      {
+        "date": "2026-12-04",
+        "position": 1404,
+        "reason": "Moved down — TIGERS EYE was placed at #579"
       }
     ],
     "2b21bef2-3eba-489c-bac2-59ff8d74f0e1": [
@@ -429801,6 +429836,7 @@
       "3071446b-01ba-4487-842a-fd33c340a776",
       "87b0b0a1-c13f-4e9e-aa91-224308c81340",
       "3d21d152-f67a-4698-a4a8-225b1fabbc77",
+      "40bcb305-39c9-45e6-8e79-8e50a3964577",
       "799ca5cc-14ef-455f-a4f3-08d4e5d25d52",
       "6fa4322e-c843-4bee-859d-6aa646865999",
       "07e7fddf-ba84-4187-9721-129ca27151c9",
@@ -430414,7 +430450,6 @@
       "d3658529-0427-4a3c-992f-7d2a8b0e1ecd",
       "2bec1e7e-c26e-4870-b367-8f7e8b0f2a2e",
       "e42579a4-27f5-4a67-8219-791fd6b862a8",
-      "9e13220e-3656-4f3d-a7cd-34cb395288ab",
       "e9f90d40-2901-4554-ad25-db652cb04f7b",
       "18dae64e-c02e-4733-b08b-335f39176cbd",
       "e2f1f483-f68e-49a0-99eb-a0cfd58bba4b",
@@ -430423,8 +430458,10 @@
       "57db1e50-455a-489c-ba05-66f0d5202736",
       "17b696e6-96e8-4a69-96f8-f931aa870bfd",
       "5dfb7313-ece0-4d3b-9fde-bff319e9cce8",
+      "6025837e-1fea-47d6-9041-93d8c8c11c86",
       "ad48a7ec-8aad-4263-ba3f-b6348c44daee",
       "94b43263-83d1-4782-9cea-221cc87e608f",
+      "9e13220e-3656-4f3d-a7cd-34cb395288ab",
       "38705ba3-9d2e-44b4-b843-7b28c892eb24",
       "18450909-c2e7-48d5-9c1c-eec749cd7ee1",
       "2ea0cc23-a26b-41f8-acb2-6fe6853e9055",
@@ -430488,6 +430525,7 @@
       "7cad8984-ff25-4c38-9b69-983909a6ed81",
       "282b21dc-4b14-47bd-941b-b594422ff28a",
       "7640baad-3ea7-4027-a166-6ddd58857032",
+      "b06f9b6f-d999-45dd-8697-b9e74b16c4ab",
       "38ad5ac6-dc63-4475-aab7-e4936378422f",
       "2da9aad9-b7f4-4181-8bbb-5b74c0712bdf",
       "8b63f2fb-f222-4407-a420-becb866c5c4b",
@@ -430635,6 +430673,7 @@
       "ac14d48b-d29f-41f6-aa2a-04d3c7a2a892",
       "8f0e2151-7987-4798-be94-eccb326c4fc3",
       "ccb71209-cc05-4176-804e-e697331443e1",
+      "74b0d351-3c2c-401b-968b-55ab157382a5",
       "f54cb1da-2675-4cf6-ba6c-a88035a35441",
       "ee5b1d6b-4d06-4ce6-a765-f67683d27ad5",
       "f9704982-0812-4f5c-893a-8d6958429eba",
@@ -430727,6 +430766,7 @@
       "e0d81e78-95b8-4a76-bb04-3b07c8778dbe",
       "bf0c0ffe-47ac-4031-9c8d-edc6e2ffc087",
       "63d3cf60-8e40-4149-bb5e-7f5f3f175eaa",
+      "a105c7d3-aec8-4e46-89a5-2b3cf82fca75",
       "84dba6de-69c5-43ff-acf1-aac44674a09a",
       "cf7da6bc-4a05-4a64-96d5-b2b84a59b21d",
       "a887ee27-9a2d-49c0-85e5-8e8edfadff94",
@@ -430796,6 +430836,7 @@
       "0f6111c3-4765-4644-aa60-d555602e2b24",
       "4d44eb1f-ed72-4e95-8bee-596bf774dffd",
       "512a27f9-3afe-4cfe-9912-b975adcacc06",
+      "c302dfe2-97dc-4656-991b-cd0097faaccb",
       "6f814f2f-f65e-4db4-89b6-0522730f0db2",
       "7d4f485b-c235-4452-b713-f8616ad7f5e5",
       "55caba2f-6833-4124-b203-2612424e2e32",
@@ -430822,7 +430863,6 @@
       "98427aa8-c8bd-4c06-9d67-d19bf516add0",
       "64b2f486-dffd-45de-b293-6e504c6f5288",
       "5f0f9df0-5cfd-412b-88cf-a5fc7837f513",
-      "c302dfe2-97dc-4656-991b-cd0097faaccb",
       "74ed6c78-357e-4626-803b-6c378126ea8a",
       "30bbe5fb-10a5-49b5-9f3c-fa615ee40cc7",
       "5095bed6-806c-4963-9b0d-d120e9a0e7f4",
@@ -430870,6 +430910,7 @@
       "25b00ea2-39f9-40b2-90ff-caf9f86943b3",
       "a36b06ea-9973-40c3-a753-8fa5fe8735bc",
       "b9b3d7ed-0cf1-4906-a367-414d59ae083a",
+      "7abbef78-43ba-44eb-bf8f-85cf3dd24df3",
       "66ceb77d-900b-4fbb-95ea-cd567250eb0c",
       "d2dd87f6-7b00-44ae-bf8f-ca610e08df48",
       "fedf5860-8cb3-44e0-976e-c8a46caa6fbc",
@@ -430890,7 +430931,6 @@
       "eb8a576c-df19-4d86-b5b2-b8a60856072a",
       "c716c7cf-70a9-44c6-8858-b091f653845f",
       "7baed450-39e6-4dce-a165-b811607cafd3",
-      "7abbef78-43ba-44eb-bf8f-85cf3dd24df3",
       "94c1d395-28a9-427d-bb37-93bb4734aa09",
       "c73de78d-126f-4e62-8179-0b579900bcc8",
       "c185313f-d652-4728-85bb-75ec9e46e551",
@@ -433073,6 +433113,6 @@
       "d1eff989-5c3f-4c16-b32f-5e82600a55d0": "Ichor (GabriV4)",
       "22f3a628-3d0b-4bfb-aa95-b73fb19c3899": "Nine Circles"
     },
-    "lastEventFingerprint": "2026-12-03T18:17:04.270671Z|68dbae85-88cb-4a65-ac8d-98243ff98abb|{\"Placed\":{\"new_position\":199,\"status\":\"MainList\"}}"
+    "lastEventFingerprint": "2026-12-04T21:19:49.784926Z|c302dfe2-97dc-4656-991b-cd0097faaccb|{\"Raised\":{\"new_position\":1579,\"old_position\":1605}}"
   }
 }

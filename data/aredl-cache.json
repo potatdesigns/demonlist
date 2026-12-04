@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:29:40.391Z",
+  "generatedAt": "2026-12-04T22:51:44.632Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -7659,7 +7659,7 @@
       "name": "Edge of Destiny",
       "position": 76,
       "publisher_id": "ef0369da-d291-49c5-8059-7d212f6a30fb",
-      "points": 2748,
+      "points": 2754,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 89187968,
