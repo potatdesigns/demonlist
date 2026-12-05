@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:04:27.131Z",
+  "generatedAt": "2026-12-05T23:45:04.364Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -28332,6 +28332,14 @@
           "achievedAt": "2026-08-24T14:46:30Z",
           "videoUrl": "https://www.youtube.com/watch?v=t3EBE6KKihA",
           "verified": false
+        },
+        {
+          "levelId": "e8324cab-fc88-47c0-993d-87ce9de64a00",
+          "levelName": "paranoia (amplitron)",
+          "position": 146,
+          "achievedAt": "2026-12-05T22:05:15Z",
+          "videoUrl": "https://www.youtube.com/watch?v=V7tXWZsI37w",
+          "verified": false
         }
       ]
     },
@@ -40409,7 +40417,7 @@
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
           "position": 115,
-          "achievedAt": "2026-08-13T15:22:20.958569Z",
+          "achievedAt": "2025-05-28T15:22:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=QTY43Y0S5sc",
           "verified": false
         }
@@ -43403,51 +43411,6 @@
           "position": 140,
           "achievedAt": "2026-06-23T02:08:45Z",
           "videoUrl": "https://www.youtube.com/watch?v=__j7L-RW-NE",
-          "verified": false
-        }
-      ]
-    },
-    "c0f04e21-9095-4b69-bf99-e5f0331e823e": {
-      "name": "delete my profile",
-      "levels": [
-        {
-          "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
-          "levelName": "The Hallucination",
-          "position": 69,
-          "achievedAt": "2025-10-20T19:17:51Z",
-          "videoUrl": "https://www.youtube.com/watch?v=-_JpRSApsV4",
-          "verified": false
-        },
-        {
-          "levelId": "994ebf0f-e54e-49e4-bb7d-24097535d19d",
-          "levelName": "Sonic Wave Infinity",
-          "position": 112,
-          "achievedAt": "2024-10-05T23:09:22Z",
-          "videoUrl": "https://www.youtube.com/watch?v=plxI5dqCTKA",
-          "verified": false
-        },
-        {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2025-06-05T00:01:55Z",
-          "videoUrl": "https://www.youtube.com/watch?v=EylLFmiCGCA",
-          "verified": false
-        },
-        {
-          "levelId": "aa141ae4-eb2e-4fa2-a26b-a244d070e54b",
-          "levelName": "Verdant Landscape",
-          "position": 130,
-          "achievedAt": "2026-10-16T17:56:50Z",
-          "videoUrl": "https://www.youtube.com/watch?v=mZkzNwZZsvg",
-          "verified": false
-        },
-        {
-          "levelId": "48ef05df-7d3d-4653-8fdd-8cc67917c3b2",
-          "levelName": "Aerial Gleam",
-          "position": 140,
-          "achievedAt": "2026-10-08T20:37:11Z",
-          "videoUrl": "https://www.youtube.com/watch?v=YQR8H1wPBco",
           "verified": false
         }
       ]
@@ -56913,6 +56876,14 @@
           "verified": false
         },
         {
+          "levelId": "6f662d8e-ce54-4d7d-855d-d8fef3d3d13a",
+          "levelName": "Sanctity",
+          "position": 122,
+          "achievedAt": "2026-12-04T17:59:44Z",
+          "videoUrl": "https://www.youtube.com/watch?v=apt9DpIUrY4",
+          "verified": false
+        },
+        {
           "levelId": "48ef05df-7d3d-4653-8fdd-8cc67917c3b2",
           "levelName": "Aerial Gleam",
           "position": 140,
@@ -58668,6 +58639,14 @@
           "position": 113,
           "achievedAt": "2026-07-24T22:06:43Z",
           "videoUrl": "https://www.youtube.com/watch?v=SPEXUUh5O38&list=PLC37eP8x1n9YdArtmJmRw0rSCuwVAib-z",
+          "verified": false
+        },
+        {
+          "levelId": "c43eb1e4-b38d-466a-8da5-987204999072",
+          "levelName": "limbo but uwu ig idk",
+          "position": 144,
+          "achievedAt": "2026-10-22T06:39:00Z",
+          "videoUrl": "https://www.youtube.com/watch?v=1jiCpQ2nx-8&list=PLC37eP8x1n9YdArtmJmRw0rSCuwVAib-z",
           "verified": false
         }
       ]
