@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:04:38.457Z",
+  "generatedAt": "2026-12-06T23:50:34.795Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -2362,6 +2362,14 @@
           "position": 7,
           "achievedAt": "2026-09-22T00:01:39Z",
           "videoUrl": "https://www.youtube.com/watch?v=YpjpGexYG4M",
+          "verified": false
+        },
+        {
+          "levelId": "67708587-274e-4de8-9be9-55385bbcbc9f",
+          "levelName": "Slaughterhouse ",
+          "position": 39,
+          "achievedAt": "2026-10-15T22:50:24Z",
+          "videoUrl": "https://www.youtube.com/watch?v=0tRrpVLBt3I",
           "verified": false
         },
         {
@@ -10276,6 +10284,14 @@
           "verified": false
         },
         {
+          "levelId": "51200df7-7a51-455c-b2c8-25cc6f6f0114",
+          "levelName": "NervHell",
+          "position": 58,
+          "achievedAt": "2026-11-30T23:00:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=4YwAbUwxceI",
+          "verified": false
+        },
+        {
           "levelId": "c586d155-f78c-43f6-933c-3c11c4aa6600",
           "levelName": "poocubed",
           "position": 65,
@@ -16970,6 +16986,14 @@
           "verified": false
         },
         {
+          "levelId": "994ebf0f-e54e-49e4-bb7d-24097535d19d",
+          "levelName": "Sonic Wave Infinity",
+          "position": 112,
+          "achievedAt": "2026-11-29T20:29:00Z",
+          "videoUrl": "https://www.youtube.com/watch?v=sMoUohuNAug",
+          "verified": false
+        },
+        {
           "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
           "levelName": "Tartarus",
           "position": 113,
@@ -18735,6 +18759,14 @@
           "position": 97,
           "achievedAt": "2026-09-28T20:24:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=r_v7l8G3bLI",
+          "verified": false
+        },
+        {
+          "levelId": "80533210-51be-417f-a492-22edff194d94",
+          "levelName": "Cimmerian Shade",
+          "position": 104,
+          "achievedAt": "2026-11-25T22:58:27Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ROI0WCp2UTo",
           "verified": false
         },
         {
@@ -23573,6 +23605,14 @@
           "position": 39,
           "achievedAt": "2023-10-14T18:01:29Z",
           "videoUrl": "https://www.youtube.com/watch?v=pRUREppfhQc&t=39s",
+          "verified": false
+        },
+        {
+          "levelId": "94000633-1b00-4e52-ae77-48fab8aecf9d",
+          "levelName": "Edge of Destiny",
+          "position": 76,
+          "achievedAt": "2026-11-30T19:35:43Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ScsTAZ-XsNY",
           "verified": false
         },
         {
@@ -28755,35 +28795,6 @@
         }
       ]
     },
-    "bba39947-67f3-4e26-893a-45fabae14118": {
-      "name": "AJXPROGD",
-      "levels": [
-        {
-          "levelId": "67708587-274e-4de8-9be9-55385bbcbc9f",
-          "levelName": "Slaughterhouse ",
-          "position": 39,
-          "achievedAt": "2026-11-01T05:39:56Z",
-          "videoUrl": "https://www.youtube.com/watch?v=VdzsEqmd7q8",
-          "verified": false
-        },
-        {
-          "levelId": "994ebf0f-e54e-49e4-bb7d-24097535d19d",
-          "levelName": "Sonic Wave Infinity",
-          "position": 112,
-          "achievedAt": "2026-11-21T02:07:52Z",
-          "videoUrl": "https://www.youtube.com/watch?v=9qIDMcKKXE8",
-          "verified": false
-        },
-        {
-          "levelId": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
-          "levelName": "UNKNOWN",
-          "position": 134,
-          "achievedAt": "2026-11-07T20:51:32Z",
-          "videoUrl": "https://www.youtube.com/watch?v=f5TCwTe11G8",
-          "verified": false
-        }
-      ]
-    },
     "2ffcedc4-38d1-43d2-8f14-62b5f9ddf608": {
       "name": "Serpent",
       "levels": [
@@ -33740,6 +33751,14 @@
           "verified": false
         },
         {
+          "levelId": "414afb01-7ce8-4237-ba08-5da2ed4ee3ef",
+          "levelName": "Between Duality",
+          "position": 107,
+          "achievedAt": "2026-12-06T18:43:17Z",
+          "videoUrl": "https://www.youtube.com/watch?v=pzD9abuZ8ok",
+          "verified": false
+        },
+        {
           "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
           "levelName": "Oblivion",
           "position": 125,
@@ -35738,6 +35757,123 @@
           "position": 141,
           "achievedAt": "2025-12-02T01:58:40Z",
           "videoUrl": "https://www.youtube.com/watch?v=0FoHBAUmyXk",
+          "verified": false
+        }
+      ]
+    },
+    "c44ece97-8eee-484e-be7f-120cf1648173": {
+      "name": "Hudcrafter",
+      "levels": [
+        {
+          "levelId": "7081880b-fe8c-4d3f-8557-a895b7aee521",
+          "levelName": "Snowbound",
+          "position": 53,
+          "achievedAt": "2026-09-29T02:00:05Z",
+          "videoUrl": "https://www.youtube.com/watch?v=QV9bZhtZPHk",
+          "verified": false
+        },
+        {
+          "levelId": "c586d155-f78c-43f6-933c-3c11c4aa6600",
+          "levelName": "poocubed",
+          "position": 65,
+          "achievedAt": "2026-10-30T02:00:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=GMCynmntuyY",
+          "verified": false
+        },
+        {
+          "levelId": "4cfb07b5-3e6e-4d7e-9833-d7f013a85064",
+          "levelName": "The Plunge",
+          "position": 79,
+          "achievedAt": "2026-10-17T23:20:40Z",
+          "videoUrl": "https://www.youtube.com/watch?v=PfYIPR1CRxs",
+          "verified": false
+        },
+        {
+          "levelId": "21bb5019-d59c-4f9b-94de-281cf4b0ced7",
+          "levelName": "LIMBO",
+          "position": 82,
+          "achievedAt": "2026-07-13T04:03:44Z",
+          "videoUrl": "https://www.youtube.com/watch?v=n2xqwX1fl6I",
+          "verified": false
+        },
+        {
+          "levelId": "9c12bb17-9512-4771-b6e9-9e51c819ed01",
+          "levelName": "Coalescence",
+          "position": 101,
+          "achievedAt": "2026-04-01T00:53:31Z",
+          "videoUrl": "https://www.youtube.com/watch?v=-gUWtXUOkh0",
+          "verified": false
+        },
+        {
+          "levelId": "174221f2-19ab-48b4-8a81-50733db8bd3f",
+          "levelName": "Midnight",
+          "position": 102,
+          "achievedAt": "2026-06-26T00:00:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=9HkVt0vOtls",
+          "verified": false
+        },
+        {
+          "levelId": "994ebf0f-e54e-49e4-bb7d-24097535d19d",
+          "levelName": "Sonic Wave Infinity",
+          "position": 112,
+          "achievedAt": "2026-08-01T04:10:15Z",
+          "videoUrl": "https://www.youtube.com/watch?v=V4yWeqSO94c",
+          "verified": false
+        },
+        {
+          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+          "levelName": "Tartarus",
+          "position": 113,
+          "achievedAt": "2026-08-27T03:19:04Z",
+          "videoUrl": "https://www.youtube.com/watch?v=eFfH49M8U1k",
+          "verified": false
+        },
+        {
+          "levelId": "6f662d8e-ce54-4d7d-855d-d8fef3d3d13a",
+          "levelName": "Sanctity",
+          "position": 122,
+          "achievedAt": "2026-08-08T03:30:32Z",
+          "videoUrl": "https://www.youtube.com/watch?v=jI_nH6bq_RU",
+          "verified": false
+        },
+        {
+          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
+          "levelName": "The Golden",
+          "position": 123,
+          "achievedAt": "2026-08-19T04:22:41Z",
+          "videoUrl": "https://www.youtube.com/watch?v=d_0XXOY7UrE",
+          "verified": false
+        },
+        {
+          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
+          "levelName": "Oblivion",
+          "position": 125,
+          "achievedAt": "2025-12-22T20:38:34Z",
+          "videoUrl": "https://www.youtube.com/watch?v=_bWoxzm_g14",
+          "verified": false
+        },
+        {
+          "levelId": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
+          "levelName": "UNKNOWN",
+          "position": 134,
+          "achievedAt": "2026-05-07T01:51:28Z",
+          "videoUrl": "https://www.youtube.com/watch?v=tIbbLmgoiog",
+          "verified": false
+        },
+        {
+          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
+          "levelName": "Shukketsu",
+          "position": 137,
+          "achievedAt": "2026-06-15T04:06:36Z",
+          "videoUrl": "https://www.youtube.com/watch?v=CZ6NpKnxEPc",
+          "verified": false
+        },
+        {
+          "levelId": "e8324cab-fc88-47c0-993d-87ce9de64a00",
+          "levelName": "paranoia (amplitron)",
+          "position": 146,
+          "achievedAt": "2026-03-23T17:34:51Z",
+          "videoUrl": "https://www.youtube.com/watch?v=MdIK4mRF5ns",
           "verified": false
         }
       ]
@@ -46415,6 +46551,19 @@
         }
       ]
     },
+    "d8512f2c-cee7-4492-8dfd-de9ad5f692e6": {
+      "name": "LimerenceGD",
+      "levels": [
+        {
+          "levelId": "7236da3d-a27b-4a7d-b3ac-aa2a6aff1119",
+          "levelName": "Gaggatrondra",
+          "position": 74,
+          "achievedAt": "2026-11-08T22:01:59Z",
+          "videoUrl": "https://www.youtube.com/watch?v=SsRW3RFQ_Pc",
+          "verified": false
+        }
+      ]
+    },
     "b7b63651-4cdd-4d07-ab4e-131a2d88833c": {
       "name": "Titan",
       "levels": [
@@ -48083,6 +48232,14 @@
           "position": 125,
           "achievedAt": "2026-07-03T15:57:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=i_GsoJNBB4Q",
+          "verified": false
+        },
+        {
+          "levelId": "231fdd45-f2f7-40a0-bb86-3743eba20ec0",
+          "levelName": "Terminal Rampancy",
+          "position": 129,
+          "achievedAt": "2026-11-29T02:16:07Z",
+          "videoUrl": "https://www.youtube.com/watch?v=fHSnasDBUAs",
           "verified": false
         },
         {
@@ -50328,6 +50485,43 @@
           "position": 141,
           "achievedAt": "2026-06-23T18:59:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=SUBqZItAlyE",
+          "verified": false
+        }
+      ]
+    },
+    "3d015919-46d1-4fd9-a559-d5ecc9c6109a": {
+      "name": "Zephyrus",
+      "levels": [
+        {
+          "levelId": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
+          "levelName": "Solar Flare",
+          "position": 80,
+          "achievedAt": "2026-12-06T03:54:59Z",
+          "videoUrl": "https://www.youtube.com/watch?v=7DMbP6cWVpE",
+          "verified": false
+        },
+        {
+          "levelId": "994ebf0f-e54e-49e4-bb7d-24097535d19d",
+          "levelName": "Sonic Wave Infinity",
+          "position": 112,
+          "achievedAt": "2025-08-05T05:51:49Z",
+          "videoUrl": "https://www.youtube.com/watch?v=bvSIgtwGCoM",
+          "verified": false
+        },
+        {
+          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+          "levelName": "Tartarus",
+          "position": 113,
+          "achievedAt": "2026-04-23T04:49:37Z",
+          "videoUrl": "https://www.youtube.com/watch?v=P0uumMVGfSY",
+          "verified": false
+        },
+        {
+          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
+          "levelName": "The Golden",
+          "position": 123,
+          "achievedAt": "2026-08-25T10:28:35Z",
+          "videoUrl": "https://www.youtube.com/watch?v=wJxFAPZJed0",
           "verified": false
         }
       ]
@@ -54188,6 +54382,99 @@
         }
       ]
     },
+    "097fcd84-01dc-4c1e-bcfe-834ba15ad5c4": {
+      "name": "CraZDemonX",
+      "levels": [
+        {
+          "levelId": "d7373b5b-fa60-4b67-9683-cf3c1f088a8d",
+          "levelName": "Climax",
+          "position": 97,
+          "achievedAt": "2026-11-30T22:43:21Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Ho7LqI-UyEY",
+          "verified": false
+        },
+        {
+          "levelId": "174221f2-19ab-48b4-8a81-50733db8bd3f",
+          "levelName": "Midnight",
+          "position": 102,
+          "achievedAt": "2024-09-29T06:12:50Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Qi6TvlSnVOA",
+          "verified": false
+        },
+        {
+          "levelId": "1a093f68-cff4-48bc-9b95-02e2aed07104",
+          "levelName": "TrakineS",
+          "position": 106,
+          "achievedAt": "2026-05-31T05:10:09Z",
+          "videoUrl": "https://www.youtube.com/watch?v=b9aurC3La8Y",
+          "verified": false
+        },
+        {
+          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+          "levelName": "Tartarus",
+          "position": 113,
+          "achievedAt": "2024-03-14T01:59:28Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ga9GxcRJYG4",
+          "verified": false
+        },
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 114,
+          "achievedAt": "2026-05-24T23:57:14Z",
+          "videoUrl": "https://www.youtube.com/watch?v=vTsow3y-wOk",
+          "verified": false
+        },
+        {
+          "levelId": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
+          "levelName": "Trickshot",
+          "position": 117,
+          "achievedAt": "2026-10-20T08:14:46Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Y4ffoRGNVro",
+          "verified": false
+        },
+        {
+          "levelId": "7e39c9be-cbcc-4aff-a23c-08add685a336",
+          "levelName": "BPATA MPAKA",
+          "position": 118,
+          "achievedAt": "2025-01-04T06:47:13Z",
+          "videoUrl": "https://www.youtube.com/watch?v=khj2one0Mr0",
+          "verified": false
+        },
+        {
+          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
+          "levelName": "The Golden",
+          "position": 123,
+          "achievedAt": "2026-10-21T08:48:34Z",
+          "videoUrl": "https://www.youtube.com/watch?v=P2twQ62UbkM",
+          "verified": false
+        },
+        {
+          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
+          "levelName": "Oblivion",
+          "position": 125,
+          "achievedAt": "2023-12-03T19:23:48Z",
+          "videoUrl": "https://www.youtube.com/watch?v=kPGzNycVN7s",
+          "verified": false
+        },
+        {
+          "levelId": "aa141ae4-eb2e-4fa2-a26b-a244d070e54b",
+          "levelName": "Verdant Landscape",
+          "position": 130,
+          "achievedAt": "2026-10-25T08:54:24Z",
+          "videoUrl": "https://www.youtube.com/watch?v=EdZshv0tAFg",
+          "verified": false
+        },
+        {
+          "levelId": "48ef05df-7d3d-4653-8fdd-8cc67917c3b2",
+          "levelName": "Aerial Gleam",
+          "position": 140,
+          "achievedAt": "2026-10-25T08:29:01Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Zrofp2RFd6o",
+          "verified": false
+        }
+      ]
+    },
     "5ebd3b0d-02ce-49cc-b2a1-8921b9f545d5": {
       "name": "Grifonzo",
       "levels": [
@@ -54522,6 +54809,19 @@
           "position": 98,
           "achievedAt": "2026-11-19T10:08:40Z",
           "videoUrl": "https://www.youtube.com/watch?v=mpVra3wLa9g",
+          "verified": false
+        }
+      ]
+    },
+    "baf854a6-7f8a-47db-8deb-58568232aff7": {
+      "name": "flame",
+      "levels": [
+        {
+          "levelId": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
+          "levelName": "ORDINARY",
+          "position": 98,
+          "achievedAt": "2026-11-24T22:15:09Z",
+          "videoUrl": "https://www.youtube.com/watch?v=hg8gUtWBqs8",
           "verified": false
         }
       ]
@@ -55011,91 +55311,6 @@
           "position": 101,
           "achievedAt": "2026-09-03T05:15:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=iB1wAJ5_UhY",
-          "verified": false
-        }
-      ]
-    },
-    "097fcd84-01dc-4c1e-bcfe-834ba15ad5c4": {
-      "name": "CraZDemonX",
-      "levels": [
-        {
-          "levelId": "174221f2-19ab-48b4-8a81-50733db8bd3f",
-          "levelName": "Midnight",
-          "position": 102,
-          "achievedAt": "2024-09-29T06:12:50Z",
-          "videoUrl": "https://www.youtube.com/watch?v=Qi6TvlSnVOA",
-          "verified": false
-        },
-        {
-          "levelId": "1a093f68-cff4-48bc-9b95-02e2aed07104",
-          "levelName": "TrakineS",
-          "position": 106,
-          "achievedAt": "2026-05-31T05:10:09Z",
-          "videoUrl": "https://www.youtube.com/watch?v=b9aurC3La8Y",
-          "verified": false
-        },
-        {
-          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
-          "levelName": "Tartarus",
-          "position": 113,
-          "achievedAt": "2024-03-14T01:59:28Z",
-          "videoUrl": "https://www.youtube.com/watch?v=ga9GxcRJYG4",
-          "verified": false
-        },
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-05-24T23:57:14Z",
-          "videoUrl": "https://www.youtube.com/watch?v=vTsow3y-wOk",
-          "verified": false
-        },
-        {
-          "levelId": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
-          "levelName": "Trickshot",
-          "position": 117,
-          "achievedAt": "2026-10-20T08:14:46Z",
-          "videoUrl": "https://www.youtube.com/watch?v=Y4ffoRGNVro",
-          "verified": false
-        },
-        {
-          "levelId": "7e39c9be-cbcc-4aff-a23c-08add685a336",
-          "levelName": "BPATA MPAKA",
-          "position": 118,
-          "achievedAt": "2025-01-04T06:47:13Z",
-          "videoUrl": "https://www.youtube.com/watch?v=khj2one0Mr0",
-          "verified": false
-        },
-        {
-          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
-          "levelName": "The Golden",
-          "position": 123,
-          "achievedAt": "2026-10-21T08:48:34Z",
-          "videoUrl": "https://www.youtube.com/watch?v=P2twQ62UbkM",
-          "verified": false
-        },
-        {
-          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
-          "levelName": "Oblivion",
-          "position": 125,
-          "achievedAt": "2023-12-03T19:23:48Z",
-          "videoUrl": "https://www.youtube.com/watch?v=kPGzNycVN7s",
-          "verified": false
-        },
-        {
-          "levelId": "aa141ae4-eb2e-4fa2-a26b-a244d070e54b",
-          "levelName": "Verdant Landscape",
-          "position": 130,
-          "achievedAt": "2026-10-25T08:54:24Z",
-          "videoUrl": "https://www.youtube.com/watch?v=EdZshv0tAFg",
-          "verified": false
-        },
-        {
-          "levelId": "48ef05df-7d3d-4653-8fdd-8cc67917c3b2",
-          "levelName": "Aerial Gleam",
-          "position": 140,
-          "achievedAt": "2026-10-25T08:29:01Z",
-          "videoUrl": "https://www.youtube.com/watch?v=Zrofp2RFd6o",
           "verified": false
         }
       ]
@@ -56340,35 +56555,6 @@
         }
       ]
     },
-    "3d015919-46d1-4fd9-a559-d5ecc9c6109a": {
-      "name": "Zephyrus",
-      "levels": [
-        {
-          "levelId": "994ebf0f-e54e-49e4-bb7d-24097535d19d",
-          "levelName": "Sonic Wave Infinity",
-          "position": 112,
-          "achievedAt": "2025-08-05T05:51:49Z",
-          "videoUrl": "https://www.youtube.com/watch?v=bvSIgtwGCoM",
-          "verified": false
-        },
-        {
-          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
-          "levelName": "Tartarus",
-          "position": 113,
-          "achievedAt": "2026-04-23T04:49:37Z",
-          "videoUrl": "https://www.youtube.com/watch?v=P0uumMVGfSY",
-          "verified": false
-        },
-        {
-          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
-          "levelName": "The Golden",
-          "position": 123,
-          "achievedAt": "2026-08-25T10:28:35Z",
-          "videoUrl": "https://www.youtube.com/watch?v=wJxFAPZJed0",
-          "verified": false
-        }
-      ]
-    },
     "fbd48390-9aa4-4b81-b042-0974be881536": {
       "name": "therealGDF",
       "levels": [
@@ -57104,6 +57290,19 @@
           "position": 134,
           "achievedAt": "2026-10-09T04:27:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=sZxYBi-ZQOA",
+          "verified": false
+        }
+      ]
+    },
+    "2f514893-6ca1-4ea3-93a8-db9abf96612b": {
+      "name": "Knuggel",
+      "levels": [
+        {
+          "levelId": "994ebf0f-e54e-49e4-bb7d-24097535d19d",
+          "levelName": "Sonic Wave Infinity",
+          "position": 112,
+          "achievedAt": "2026-11-28T17:01:12Z",
+          "videoUrl": "https://www.youtube.com/watch?v=FaTZwAzAQ24",
           "verified": false
         }
       ]
@@ -59036,8 +59235,8 @@
         }
       ]
     },
-    "b3678913-c147-42b8-92dd-04bfec67499b": {
-      "name": "Tomy",
+    "1e461289-19a7-4687-9f71-6eada28a0208": {
+      "name": "Tom_lect",
       "levels": [
         {
           "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
@@ -59767,6 +59966,19 @@
           "position": 113,
           "achievedAt": "2026-11-25T04:09:31Z",
           "videoUrl": "https://www.youtube.com/watch?v=1hOELNg-LmY",
+          "verified": false
+        }
+      ]
+    },
+    "f8c36c60-9ead-42ea-b95d-14e5959670aa": {
+      "name": "Jastipoika",
+      "levels": [
+        {
+          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+          "levelName": "Tartarus",
+          "position": 113,
+          "achievedAt": "2026-11-28T12:27:17Z",
+          "videoUrl": "https://www.youtube.com/watch?v=CrXM30x4WQk",
           "verified": false
         }
       ]
@@ -61195,6 +61407,14 @@
           "achievedAt": "2026-10-23T02:00:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=_CbIoG0ulT4",
           "verified": false
+        },
+        {
+          "levelId": "aea0cadd-9429-4f79-9d6d-8179bb518d73",
+          "levelName": "Heavenly Sakupen",
+          "position": 133,
+          "achievedAt": "2026-11-29T21:33:56Z",
+          "videoUrl": "https://www.youtube.com/watch?v=tF6xHisdW7g",
+          "verified": false
         }
       ]
     },
@@ -61506,6 +61726,19 @@
           "position": 122,
           "achievedAt": "2026-11-16T21:52:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=lZck6X98s1g",
+          "verified": false
+        }
+      ]
+    },
+    "305de8ab-def5-44ed-b36f-3869ed2d7d90": {
+      "name": "fawntasize",
+      "levels": [
+        {
+          "levelId": "6f662d8e-ce54-4d7d-855d-d8fef3d3d13a",
+          "levelName": "Sanctity",
+          "position": 122,
+          "achievedAt": "2026-12-06T23:10:12Z",
+          "videoUrl": "https://www.youtube.com/watch?v=gQ2zptxZNXg",
           "verified": false
         }
       ]
@@ -63341,27 +63574,6 @@
           "position": 123,
           "achievedAt": "2026-11-06T21:19:52Z",
           "videoUrl": "https://www.youtube.com/watch?v=zZ2obBKAPM0",
-          "verified": false
-        }
-      ]
-    },
-    "14f35860-32cd-465d-887b-f12113107ca1": {
-      "name": "ItzRomulad",
-      "levels": [
-        {
-          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
-          "levelName": "The Golden",
-          "position": 123,
-          "achievedAt": "2026-11-07T17:17:55Z",
-          "videoUrl": "https://www.youtube.com/watch?v=NSkfS2tT9TY",
-          "verified": false
-        },
-        {
-          "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
-          "levelName": "The Paroxysm of Rage",
-          "position": 148,
-          "achievedAt": "2026-10-06T20:54:22Z",
-          "videoUrl": "https://www.youtube.com/watch?v=p8ICcJOL7fk",
           "verified": false
         }
       ]
@@ -66108,6 +66320,19 @@
         }
       ]
     },
+    "cd330c3e-0f64-43d0-ac08-396981446113": {
+      "name": "obodati_",
+      "levels": [
+        {
+          "levelId": "d53edfd9-3a71-48f4-8c44-862cd83fccf3",
+          "levelName": "Checked Steam",
+          "position": 132,
+          "achievedAt": "2026-03-31T13:07:31Z",
+          "videoUrl": "https://www.youtube.com/watch?v=9Mr6PYtDNbs",
+          "verified": false
+        }
+      ]
+    },
     "ac6a6e29-830b-40f6-9657-33c87a3ebb4b": {
       "name": "Shaooo",
       "levels": [
@@ -66143,6 +66368,19 @@
           "position": 132,
           "achievedAt": "2026-10-18T20:30:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=txQFTykPqS0",
+          "verified": false
+        }
+      ]
+    },
+    "9b7b7fbd-964e-4b34-bae8-70e03f1b49f2": {
+      "name": "oxycodine",
+      "levels": [
+        {
+          "levelId": "d53edfd9-3a71-48f4-8c44-862cd83fccf3",
+          "levelName": "Checked Steam",
+          "position": 132,
+          "achievedAt": "2026-12-06T22:00:21Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Mh587MAq5-k",
           "verified": false
         }
       ]
@@ -66221,6 +66459,19 @@
           "position": 133,
           "achievedAt": "2026-10-31T14:23:34Z",
           "videoUrl": "https://www.youtube.com/watch?v=6jFLqnmR3LM",
+          "verified": false
+        }
+      ]
+    },
+    "e5f1f25d-efc1-4e81-950a-aa71e224a7bb": {
+      "name": "Nyxi",
+      "levels": [
+        {
+          "levelId": "aea0cadd-9429-4f79-9d6d-8179bb518d73",
+          "levelName": "Heavenly Sakupen",
+          "position": 133,
+          "achievedAt": "2026-11-28T01:56:17Z",
+          "videoUrl": "https://www.youtube.com/watch?v=wgbNtxeArfs",
           "verified": false
         }
       ]
@@ -68178,6 +68429,19 @@
         }
       ]
     },
+    "8a47c42b-bdc6-4b19-b328-75cc05fea3bd": {
+      "name": "AtlasKay",
+      "levels": [
+        {
+          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
+          "levelName": "Shukketsu",
+          "position": 137,
+          "achievedAt": "2026-12-06T03:15:26Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ZLKfwLlUCqU",
+          "verified": false
+        }
+      ]
+    },
     "93a34073-e90e-4e54-aa38-7ffc4364689a": {
       "name": "VERTOP",
       "levels": [
@@ -68364,6 +68628,19 @@
           "position": 140,
           "achievedAt": "2026-11-08T23:57:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=vNaGInYhsIw",
+          "verified": false
+        }
+      ]
+    },
+    "e0e188ff-fcd5-489b-be6e-0546a1f36c4b": {
+      "name": "pagos",
+      "levels": [
+        {
+          "levelId": "48ef05df-7d3d-4653-8fdd-8cc67917c3b2",
+          "levelName": "Aerial Gleam",
+          "position": 140,
+          "achievedAt": "2026-11-15T16:24:18Z",
+          "videoUrl": "https://www.youtube.com/watch?v=GlFzM2INiAA",
           "verified": false
         }
       ]
@@ -69113,6 +69390,19 @@
           "position": 148,
           "achievedAt": "2026-08-24T20:38:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=c5L3xBJX51k",
+          "verified": false
+        }
+      ]
+    },
+    "14f35860-32cd-465d-887b-f12113107ca1": {
+      "name": "ItzRomulad",
+      "levels": [
+        {
+          "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
+          "levelName": "The Paroxysm of Rage",
+          "position": 148,
+          "achievedAt": "2026-10-06T20:54:22Z",
+          "videoUrl": "https://www.youtube.com/watch?v=p8ICcJOL7fk",
           "verified": false
         }
       ]
