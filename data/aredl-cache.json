@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:00:40.925Z",
+  "generatedAt": "2026-12-06T02:05:12.305Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -765,9 +765,19 @@
           "global_name": "Radical."
         },
         {
+          "id": "36b41fab-3de1-4255-b534-58f6a0e26a59",
+          "username": "plolek",
+          "global_name": "PLoLek"
+        },
+        {
           "id": "36effe11-c490-41ea-80e6-d3d198f5ccb1",
           "username": "7697b4161",
           "global_name": "Zenn"
+        },
+        {
+          "id": "37106d3c-7e0f-4791-8c5f-4e8d9a0c0dea",
+          "username": "dubbyball",
+          "global_name": "DubbyBall"
         },
         {
           "id": "37b3d526-3692-4ee3-b469-526537785330",
@@ -1198,16 +1208,6 @@
           "id": "fd7da55d-ae36-4700-b2aa-699bf8d06da7",
           "username": "43b6ccb3a",
           "global_name": "Lris"
-        },
-        {
-          "id": "37106d3c-7e0f-4791-8c5f-4e8d9a0c0dea",
-          "username": "dubbyball",
-          "global_name": "DubbyBall"
-        },
-        {
-          "id": "36b41fab-3de1-4255-b534-58f6a0e26a59",
-          "username": "plolek",
-          "global_name": "PLoLek"
         }
       ]
     },
@@ -1991,7 +1991,7 @@
             "global_name": "Hqmy"
           },
           "mobile": false,
-          "video_url": "https://youtu.be/FkRV7f2_4w0",
+          "video_url": "https://youtu.be/FVPtawLCLYc",
           "hide_video": false,
           "achieved_at": "2025-03-17T01:36:39Z",
           "created_at": "2025-04-21T05:10:00Z",
@@ -5080,6 +5080,11 @@
       ],
       "creators": [
         {
+          "id": "1a4a7ff6-3fe7-4c24-8123-8c21c0db529d",
+          "username": "taintedsloggy",
+          "global_name": "noxiom"
+        },
+        {
           "id": "0368660e-5388-4333-b840-002f2558bc7b",
           "username": "53146d6c0",
           "global_name": "DreamLightGD"
@@ -5118,11 +5123,6 @@
           "id": "12d218a6-2fbc-4a31-acab-cccff5f6e445",
           "username": "z3phlin",
           "global_name": "Zephlin"
-        },
-        {
-          "id": "1a4a7ff6-3fe7-4c24-8123-8c21c0db529d",
-          "username": "taintedsloggy",
-          "global_name": "noxiom"
         },
         {
           "id": "203fceae-7267-4a81-8d32-1659d5147454",
@@ -5335,6 +5335,11 @@
           "global_name": "Catani"
         },
         {
+          "id": "d0f07739-fe44-41db-a220-c3c52e5ed461",
+          "username": "samanthavh",
+          "global_name": "valentine"
+        },
+        {
           "id": "a03addbe-414a-4814-a2ec-2cf3cbb38278",
           "username": "e7d408ace",
           "global_name": "GhostVandalf"
@@ -5448,11 +5453,6 @@
           "id": "cf6d41b6-81df-4b7b-b1dd-4a1fe24b6f7a",
           "username": "a5563414f",
           "global_name": "Goobfrudla"
-        },
-        {
-          "id": "d0f07739-fe44-41db-a220-c3c52e5ed461",
-          "username": "samanthavh",
-          "global_name": "valentine"
         },
         {
           "id": "d2dac604-3c26-40df-8cd5-e662f8fa94b5",
@@ -10266,6 +10266,11 @@
           "global_name": "Artsi"
         },
         {
+          "id": "154f455e-e649-4f0d-872d-7eed41f697df",
+          "username": "6b4bb3f20",
+          "global_name": "Echo"
+        },
+        {
           "id": "1674ed99-6892-4ab3-9b63-f3a6b1c2426f",
           "username": "fakeblast",
           "global_name": "fakeblast"
@@ -10309,6 +10314,11 @@
           "id": "2e275e57-97d0-454c-869d-9ec564fc63be",
           "username": "c54ce8441",
           "global_name": "Stilluetto"
+        },
+        {
+          "id": "313e2378-43ee-4f5e-a1c5-e264b233591e",
+          "username": "minishoey",
+          "global_name": "MiniShoey"
         },
         {
           "id": "37b3d526-3692-4ee3-b469-526537785330",
@@ -10436,6 +10446,11 @@
           "global_name": "VamP"
         },
         {
+          "id": "71913106-dba1-475a-97a9-f0029482ef59",
+          "username": "tunaxgd",
+          "global_name": "Tunax"
+        },
+        {
           "id": "76156283-b5c5-45e7-b008-080067e80cf5",
           "username": "74fb2a427",
           "global_name": "JHdash77"
@@ -10496,6 +10511,11 @@
           "global_name": "Kaza"
         },
         {
+          "id": "96f38ab5-c1f3-4346-acc6-9cf7fa6d6e18",
+          "username": "mc.crisp",
+          "global_name": "Crispy"
+        },
+        {
           "id": "9a55bf05-427d-411e-bcd7-75e2c34269d9",
           "username": "c922ec363",
           "global_name": "Remy"
@@ -10544,16 +10564,6 @@
           "id": "b3a8d110-d1c3-4bd1-b803-18fb8719231a",
           "username": "flufflebag",
           "global_name": "Zeronium"
-        },
-        {
-          "id": "313e2378-43ee-4f5e-a1c5-e264b233591e",
-          "username": "minishoey",
-          "global_name": "MiniShoey"
-        },
-        {
-          "id": "154f455e-e649-4f0d-872d-7eed41f697df",
-          "username": "6b4bb3f20",
-          "global_name": "Echo"
         },
         {
           "id": "ba868ce7-d23b-43d5-8a15-64623770ab36",
@@ -10661,6 +10671,11 @@
           "global_name": "diamond"
         },
         {
+          "id": "ec62c885-31be-4e68-a66a-d016a7fe7b4c",
+          "username": "dorvict",
+          "global_name": "dorvict"
+        },
+        {
           "id": "ef055506-aacb-4e3e-a75a-4ab3b592cbba",
           "username": "4ad3ffa2b",
           "global_name": "rose;"
@@ -10689,21 +10704,6 @@
           "id": "fb0a184e-77c6-492b-abce-b91f531b7343",
           "username": "997a90b54",
           "global_name": "Laniakea"
-        },
-        {
-          "id": "71913106-dba1-475a-97a9-f0029482ef59",
-          "username": "tunaxgd",
-          "global_name": "Tunax"
-        },
-        {
-          "id": "96f38ab5-c1f3-4346-acc6-9cf7fa6d6e18",
-          "username": "mc.crisp",
-          "global_name": "Crispy"
-        },
-        {
-          "id": "ec62c885-31be-4e68-a66a-d016a7fe7b4c",
-          "username": "dorvict",
-          "global_name": "dorvict"
         }
       ]
     },
@@ -13640,7 +13640,7 @@
       "edel_enjoyment": 51.42857143,
       "is_edel_pending": false,
       "gddl_tier": 34,
-      "nlw_tier": "Merciless",
+      "nlw_tier": null,
       "publisher": {
         "id": "7f35ad3f-addb-4680-9dde-5188d73956f9",
         "username": "6517cb72e",
