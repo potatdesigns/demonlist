@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:50:34.795Z",
+  "generatedAt": "2026-12-07T05:48:28.108Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -61726,6 +61726,19 @@
           "position": 122,
           "achievedAt": "2026-11-16T21:52:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=lZck6X98s1g",
+          "verified": false
+        }
+      ]
+    },
+    "562ea550-4ee7-48fa-b993-54ce1b8b19d7": {
+      "name": "rheon",
+      "levels": [
+        {
+          "levelId": "6f662d8e-ce54-4d7d-855d-d8fef3d3d13a",
+          "levelName": "Sanctity",
+          "position": 122,
+          "achievedAt": "2026-12-06T21:47:02Z",
+          "videoUrl": "https://www.youtube.com/watch?v=vu-bdI45QPA",
           "verified": false
         }
       ]
