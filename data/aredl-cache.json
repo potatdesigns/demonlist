@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:34:36.120Z",
+  "generatedAt": "2026-12-07T10:40:58.640Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -14335,7 +14335,7 @@
       "name": "paranoia (amplitron)",
       "position": 146,
       "publisher_id": "a1ac4924-9f5d-416b-8a21-991aea45a2b4",
-      "points": 1992,
+      "points": 1999,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113364415,
@@ -14355,7 +14355,7 @@
         "Overall"
       ],
       "description": "An Amplitron solo with a floral theme that features a PinkPantheress song. It focuses primarily on high CPS with an abundance of triple clicks and difficult wave bursts. Contains a notable ship at 16% and is widely considered to be second half heavy.",
-      "song": 1245745,
+      "song": null,
       "edel_enjoyment": 63.91666667,
       "is_edel_pending": false,
       "gddl_tier": 35,
