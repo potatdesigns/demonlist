@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:34:36.362Z",
+  "generatedAt": "2026-12-08T00:08:35.268Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -34790,6 +34790,11 @@
         "date": "2026-12-03",
         "position": 240,
         "reason": "Moved down — Harmony was placed at #199"
+      },
+      {
+        "date": "2026-12-07",
+        "position": 236,
+        "reason": "Raised from #240 to #236"
       }
     ],
     "19ffe591-18d5-4544-98ac-181c1dea8338": [
@@ -37039,6 +37044,11 @@
         "date": "2026-12-03",
         "position": 236,
         "reason": "Moved down — Harmony was placed at #199"
+      },
+      {
+        "date": "2026-12-07",
+        "position": 237,
+        "reason": "Moved down — Ragnarok was raised to #236"
       }
     ],
     "d9c8b172-354a-4e72-8e7c-8df928ad05d8": [
@@ -354574,6 +354584,11 @@
         "date": "2026-12-03",
         "position": 238,
         "reason": "Moved down — Harmony was placed at #199"
+      },
+      {
+        "date": "2026-12-07",
+        "position": 239,
+        "reason": "Moved down — Ragnarok was raised to #236"
       }
     ],
     "cfb5fb27-a0d8-48bc-8ed9-bae291e24f1a": [
@@ -356505,6 +356520,11 @@
         "date": "2026-12-03",
         "position": 237,
         "reason": "Moved down — Harmony was placed at #199"
+      },
+      {
+        "date": "2026-12-07",
+        "position": 238,
+        "reason": "Moved down — Ragnarok was raised to #236"
       }
     ],
     "c3214d13-8e4e-445d-b60a-a56eabfbd9bf": [
@@ -389624,6 +389644,11 @@
         "date": "2026-12-03",
         "position": 239,
         "reason": "Moved down — Harmony was placed at #199"
+      },
+      {
+        "date": "2026-12-07",
+        "position": 240,
+        "reason": "Moved down — Ragnarok was raised to #236"
       }
     ],
     "3d351b86-3762-4eee-95aa-8dbd16189531": [
@@ -429498,11 +429523,11 @@
       "7cc25551-d5d3-40d3-b4f6-420e4c9110d0",
       "90ff0da8-1c4b-4ae0-8cb0-41b78cbc3327",
       "ccfefc6c-63e4-4f77-83d1-0e3b6a5103d7",
+      "e9d6b403-32df-446a-be0c-a9f5af4a6937",
       "9cd69551-5af8-4ba2-bf38-36dab4a58ccc",
       "dca1d324-90a4-431d-9bc8-07a934835a5d",
       "0bbbbb10-a47d-4cab-ae1d-94a50696651c",
       "973cb151-6642-4a06-a0dd-4e26f8a1404d",
-      "e9d6b403-32df-446a-be0c-a9f5af4a6937",
       "c9062aa5-2ee5-4957-802e-fddfbd4f1182",
       "1e6f8f99-ff7f-4eb6-aa44-c39247c905c9",
       "12d93f10-6dda-43f2-90db-2a8862cb0a82",
@@ -433117,8 +433142,10 @@
       "86d47112-33e8-494d-8282-c630da1c086c": "FirePower UNLEASHED",
       "0f466e33-c430-47c6-ad43-7ccfeb6757cb": "GRAPH PAPER X",
       "d1eff989-5c3f-4c16-b32f-5e82600a55d0": "Ichor (GabriV4)",
-      "22f3a628-3d0b-4bfb-aa95-b73fb19c3899": "Nine Circles"
+      "22f3a628-3d0b-4bfb-aa95-b73fb19c3899": "Nine Circles",
+      "14d42802-05f2-48a4-bb1c-ccc74e31226e": "MAKE IT FUNKY NOW",
+      "581d8714-28e4-4f11-ab8a-e7ebcbd76b2e": "Dajski"
     },
-    "lastEventFingerprint": "2026-12-07T01:14:39.160489Z|4f5e769a-6a1f-4b2d-a7cf-11e87bbcc29d|{\"Placed\":{\"new_position\":1435,\"status\":\"MainList\"}}"
+    "lastEventFingerprint": "2026-12-07T21:56:37.321989Z|e9d6b403-32df-446a-be0c-a9f5af4a6937|{\"Raised\":{\"new_position\":236,\"old_position\":240}}"
   }
 }
