@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:17:39.075Z",
+  "generatedAt": "2026-12-09T22:53:44.992Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -13298,11 +13298,83 @@
       "creators": []
     },
     {
+      "id": "5b183ded-437a-4a25-8c81-8341fca626db",
+      "name": "Blood Echo",
+      "position": 131,
+      "publisher_id": "69b31464-03ea-4543-8013-4020121bce2c",
+      "points": 2123,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 112242564,
+      "two_player": false,
+      "tags": [
+        "2.2",
+        "Long",
+        "Clicksync",
+        "Timings",
+        "Wave"
+      ],
+      "description": "",
+      "song": 490203,
+      "edel_enjoyment": 60.76923077,
+      "is_edel_pending": false,
+      "gddl_tier": 35,
+      "nlw_tier": null,
+      "publisher": {
+        "id": "69b31464-03ea-4543-8013-4020121bce2c",
+        "username": "5b3bb1525",
+        "global_name": "farva"
+      },
+      "verifications": [
+        {
+          "id": "f69b1b11-e0b5-496d-8c95-dcd2c1adafb4",
+          "submitted_by": {
+            "id": "e9459472-8054-4117-8e37-792e282e4036",
+            "username": "7ae55125d",
+            "global_name": "swiborg"
+          },
+          "mobile": false,
+          "video_url": "https://www.youtube.com/watch?v=fSvk4tLlQzQ",
+          "hide_video": false,
+          "achieved_at": "2024-11-18T17:15:46Z",
+          "created_at": "2025-09-27T16:03:51.008467Z",
+          "updated_at": "2025-09-27T16:03:51.008467Z"
+        }
+      ],
+      "creators": [
+        {
+          "id": "02c7fd3a-2cb0-467c-b841-c9e480dc67a4",
+          "username": "31db74997",
+          "global_name": "clodsire"
+        },
+        {
+          "id": "06ad1b62-8a90-4998-bf80-879666619d80",
+          "username": "5e278bfff",
+          "global_name": "snapNK"
+        },
+        {
+          "id": "69b31464-03ea-4543-8013-4020121bce2c",
+          "username": "5b3bb1525",
+          "global_name": "farva"
+        },
+        {
+          "id": "cf6d41b6-81df-4b7b-b1dd-4a1fe24b6f7a",
+          "username": "a5563414f",
+          "global_name": "Goobfrudla"
+        },
+        {
+          "id": "d2d5ecbf-d22d-4682-bf31-0d459fbb0161",
+          "username": "c84a8421e",
+          "global_name": "LimeTime313"
+        }
+      ]
+    },
+    {
       "id": "5476e168-1f14-4250-b7df-d01f2d029367",
       "name": "Levigo",
-      "position": 131,
+      "position": 132,
       "publisher_id": "eaf3a165-3b5e-436d-b3eb-366ae4e9ab0e",
-      "points": 2123,
+      "points": 2114,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 97086864,
@@ -13353,9 +13425,9 @@
     {
       "id": "d53edfd9-3a71-48f4-8c44-862cd83fccf3",
       "name": "Checked Steam",
-      "position": 132,
+      "position": 133,
       "publisher_id": "dfa2096a-79b1-432a-a5ac-21ae7e3414ad",
-      "points": 2114,
+      "points": 2105,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 105748155,
@@ -13401,9 +13473,9 @@
     {
       "id": "aea0cadd-9429-4f79-9d6d-8179bb518d73",
       "name": "Heavenly Sakupen",
-      "position": 133,
+      "position": 134,
       "publisher_id": "f2c6daba-658c-4026-94b5-28c199dd93f7",
-      "points": 2105,
+      "points": 2097,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 123467310,
@@ -13490,9 +13562,9 @@
     {
       "id": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
       "name": "UNKNOWN",
-      "position": 134,
+      "position": 135,
       "publisher_id": "41b7f949-fbe4-4aa6-9a56-45e37009f53c",
-      "points": 2097,
+      "points": 2088,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 88203501,
@@ -13585,9 +13657,9 @@
     {
       "id": "e1ac9cab-8dd7-438e-98c9-fd844b1f3da3",
       "name": "SPIRIT OVERCLOCK",
-      "position": 135,
+      "position": 136,
       "publisher_id": "d3aaff47-b841-450d-a5a4-2a7bcd56c6f8",
-      "points": 2088,
+      "points": 2080,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 132751236,
@@ -13630,9 +13702,9 @@
     {
       "id": "2f954949-01cb-4946-be55-a8cb76b04794",
       "name": "azure blast",
-      "position": 136,
+      "position": 137,
       "publisher_id": "7f35ad3f-addb-4680-9dde-5188d73956f9",
-      "points": 2080,
+      "points": 2071,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 120060187,
@@ -13743,9 +13815,9 @@
     {
       "id": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
       "name": "Shukketsu",
-      "position": 137,
+      "position": 138,
       "publisher_id": "78b8a38d-b7ed-4c99-99d2-3e8745992f9c",
-      "points": 2071,
+      "points": 2063,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 75286957,
@@ -13820,9 +13892,9 @@
     {
       "id": "05c75b96-b138-47d7-847d-c13fb2650a41",
       "name": "Breakcore",
-      "position": 138,
+      "position": 139,
       "publisher_id": "215abb59-451d-448e-8aef-0baf05e83c61",
-      "points": 2063,
+      "points": 2055,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 123674931,
@@ -13869,9 +13941,9 @@
     {
       "id": "b158e365-0f31-485e-816d-be35f8623bf2",
       "name": "idontknowwhatthisis",
-      "position": 139,
+      "position": 140,
       "publisher_id": "69394575-3534-49bf-8dab-f9c34be511e6",
-      "points": 2055,
+      "points": 2047,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 137334994,
@@ -13927,9 +13999,9 @@
     {
       "id": "48ef05df-7d3d-4653-8fdd-8cc67917c3b2",
       "name": "Aerial Gleam",
-      "position": 140,
+      "position": 141,
       "publisher_id": "2eacf839-529f-455b-a3f3-a3a10cee38ad",
-      "points": 2047,
+      "points": 2039,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 79771070,
@@ -13996,9 +14068,9 @@
     {
       "id": "da77ff62-f03a-40e5-a11c-4753ea7f568a",
       "name": "Critical Heat",
-      "position": 141,
+      "position": 142,
       "publisher_id": "b346ac5e-5694-4ad1-97de-d085f889e202",
-      "points": 2039,
+      "points": 2031,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 88442157,
@@ -14055,9 +14127,9 @@
     {
       "id": "8d02375c-8c31-4352-af21-d4533f63e3af",
       "name": "WOBBLING MACHINE (Solo)",
-      "position": 142,
+      "position": 143,
       "publisher_id": "f474ba2b-e0e1-4374-a4c2-ddebcebc2ec5",
-      "points": 2031,
+      "points": 2023,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 87130877,
@@ -14110,9 +14182,9 @@
     {
       "id": "0ccd1fd2-5803-44b4-8ce3-bd749907e748",
       "name": "Crystal Crusher (Solo)",
-      "position": 143,
+      "position": 144,
       "publisher_id": "b346ac5e-5694-4ad1-97de-d085f889e202",
-      "points": 2023,
+      "points": 2015,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93732702,
@@ -14167,9 +14239,9 @@
     {
       "id": "c43eb1e4-b38d-466a-8da5-987204999072",
       "name": "limbo but uwu ig idk",
-      "position": 144,
+      "position": 145,
       "publisher_id": "9256cd1d-a5df-449e-a0fe-84d44536c25e",
-      "points": 2015,
+      "points": 2007,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 110705712,
@@ -14223,9 +14295,9 @@
     {
       "id": "7f6345fe-1f7b-4aaf-8cf6-a1e8f611f5bd",
       "name": "Graceful",
-      "position": 145,
+      "position": 146,
       "publisher_id": "bcf70952-3e75-4708-bf98-738f9908a56a",
-      "points": 2007,
+      "points": 1999,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 71885708,
@@ -14347,9 +14419,9 @@
     {
       "id": "e8324cab-fc88-47c0-993d-87ce9de64a00",
       "name": "paranoia (amplitron)",
-      "position": 146,
+      "position": 147,
       "publisher_id": "a1ac4924-9f5d-416b-8a21-991aea45a2b4",
-      "points": 1999,
+      "points": 1991,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113364415,
@@ -14398,9 +14470,9 @@
     {
       "id": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
       "name": "Starlit Stroll",
-      "position": 147,
+      "position": 148,
       "publisher_id": "3bcbd3fc-29f1-4bfa-bcfb-08bdb624dcc2",
-      "points": 1991,
+      "points": 1984,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 115380769,
@@ -14457,9 +14529,9 @@
     {
       "id": "68308581-f1b6-4c0f-8851-82449ab1977f",
       "name": "The Paroxysm of Rage",
-      "position": 148,
+      "position": 149,
       "publisher_id": "48bc2cab-81bb-4c63-a653-bf1c31ddacfb",
-      "points": 1984,
+      "points": 1976,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 87071894,
@@ -14509,78 +14581,6 @@
           "id": "ebe37b02-c3b6-40c0-934b-d00cfc0e0ac9",
           "username": "05136295c",
           "global_name": "Evil Buds"
-        }
-      ]
-    },
-    {
-      "id": "5b183ded-437a-4a25-8c81-8341fca626db",
-      "name": "Blood Echo",
-      "position": 149,
-      "publisher_id": "69b31464-03ea-4543-8013-4020121bce2c",
-      "points": 1976,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 112242564,
-      "two_player": false,
-      "tags": [
-        "2.2",
-        "Long",
-        "Clicksync",
-        "Timings",
-        "Wave"
-      ],
-      "description": "",
-      "song": 490203,
-      "edel_enjoyment": 60.76923077,
-      "is_edel_pending": false,
-      "gddl_tier": 35,
-      "nlw_tier": null,
-      "publisher": {
-        "id": "69b31464-03ea-4543-8013-4020121bce2c",
-        "username": "5b3bb1525",
-        "global_name": "farva"
-      },
-      "verifications": [
-        {
-          "id": "f69b1b11-e0b5-496d-8c95-dcd2c1adafb4",
-          "submitted_by": {
-            "id": "e9459472-8054-4117-8e37-792e282e4036",
-            "username": "7ae55125d",
-            "global_name": "swiborg"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=fSvk4tLlQzQ",
-          "hide_video": false,
-          "achieved_at": "2024-11-18T17:15:46Z",
-          "created_at": "2025-09-27T16:03:51.008467Z",
-          "updated_at": "2025-09-27T16:03:51.008467Z"
-        }
-      ],
-      "creators": [
-        {
-          "id": "02c7fd3a-2cb0-467c-b841-c9e480dc67a4",
-          "username": "31db74997",
-          "global_name": "clodsire"
-        },
-        {
-          "id": "06ad1b62-8a90-4998-bf80-879666619d80",
-          "username": "5e278bfff",
-          "global_name": "snapNK"
-        },
-        {
-          "id": "69b31464-03ea-4543-8013-4020121bce2c",
-          "username": "5b3bb1525",
-          "global_name": "farva"
-        },
-        {
-          "id": "cf6d41b6-81df-4b7b-b1dd-4a1fe24b6f7a",
-          "username": "a5563414f",
-          "global_name": "Goobfrudla"
-        },
-        {
-          "id": "d2d5ecbf-d22d-4682-bf31-0d459fbb0161",
-          "username": "c84a8421e",
-          "global_name": "LimeTime313"
         }
       ]
     },
