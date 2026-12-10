@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:59:32.844Z",
+  "generatedAt": "2026-12-10T10:56:26.070Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -1818,7 +1818,7 @@
       "name": "The Bloop",
       "position": 14,
       "publisher_id": "83de0098-8c9e-4a33-a06b-0e4ace3e2ae1",
-      "points": 4326,
+      "points": 4328,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 135661111,
@@ -1831,7 +1831,7 @@
         "Nerve Control",
         "Wave"
       ],
-      "description": null,
+      "description": "A deep sea-themed extreme demon heavily inspired by Kenos in both gameplay and decoration, making reference to the mythical Bloop, a massive creature of the sea depths. Created as a high-effort joke project back in 2024, where assets from Kenos and Eyes in the Water were used in the level with permission from their original creators. It was extremely underrated by the verifier, estimating it to be top 20-75, who also considerably buffed the level as he tends to.",
       "song": 890355,
       "edel_enjoyment": 70,
       "is_edel_pending": true,
@@ -3078,7 +3078,7 @@
       "name": "METROPOLIS",
       "position": 28,
       "publisher_id": "4e3d9678-dcfa-4f85-aeb4-dc059936ce77",
-      "points": 3805,
+      "points": 3808,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 144560194,
@@ -3090,7 +3090,7 @@
         "Gimmicky",
         "Cube"
       ],
-      "description": null,
+      "description": "A cube only mainlist themed around cities. Its gameplay hinges on incredibly difficulty timings using its gimmick of having a blue orb follow the player at all times, similar to the one in Acu. The verifier took 93k attempts and 3 months to verify the level.",
       "song": 114645,
       "edel_enjoyment": 100,
       "is_edel_pending": true,
@@ -12853,7 +12853,7 @@
       "name": "frame reframe",
       "position": 124,
       "publisher_id": "122633b8-12d2-4104-9272-ca673a1f865d",
-      "points": 2186,
+      "points": 2190,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 148183384,
@@ -12865,7 +12865,7 @@
         "Slow-Paced",
         "Overall"
       ],
-      "description": null,
+      "description": "A very colorful, modern-themed Extreme Demon focused mostly on timings. It uses almost every gamemode, pushing your limits across all skillsets. It earns its name through its style being constantly \"reframed\" with new colors and designs. Was originally intended to be a ship-only top 1, but the idea was scrapped. It is widely considered to be unenjoyable.",
       "song": 1561028,
       "edel_enjoyment": 38,
       "is_edel_pending": true,
@@ -13374,7 +13374,7 @@
       "name": "Levigo",
       "position": 132,
       "publisher_id": "eaf3a165-3b5e-436d-b3eb-366ae4e9ab0e",
-      "points": 2114,
+      "points": 2118,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 97086864,
@@ -13382,6 +13382,7 @@
       "tags": [
         "2.1",
         "Long",
+        "Clicksync",
         "Timings",
         "Cube",
         "Ship",
@@ -13943,7 +13944,7 @@
       "name": "idontknowwhatthisis",
       "position": 140,
       "publisher_id": "69394575-3534-49bf-8dab-f9c34be511e6",
-      "points": 2047,
+      "points": 2051,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 137334994,
@@ -13956,7 +13957,7 @@
         "Slow-Paced",
         "Ball"
       ],
-      "description": null,
+      "description": "Cozy and relaxing audiovisual level with extremely intimidating gameplay. While it's very short, it has a high degree of compressed difficulty throughout all of it's sections, as well as featuring some gimmicks like a ship made of blue orbs and a ball using the block-climbing bug via double clicks. It was one of those levels that was considered not to be list worthy until the first victor came some time later.",
       "song": null,
       "edel_enjoyment": 52.2,
       "is_edel_pending": true,
