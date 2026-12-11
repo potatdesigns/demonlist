@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:00:24.111Z",
+  "generatedAt": "2026-12-11T11:45:02.803Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -3123,8 +3123,8 @@
       "id": "8d117c28-8955-4cf9-9b72-4ca2e211534a",
       "name": "Spectre",
       "position": 29,
-      "publisher_id": "ea04240c-ddbb-43a3-a055-2084faddd743",
-      "points": 3774,
+      "publisher_id": "8e3601a7-714b-4ea8-a216-29ee38e67b18",
+      "points": 3777,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 110815379,
@@ -3146,9 +3146,9 @@
       "gddl_tier": 38,
       "nlw_tier": null,
       "publisher": {
-        "id": "ea04240c-ddbb-43a3-a055-2084faddd743",
-        "username": "d0f450e94",
-        "global_name": "xander556"
+        "id": "8e3601a7-714b-4ea8-a216-29ee38e67b18",
+        "username": "2da2d6c5c",
+        "global_name": "xander"
       },
       "verifications": [
         {
@@ -3176,11 +3176,6 @@
           "id": "60cb83fc-4fbe-40c2-aaaf-45c245e516b6",
           "username": "3447d711e",
           "global_name": "BrianTheBurger"
-        },
-        {
-          "id": "ea04240c-ddbb-43a3-a055-2084faddd743",
-          "username": "d0f450e94",
-          "global_name": "xander556"
         },
         {
           "id": "aae64e83-8f3a-48bf-acd3-ec7479b21c70",
@@ -3331,6 +3326,11 @@
           "id": "03f93163-3147-4174-880f-b0b3e8c26ad4",
           "username": "mercurydt",
           "global_name": "MercuryDT"
+        },
+        {
+          "id": "8e3601a7-714b-4ea8-a216-29ee38e67b18",
+          "username": "2da2d6c5c",
+          "global_name": "xander"
         }
       ]
     },
