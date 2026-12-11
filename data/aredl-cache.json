@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:56:26.070Z",
+  "generatedAt": "2026-12-11T04:00:24.111Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -8104,11 +8104,106 @@
       ]
     },
     {
+      "id": "0bee4513-5d63-4c8a-b769-de32bdf5a331",
+      "name": "Mayhem",
+      "position": 82,
+      "publisher_id": "5c5b6f01-c097-4c3a-9985-80ebe4dba31e",
+      "points": 2672,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 82544060,
+      "two_player": false,
+      "tags": [
+        "2.1",
+        "Long",
+        "Clicksync",
+        "Fast-Paced",
+        "Timings",
+        "Chokepoints",
+        "Unbalanced",
+        "Overall"
+      ],
+      "description": "Construction themed CherryTeam collab mostly memorable for its off-sync sync-based gameplay. The LDM is perhaps a little too strong...",
+      "song": 548289,
+      "edel_enjoyment": 44.60869565,
+      "is_edel_pending": false,
+      "gddl_tier": 36.5,
+      "nlw_tier": null,
+      "publisher": {
+        "id": "5c5b6f01-c097-4c3a-9985-80ebe4dba31e",
+        "username": "lordvadercraft",
+        "global_name": "LordVadercraft"
+      },
+      "verifications": [
+        {
+          "id": "8695578a-3a2b-4566-8eae-de69fbb38764",
+          "submitted_by": {
+            "id": "5c5b6f01-c097-4c3a-9985-80ebe4dba31e",
+            "username": "lordvadercraft",
+            "global_name": "LordVadercraft"
+          },
+          "mobile": false,
+          "video_url": "https://www.youtube.com/watch?v=U6e6DD32noM",
+          "hide_video": false,
+          "achieved_at": "2022-08-07T23:15:11Z",
+          "created_at": "2022-10-25T16:03:01Z",
+          "updated_at": "2022-10-25T16:03:01Z"
+        }
+      ],
+      "creators": [
+        {
+          "id": "193b4236-dbb6-48c6-adf8-9cc7cc39742e",
+          "username": "-",
+          "global_name": "-"
+        },
+        {
+          "id": "6483b731-b07d-4d47-8846-8917005f59cc",
+          "username": "532ceaf4c",
+          "global_name": "vit12"
+        },
+        {
+          "id": "cc192c7a-5151-49fc-8f77-9354ae0b0803",
+          "username": "b8c44779c",
+          "global_name": "Synd"
+        },
+        {
+          "id": "53fb546f-3724-4df1-9aa8-71c01e75634e",
+          "username": "d99a7abe5",
+          "global_name": "Konsi"
+        },
+        {
+          "id": "1216ed22-c1e0-4e7c-9558-6ae0990dd214",
+          "username": "a711ba5be",
+          "global_name": "DMSD"
+        },
+        {
+          "id": "60e49782-5020-42e7-a6e0-e8beba2aab01",
+          "username": "945a44484",
+          "global_name": "Sauzzeth"
+        },
+        {
+          "id": "b3472e3d-eb01-4c81-ae16-23f3b29ff4a5",
+          "username": "f51295397",
+          "global_name": "Enely"
+        },
+        {
+          "id": "8744860d-0923-4063-8f82-5ac0baeaa1bb",
+          "username": "884d8bfee",
+          "global_name": "Thrasher"
+        },
+        {
+          "id": "c4b2e41c-0447-498d-aabd-fcf664141ba7",
+          "username": "7a849b1ee",
+          "global_name": "Vitchrose"
+        }
+      ]
+    },
+    {
       "id": "21bb5019-d59c-4f9b-94de-281cf4b0ced7",
       "name": "LIMBO",
-      "position": 82,
+      "position": 83,
       "publisher_id": "843a11c3-925d-4044-bc08-7c0ca34ff653",
-      "points": 2667,
+      "points": 2658,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 86084399,
@@ -8337,9 +8432,9 @@
     {
       "id": "0029b449-c191-4a9b-91a2-40a3c96037f6",
       "name": "Codependence (Solo)",
-      "position": 83,
+      "position": 84,
       "publisher_id": "2efddc48-22f0-4f9a-a4a4-3312a18b8ade",
-      "points": 2653,
+      "points": 2644,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 62556400,
@@ -8537,9 +8632,9 @@
     {
       "id": "33f22458-6142-45b2-a45e-9cc488be8304",
       "name": "Collapse (Nexel)",
-      "position": 84,
+      "position": 85,
       "publisher_id": "8cdfe741-4e79-4b6b-8580-ca0f1be6a53e",
-      "points": 2639,
+      "points": 2630,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113256247,
@@ -8589,9 +8684,9 @@
     {
       "id": "46351fca-4eee-46c3-a8ac-c9f3d930e89d",
       "name": "Belladonna",
-      "position": 85,
+      "position": 86,
       "publisher_id": "37c3bea0-827e-4d08-b8ae-93a5a4cbe746",
-      "points": 2625,
+      "points": 2616,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 94969889,
@@ -8641,101 +8736,6 @@
           "id": "f454cd77-c454-4f5e-b45e-ef8f12a376e9",
           "username": "c06bddda9",
           "global_name": "Itami"
-        }
-      ]
-    },
-    {
-      "id": "0bee4513-5d63-4c8a-b769-de32bdf5a331",
-      "name": "Mayhem",
-      "position": 86,
-      "publisher_id": "5c5b6f01-c097-4c3a-9985-80ebe4dba31e",
-      "points": 2612,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 82544060,
-      "two_player": false,
-      "tags": [
-        "2.1",
-        "Long",
-        "Clicksync",
-        "Fast-Paced",
-        "Timings",
-        "Chokepoints",
-        "Unbalanced",
-        "Overall"
-      ],
-      "description": "Construction themed CherryTeam collab mostly memorable for its off-sync sync-based gameplay. The LDM is perhaps a little too strong...",
-      "song": 548289,
-      "edel_enjoyment": 44.60869565,
-      "is_edel_pending": false,
-      "gddl_tier": 36.5,
-      "nlw_tier": null,
-      "publisher": {
-        "id": "5c5b6f01-c097-4c3a-9985-80ebe4dba31e",
-        "username": "lordvadercraft",
-        "global_name": "LordVadercraft"
-      },
-      "verifications": [
-        {
-          "id": "8695578a-3a2b-4566-8eae-de69fbb38764",
-          "submitted_by": {
-            "id": "5c5b6f01-c097-4c3a-9985-80ebe4dba31e",
-            "username": "lordvadercraft",
-            "global_name": "LordVadercraft"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=U6e6DD32noM",
-          "hide_video": false,
-          "achieved_at": "2022-08-07T23:15:11Z",
-          "created_at": "2022-10-25T16:03:01Z",
-          "updated_at": "2022-10-25T16:03:01Z"
-        }
-      ],
-      "creators": [
-        {
-          "id": "193b4236-dbb6-48c6-adf8-9cc7cc39742e",
-          "username": "-",
-          "global_name": "-"
-        },
-        {
-          "id": "6483b731-b07d-4d47-8846-8917005f59cc",
-          "username": "532ceaf4c",
-          "global_name": "vit12"
-        },
-        {
-          "id": "cc192c7a-5151-49fc-8f77-9354ae0b0803",
-          "username": "b8c44779c",
-          "global_name": "Synd"
-        },
-        {
-          "id": "53fb546f-3724-4df1-9aa8-71c01e75634e",
-          "username": "d99a7abe5",
-          "global_name": "Konsi"
-        },
-        {
-          "id": "1216ed22-c1e0-4e7c-9558-6ae0990dd214",
-          "username": "a711ba5be",
-          "global_name": "DMSD"
-        },
-        {
-          "id": "60e49782-5020-42e7-a6e0-e8beba2aab01",
-          "username": "945a44484",
-          "global_name": "Sauzzeth"
-        },
-        {
-          "id": "b3472e3d-eb01-4c81-ae16-23f3b29ff4a5",
-          "username": "f51295397",
-          "global_name": "Enely"
-        },
-        {
-          "id": "8744860d-0923-4063-8f82-5ac0baeaa1bb",
-          "username": "884d8bfee",
-          "global_name": "Thrasher"
-        },
-        {
-          "id": "c4b2e41c-0447-498d-aabd-fcf664141ba7",
-          "username": "7a849b1ee",
-          "global_name": "Vitchrose"
         }
       ]
     },

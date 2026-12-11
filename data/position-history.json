@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:53:45.245Z",
+  "generatedAt": "2026-12-11T04:00:24.375Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -245648,6 +245648,11 @@
         "date": "2026-11-21",
         "position": 86,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-11",
+        "position": 82,
+        "reason": "Raised from #86 to #82"
       }
     ],
     "d1faed56-a544-4ada-bd14-b04cb14959f6": [
@@ -278615,6 +278620,11 @@
         "date": "2026-11-21",
         "position": 82,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-11",
+        "position": 83,
+        "reason": "Moved down — Mayhem was raised to #82"
       }
     ],
     "8ce64ed4-2cc2-4440-9a46-e1696c67e791": [
@@ -332214,6 +332224,11 @@
         "date": "2026-11-21",
         "position": 83,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-11",
+        "position": 84,
+        "reason": "Moved down — Mayhem was raised to #82"
       }
     ],
     "43007b17-3ace-4d9e-aada-66552f5d3561": [
@@ -372381,6 +372396,11 @@
         "date": "2026-12-09",
         "position": 1409,
         "reason": "Moved down — SITE was placed at #192"
+      },
+      {
+        "date": "2026-12-10",
+        "position": 1410,
+        "reason": "Moved down — Through The Garden was placed at #831"
       }
     ],
     "2b21bef2-3eba-489c-bac2-59ff8d74f0e1": [
@@ -373470,6 +373490,11 @@
         "date": "2026-11-21",
         "position": 85,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-11",
+        "position": 86,
+        "reason": "Moved down — Mayhem was raised to #82"
       }
     ],
     "5a6ff981-b68a-4a1c-97ba-314d0b231fe9": [
@@ -406441,6 +406466,11 @@
         "date": "2026-11-21",
         "position": 84,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-11",
+        "position": 85,
+        "reason": "Moved down — Mayhem was raised to #82"
       }
     ],
     "a2671a91-21b2-4771-9b5d-98eec52733e7": [
@@ -430699,11 +430729,11 @@
       "4cfb07b5-3e6e-4d7e-9833-d7f013a85064",
       "d3a53d45-e7e1-4ec4-9395-441816eb8425",
       "822815ac-fcb8-40b3-b42d-bd692095129c",
+      "0bee4513-5d63-4c8a-b769-de32bdf5a331",
       "21bb5019-d59c-4f9b-94de-281cf4b0ced7",
       "0029b449-c191-4a9b-91a2-40a3c96037f6",
       "33f22458-6142-45b2-a45e-9cc488be8304",
       "46351fca-4eee-46c3-a8ac-c9f3d930e89d",
-      "0bee4513-5d63-4c8a-b769-de32bdf5a331",
       "7d12b962-b2e5-4e36-97f5-9b1da3db7b19",
       "5dd207e6-8773-471c-a153-4fae56250ad4",
       "345a0d2d-b272-4f17-9264-4ef3407f5314",
@@ -431448,6 +431478,7 @@
       "221ac77b-b151-473a-aa0c-e9009acabf2f",
       "0de7766b-8830-40be-aba5-45323f6f110c",
       "0c80cfae-1117-448a-8263-c7b47da27bb3",
+      "665103ae-7397-40b7-82e7-76b0a55d53bb",
       "f277ee3e-8f65-4f85-84ac-5d90dd6c24b3",
       "6f595326-db00-430e-8e99-1a41232f3bbb",
       "edd21abe-87f6-4511-8ea9-8cc9756588e2",
@@ -434482,6 +434513,6 @@
       "14d42802-05f2-48a4-bb1c-ccc74e31226e": "MAKE IT FUNKY NOW",
       "581d8714-28e4-4f11-ab8a-e7ebcbd76b2e": "Dajski"
     },
-    "lastEventFingerprint": "2026-12-09T21:55:32.368355Z|9214ba14-bd55-4ca6-9915-8379fd600c77|{\"Placed\":{\"new_position\":192,\"status\":\"MainList\"}}"
+    "lastEventFingerprint": "2026-12-11T00:21:51.972889Z|0bee4513-5d63-4c8a-b769-de32bdf5a331|{\"Raised\":{\"new_position\":82,\"old_position\":86}}"
   }
 }
