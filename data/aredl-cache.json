@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:38:31.193Z",
+  "generatedAt": "2026-12-15T22:28:58.502Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -3595,6 +3595,20 @@
       "custom_copies": [
         {
           "list_id": "classic",
+          "id": "66915b7a-6a2b-4ce9-a8a8-064a74f51ef7",
+          "level_id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
+          "copy_id": 150886378,
+          "added_by": "b8b350cf-7362-4ff6-b747-7cda741ebd6e",
+          "id_types": [
+            "StartPos"
+          ],
+          "status": "Allowed",
+          "published": false,
+          "description": null,
+          "created_at": "2026-12-15T17:12:57.346414Z"
+        },
+        {
+          "list_id": "classic",
           "id": "de4c65e8-edd9-4b51-b7e8-ddad3a4e471f",
           "level_id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
           "copy_id": 80771490,
@@ -4940,7 +4954,7 @@
       "gddl_tier": null,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
-      "description": "A cube only mainlist themed around cities. Its gameplay hinges on incredibly difficulty timings using its gimmick of having a blue orb follow the player at all times, similar to the one in Acu. The verifier took 93k attempts and 3 months to verify the level.",
+      "description": "A cube only mainlist themed around cities. Its gameplay hinges on incredibly difficult timings using its gimmick of having a blue orb follow the player at all times, similar to the one in Acu. The verifier took 93k attempts and 3 months to verify the level.",
       "publisher": {
         "id": "4e3d9678-dcfa-4f85-aeb4-dc059936ce77",
         "username": "kzlrgd",
