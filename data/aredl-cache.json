@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:51:51.310Z",
+  "generatedAt": "2026-12-15T02:57:47.252Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -2795,6 +2795,13 @@
           "name": "Cube",
           "description": "Extreme demons that feature mostly cube gameplay.",
           "category": "Gamemode"
+        },
+        {
+          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
+          "list_id": "classic",
+          "name": "Chokepoints",
+          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
+          "category": "Gameplay"
         },
         {
           "id": "ea20e1e4-2954-4511-ad58-6082931302bf",
@@ -11334,10 +11341,111 @@
       "custom_copies": []
     },
     {
-      "id": "c586d155-f78c-43f6-933c-3c11c4aa6600",
-      "name": "poocubed",
+      "id": "c59d6dce-489a-40b2-aa8e-e91ff760fc2e",
+      "name": "Calibrate",
       "position": 65,
       "points": 2941,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 136981369,
+      "two_player": false,
+      "tags": [
+        {
+          "id": "cb2c6069-1491-4560-acae-4af73a133683",
+          "list_id": "classic",
+          "name": "2.2",
+          "description": "Extreme demons released in update 2.2.",
+          "category": "Version"
+        },
+        {
+          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
+          "list_id": "classic",
+          "name": "Long",
+          "description": "Extreme demons that are long in length (1-1:59 minutes).",
+          "category": "Length"
+        },
+        {
+          "id": "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
+          "list_id": "classic",
+          "name": "Overall",
+          "description": "Extreme demons with a balanced mix of all gameplay types.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
+          "list_id": "classic",
+          "name": "Wave",
+          "description": "Extreme demons that feature mostly wave gameplay.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
+          "list_id": "classic",
+          "name": "Fast-Paced",
+          "description": "Extreme demons with fast-paced gameplay.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
+          "list_id": "classic",
+          "name": "High CPS",
+          "description": "Extreme demons requiring a high number of clicks per second.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
+          "list_id": "classic",
+          "name": "Learny",
+          "description": "Extreme demons that take longer than usual to memorize.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+          "list_id": "classic",
+          "name": "Timings",
+          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
+          "category": "Gameplay"
+        }
+      ],
+      "song": 878357,
+      "edel_enjoyment": 78.06666667,
+      "is_edel_pending": false,
+      "gddl_tier": 37,
+      "nlw_tier": null,
+      "nlw_tier_estimate": null,
+      "description": null,
+      "publisher": {
+        "id": "91577fea-d9c1-48bd-8d5c-bf616fd9eb92",
+        "username": "bamvie",
+        "global_name": "Bamvie"
+      },
+      "verifications": [
+        {
+          "id": "ae37388a-1f5d-4166-91dd-2cba7ec11b1d",
+          "submitted_by": {
+            "id": "5a57a762-dce8-4a6a-b18c-5832a8eee55c",
+            "username": "0d595d2e7",
+            "global_name": "Blebae"
+          },
+          "mobile": false,
+          "video_url": "https://youtu.be/6WYnZryX_mg",
+          "completion_time_verified": true,
+          "achieved_at": "2026-03-31T00:35:10Z",
+          "hide_video": false,
+          "created_at": "2026-05-02T13:37:33.279483Z",
+          "updated_at": "2026-05-02T13:37:33.279484Z"
+        }
+      ],
+      "creators": [],
+      "updates": [],
+      "packs": [],
+      "custom_copies": []
+    },
+    {
+      "id": "c586d155-f78c-43f6-933c-3c11c4aa6600",
+      "name": "poocubed",
+      "position": 66,
+      "points": 2924,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 85133223,
@@ -11583,107 +11691,6 @@
           "created_at": "2026-07-16T21:16:29.662159Z"
         }
       ]
-    },
-    {
-      "id": "c59d6dce-489a-40b2-aa8e-e91ff760fc2e",
-      "name": "Calibrate",
-      "position": 66,
-      "points": 2924,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 136981369,
-      "two_player": false,
-      "tags": [
-        {
-          "id": "cb2c6069-1491-4560-acae-4af73a133683",
-          "list_id": "classic",
-          "name": "2.2",
-          "description": "Extreme demons released in update 2.2.",
-          "category": "Version"
-        },
-        {
-          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
-          "list_id": "classic",
-          "name": "Long",
-          "description": "Extreme demons that are long in length (1-1:59 minutes).",
-          "category": "Length"
-        },
-        {
-          "id": "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
-          "list_id": "classic",
-          "name": "Overall",
-          "description": "Extreme demons with a balanced mix of all gameplay types.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
-          "list_id": "classic",
-          "name": "Wave",
-          "description": "Extreme demons that feature mostly wave gameplay.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
-          "list_id": "classic",
-          "name": "Fast-Paced",
-          "description": "Extreme demons with fast-paced gameplay.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
-          "list_id": "classic",
-          "name": "High CPS",
-          "description": "Extreme demons requiring a high number of clicks per second.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
-          "list_id": "classic",
-          "name": "Learny",
-          "description": "Extreme demons that take longer than usual to memorize.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
-          "list_id": "classic",
-          "name": "Timings",
-          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
-          "category": "Gameplay"
-        }
-      ],
-      "song": 878357,
-      "edel_enjoyment": 78.06666667,
-      "is_edel_pending": false,
-      "gddl_tier": 37,
-      "nlw_tier": null,
-      "nlw_tier_estimate": null,
-      "description": null,
-      "publisher": {
-        "id": "91577fea-d9c1-48bd-8d5c-bf616fd9eb92",
-        "username": "bamvie",
-        "global_name": "Bamvie"
-      },
-      "verifications": [
-        {
-          "id": "ae37388a-1f5d-4166-91dd-2cba7ec11b1d",
-          "submitted_by": {
-            "id": "5a57a762-dce8-4a6a-b18c-5832a8eee55c",
-            "username": "0d595d2e7",
-            "global_name": "Blebae"
-          },
-          "mobile": false,
-          "video_url": "https://youtu.be/6WYnZryX_mg",
-          "completion_time_verified": true,
-          "achieved_at": "2026-03-31T00:35:10Z",
-          "hide_video": false,
-          "created_at": "2026-05-02T13:37:33.279483Z",
-          "updated_at": "2026-05-02T13:37:33.279484Z"
-        }
-      ],
-      "creators": [],
-      "updates": [],
-      "packs": [],
-      "custom_copies": []
     },
     {
       "id": "4fac9298-93ae-4553-abe9-72a562567318",
@@ -12170,13 +12177,6 @@
           "list_id": "classic",
           "name": "Chokepoints",
           "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
-          "list_id": "classic",
-          "name": "Learny",
-          "description": "Extreme demons that take longer than usual to memorize.",
           "category": "Gameplay"
         },
         {
@@ -15632,9 +15632,9 @@
       "nlw_tier_estimate": null,
       "description": "The second spider-only extreme demon. Contains the titular Paul, as well as several nasty double and triple clicks that look like they're straight out of an impossible level. ",
       "publisher": {
-        "id": "e31b58fc-c828-4545-a4cc-e50548e3995f",
-        "username": "8575f2803",
-        "global_name": "Bemq"
+        "id": "3fa29cbd-df50-4338-977b-c4e537dff9bd",
+        "username": "bemq_julius",
+        "global_name": "bemq to business"
       },
       "verifications": [
         {
