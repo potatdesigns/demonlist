@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:38:04.792Z",
+  "generatedAt": "2026-12-16T23:43:38.741Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -31,7 +31,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2023-08-30T21:00:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=_rr3J8DkIm4",
           "verified": true
@@ -674,9 +674,17 @@
           "verified": false
         },
         {
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2025-10-23T22:03:56Z",
+          "videoUrl": "https://www.youtube.com/watch?v=d_3R4L8GpPA",
+          "verified": false
+        },
+        {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2024-12-17T20:00:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=ae7TZ8L9CEg",
           "verified": false
@@ -684,17 +692,9 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-01-21T20:47:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=OiW0BoVDcV8",
-          "verified": false
-        },
-        {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2025-10-23T22:03:56Z",
-          "videoUrl": "https://www.youtube.com/watch?v=d_3R4L8GpPA",
           "verified": false
         },
         {
@@ -836,7 +836,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-09-15T02:24:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=n5VrLzkR-ks",
           "verified": false
@@ -1236,9 +1236,17 @@
           "verified": false
         },
         {
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2024-06-11T23:52:48Z",
+          "videoUrl": "https://www.youtube.com/watch?v=uqhbJCjpW00",
+          "verified": false
+        },
+        {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-08-16T18:29:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=FHmPZFiBBWE",
           "verified": false
@@ -1246,17 +1254,9 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-06-11T23:49:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=AnpHiaNMGFk",
-          "verified": false
-        },
-        {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2024-06-11T23:52:48Z",
-          "videoUrl": "https://www.youtube.com/watch?v=uqhbJCjpW00",
           "verified": false
         },
         {
@@ -1350,7 +1350,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-06-29T23:33:08Z",
           "videoUrl": "https://www.youtube.com/watch?v=c9ic1813hz4",
           "verified": false
@@ -1494,6 +1494,14 @@
           "position": 146,
           "achievedAt": "2025-11-29T18:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=XjOHGj1oVxc",
+          "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2025-12-14T17:49:32Z",
+          "videoUrl": "https://www.youtube.com/watch?v=nREPd1aK6RY",
           "verified": false
         }
       ]
@@ -1920,7 +1928,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-12-01T07:30:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=N1gm3yWMzLs",
           "verified": false
@@ -2064,7 +2072,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2025-07-06T11:29:35Z",
           "videoUrl": "https://www.youtube.com/watch?v=zojzQ8Z2R-g",
           "verified": false
@@ -2072,7 +2080,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-09-22T04:00:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=cxaj5IA0YRk&t=1s",
           "verified": false
@@ -2769,7 +2777,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-03-19T00:02:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=dGbgWp6flN0",
           "verified": false
@@ -3679,7 +3687,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-07-11T17:04:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=lHJWwcOuHqQ",
           "verified": false
@@ -4178,7 +4186,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-04-05T08:12:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=pcoSvyuDXEk",
           "verified": false
@@ -4510,7 +4518,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2023-10-14T03:25:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=h5pPQy_oeiY",
           "verified": false
@@ -4704,7 +4712,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-03-30T12:21:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=_jgKmnlBmWU",
           "verified": false
@@ -4760,6 +4768,14 @@
           "position": 92,
           "achievedAt": "2026-09-14T01:09:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=RY959uBXt-Y",
+          "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-09-20T17:22:05Z",
+          "videoUrl": "https://www.youtube.com/watch?v=mGvAnIUsdwQ",
           "verified": false
         }
       ]
@@ -4873,7 +4889,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-10-09T22:45:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=0GT1cVQWago",
           "verified": false
@@ -5320,19 +5336,19 @@
           "verified": false
         },
         {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2024-10-20T17:51:10Z",
-          "videoUrl": "https://www.youtube.com/watch?v=H2U8iMum3ow",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2024-11-19T19:16:02Z",
+          "videoUrl": "https://www.youtube.com/watch?v=m53GnS8vWBM",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
           "position": 116,
-          "achievedAt": "2024-11-19T19:16:02Z",
-          "videoUrl": "https://www.youtube.com/watch?v=m53GnS8vWBM",
+          "achievedAt": "2024-10-20T17:51:10Z",
+          "videoUrl": "https://www.youtube.com/watch?v=H2U8iMum3ow",
           "verified": false
         },
         {
@@ -5394,7 +5410,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-10-04T09:55:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=eqk84Rv99MA",
           "verified": false
@@ -5606,7 +5622,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-05-27T01:22:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=rCpx6zAkMLY",
           "verified": false
@@ -6728,7 +6744,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2022-12-24T13:08:50Z",
           "videoUrl": "https://www.youtube.com/watch?v=nq3i1qJQeEk",
           "verified": true
@@ -6988,7 +7004,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-05-02T05:49:43Z",
           "videoUrl": "https://www.youtube.com/watch?v=iUvVOX7cP78",
           "verified": false
@@ -7711,7 +7727,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-11-08T04:10:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=rR3NQmlNXgg",
           "verified": false
@@ -7775,7 +7791,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-10-23T04:15:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=3K7IGvGyqd8",
           "verified": false
@@ -8436,7 +8452,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-08-18T23:49:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=cagbJkg6NLo",
           "verified": false
@@ -8657,7 +8673,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-07-15T10:59:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=nQyt6Gn6HvQ",
           "verified": false
@@ -8814,7 +8830,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-12-29T08:11:35Z",
           "videoUrl": "https://www.youtube.com/watch?v=kRtbX6YU3RU",
           "verified": false
@@ -9165,7 +9181,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-06-29T07:36:20Z",
           "videoUrl": "https://www.youtube.com/watch?v=z_UwBKocTlY",
           "verified": false
@@ -9356,7 +9372,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-02-15T03:01:23Z",
           "videoUrl": "https://www.youtube.com/watch?v=bGe7Gim38xI",
           "verified": false
@@ -9436,7 +9452,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-04-14T23:58:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=HS8MWWYsIkM",
           "verified": false
@@ -9761,19 +9777,19 @@
           "verified": false
         },
         {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2025-03-19T01:27:53Z",
-          "videoUrl": "https://www.youtube.com/watch?v=pBS_Z662EYY",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2025-10-25T21:13:57Z",
+          "videoUrl": "https://www.youtube.com/watch?v=7pccN_p6KNw",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
           "position": 116,
-          "achievedAt": "2025-10-25T21:13:57Z",
-          "videoUrl": "https://www.youtube.com/watch?v=7pccN_p6KNw",
+          "achievedAt": "2025-03-19T01:27:53Z",
+          "videoUrl": "https://www.youtube.com/watch?v=pBS_Z662EYY",
           "verified": false
         },
         {
@@ -10086,9 +10102,17 @@
           "verified": false
         },
         {
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2025-03-22T21:58:08Z",
+          "videoUrl": "https://www.youtube.com/watch?v=1sQsStxfZ-A",
+          "verified": false
+        },
+        {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-09-25T23:07:55Z",
           "videoUrl": "https://www.youtube.com/watch?v=kPn3jkEmaIQ",
           "verified": false
@@ -10096,17 +10120,9 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-07-13T01:25:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=a-cNhtAyxrI",
-          "verified": false
-        },
-        {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2025-03-22T21:58:08Z",
-          "videoUrl": "https://www.youtube.com/watch?v=1sQsStxfZ-A",
           "verified": false
         },
         {
@@ -10184,7 +10200,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-02-22T00:52:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=dOFYEAEkjWc",
           "verified": false
@@ -10501,7 +10517,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-01-13T02:03:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=2SgtrtjbuuU",
           "verified": false
@@ -10613,7 +10629,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-07-22T00:50:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=siyzFDmzqEY",
           "verified": false
@@ -10775,7 +10791,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-03-09T12:24:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=OOrNXJC2uKM",
           "verified": false
@@ -11300,19 +11316,19 @@
           "verified": false
         },
         {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
           "position": 114,
-          "achievedAt": "2025-04-19T00:11:15Z",
-          "videoUrl": "https://www.youtube.com/watch?v=OT_5pJy5NdU",
+          "achievedAt": "2025-06-02T03:27:26Z",
+          "videoUrl": "https://www.youtube.com/watch?v=cw5O-xiEB_k",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2025-06-02T03:27:26Z",
-          "videoUrl": "https://www.youtube.com/watch?v=cw5O-xiEB_k",
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2025-04-19T00:11:15Z",
+          "videoUrl": "https://www.youtube.com/watch?v=OT_5pJy5NdU",
           "verified": false
         },
         {
@@ -11733,7 +11749,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-02-26T10:19:44Z",
           "videoUrl": "https://www.twitch.tv/videos/2072558206",
           "verified": false
@@ -11866,7 +11882,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-10-27T14:39:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=cncZmXLqjBg",
           "verified": false
@@ -12369,7 +12385,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-08-01T10:00:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=AxQAkvNv9Pw",
           "verified": false
@@ -12720,7 +12736,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-08-03T22:24:47Z",
           "videoUrl": "https://www.youtube.com/watch?v=WwufQ5lpml0",
           "verified": false
@@ -13004,7 +13020,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-08-15T21:12:22Z",
           "videoUrl": "https://www.youtube.com/watch?v=oJFMx4oyw70",
           "verified": false
@@ -13666,7 +13682,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-04-19T01:56:16Z",
           "videoUrl": "https://www.youtube.com/watch?v=iXoYo-xMvP8",
           "verified": false
@@ -13738,7 +13754,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-07-14T04:57:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=vtv0rg8Qajw",
           "verified": false
@@ -13879,7 +13895,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-07-03T00:13:24Z",
           "videoUrl": "https://www.youtube.com/watch?v=g7DobvEnrsc",
           "verified": false
@@ -14174,7 +14190,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-11-03T22:34:51Z",
           "videoUrl": "https://www.youtube.com/watch?v=Bs15XrFf3XI",
           "verified": false
@@ -14390,9 +14406,17 @@
           "verified": false
         },
         {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-02-16T17:00:04Z",
+          "videoUrl": "https://www.youtube.com/watch?v=1EXJi8z8mc8",
+          "verified": false
+        },
+        {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-08-10T13:01:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=icRM3Gs4LDM",
           "verified": false
@@ -14658,7 +14682,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2024-12-01T00:13:01Z",
           "videoUrl": "https://www.youtube.com/watch?v=fyGFdexN9JY",
           "verified": false
@@ -14762,7 +14786,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-08-02T21:09:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=a3Fot7ijmu0",
           "verified": false
@@ -15030,7 +15054,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-03-05T06:40:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=_91EVcunW4s",
           "verified": false
@@ -15086,7 +15110,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-06-24T04:52:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=746O_LgsL3o",
           "verified": false
@@ -15283,7 +15307,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-02-15T22:15:36Z",
           "videoUrl": "https://www.youtube.com/watch?v=ofmYI3jhEzU",
           "verified": false
@@ -15347,7 +15371,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-07-07T21:00:24Z",
           "videoUrl": "https://www.youtube.com/watch?v=ruvCZJamGYQ",
           "verified": false
@@ -15634,7 +15658,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-12-09T22:31:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=WZoTG0IbclU",
           "verified": false
@@ -15656,9 +15680,17 @@
           "verified": false
         },
         {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-02-24T17:36:15Z",
+          "videoUrl": "https://www.youtube.com/watch?v=kzSggxHkgKY",
+          "verified": false
+        },
+        {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-01-18T16:58:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=iG7x835KFfE",
           "verified": false
@@ -16400,7 +16432,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-01-16T14:26:38Z",
           "videoUrl": "https://www.youtube.com/watch?v=66cDEL1AdeQ",
           "verified": false
@@ -16446,9 +16478,17 @@
           "verified": false
         },
         {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-05-02T13:04:53Z",
+          "videoUrl": "https://www.youtube.com/watch?v=zi5Sv6xJ5R8",
+          "verified": false
+        },
+        {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-11-26T13:35:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=uTecix8apwQ",
           "verified": false
@@ -16501,7 +16541,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-04-07T20:29:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=jbz0prfHm_g",
           "verified": false
@@ -16639,7 +16679,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2024-10-18T11:28:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=vLJo2NGE1o8",
           "verified": false
@@ -17259,7 +17299,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-12-15T13:13:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=DIIr7v6_abQ",
           "verified": false
@@ -17267,7 +17307,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-08-26T05:27:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=SYx_OMcAgTg",
           "verified": false
@@ -17437,7 +17477,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2026-04-10T04:28:45Z",
           "videoUrl": "https://www.youtube.com/watch?v=MYPlPG6L5g0",
           "verified": false
@@ -17765,6 +17805,14 @@
           "achievedAt": "2026-11-23T18:49:45Z",
           "videoUrl": "https://www.youtube.com/watch?v=xd7UuZuj92k",
           "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-07-11T12:04:02Z",
+          "videoUrl": "https://www.youtube.com/watch?v=OlmGYgI3Daw",
+          "verified": false
         }
       ]
     },
@@ -17934,7 +17982,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-03-23T20:47:31Z",
           "videoUrl": "https://www.youtube.com/watch?v=D0uQb8YkwJ0",
           "verified": false
@@ -17993,6 +18041,14 @@
           "position": 138,
           "achievedAt": "2025-06-09T19:06:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=3bBrx8ea2Bg",
+          "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2025-11-17T19:25:40Z",
+          "videoUrl": "https://www.youtube.com/watch?v=o33RpZ-ltSQ",
           "verified": false
         }
       ]
@@ -18276,7 +18332,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-05-15T19:55:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=qA7x8bYLcWc",
           "verified": false
@@ -18732,7 +18788,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-03-18T09:35:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=ouqV8SJvgVs",
           "verified": false
@@ -18984,7 +19040,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-02-25T01:20:08Z",
           "videoUrl": "https://www.youtube.com/watch?v=MAA0E5Ejsis",
           "verified": false
@@ -19037,7 +19093,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-08-15T10:48:22Z",
           "videoUrl": "https://www.youtube.com/watch?v=ZNgsJ2iWt2s",
           "verified": false
@@ -19181,6 +19237,14 @@
           "position": 146,
           "achievedAt": "2026-07-26T20:39:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=Q_aolL_relE",
+          "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-04-20T23:15:54Z",
+          "videoUrl": "https://www.youtube.com/watch?v=lq1VVFy1kt4",
           "verified": false
         }
       ]
@@ -19674,7 +19738,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-07-09T13:30:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=I769ctAig-g",
           "verified": false
@@ -20086,19 +20150,19 @@
           "verified": false
         },
         {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
           "position": 114,
-          "achievedAt": "2026-02-28T14:39:41Z",
-          "videoUrl": "https://www.youtube.com/watch?v=3MWOWDH-q3o",
+          "achievedAt": "2025-12-27T16:17:51Z",
+          "videoUrl": "https://www.youtube.com/watch?v=0mM055ENNbs",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2025-12-27T16:17:51Z",
-          "videoUrl": "https://www.youtube.com/watch?v=0mM055ENNbs",
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-02-28T14:39:41Z",
+          "videoUrl": "https://www.youtube.com/watch?v=3MWOWDH-q3o",
           "verified": false
         },
         {
@@ -20478,7 +20542,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-04-12T02:25:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=8ZXOobHiAJo",
           "verified": false
@@ -20611,7 +20675,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-07-21T18:01:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=DMr6ICGEKto",
           "verified": false
@@ -20675,7 +20739,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-01-27T00:02:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=4djKa3cWQnw",
           "verified": false
@@ -20762,7 +20826,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-10-13T02:14:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=y8JUTjOkrjo",
           "verified": false
@@ -20940,7 +21004,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-05-13T13:42:36Z",
           "videoUrl": "https://www.youtube.com/watch?v=QurnkHyWhSs",
           "verified": false
@@ -21158,7 +21222,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2023-12-12T04:35:27Z",
           "videoUrl": "https://www.youtube.com/watch?v=A_jweEUk_8E",
           "verified": false
@@ -21252,9 +21316,17 @@
           "verified": false
         },
         {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2025-11-13T05:20:29Z",
+          "videoUrl": "https://www.youtube.com/watch?v=k1HWdjPzMVY",
+          "verified": false
+        },
+        {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2025-09-10T00:37:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=P0s0QZ6z-gs",
           "verified": false
@@ -21262,7 +21334,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-04-15T00:51:21Z",
           "videoUrl": "https://www.youtube.com/watch?v=fi-oECV9xog",
           "verified": false
@@ -21456,7 +21528,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-06-14T12:50:20Z",
           "videoUrl": "https://www.youtube.com/watch?v=RQLEO5ux8cw",
           "verified": false
@@ -21547,19 +21619,19 @@
           "verified": false
         },
         {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
           "position": 114,
-          "achievedAt": "2026-09-24T18:34:00Z",
-          "videoUrl": "https://www.youtube.com/watch?v=QmioZjmwMQY",
+          "achievedAt": "2025-11-19T18:18:01Z",
+          "videoUrl": "https://www.youtube.com/watch?v=YmbogelXuvA&t=3s",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2025-11-19T18:18:01Z",
-          "videoUrl": "https://www.youtube.com/watch?v=YmbogelXuvA&t=3s",
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-09-24T18:34:00Z",
+          "videoUrl": "https://www.youtube.com/watch?v=QmioZjmwMQY",
           "verified": false
         },
         {
@@ -21677,19 +21749,19 @@
           "verified": false
         },
         {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
           "position": 114,
-          "achievedAt": "2025-05-19T16:13:43Z",
-          "videoUrl": "https://www.youtube.com/watch?v=koMblorXSqA",
+          "achievedAt": "2024-04-30T20:14:36Z",
+          "videoUrl": "https://www.youtube.com/watch?v=rjbmf8eS01o",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2024-04-30T20:14:36Z",
-          "videoUrl": "https://www.youtube.com/watch?v=rjbmf8eS01o",
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2025-05-19T16:13:43Z",
+          "videoUrl": "https://www.youtube.com/watch?v=koMblorXSqA",
           "verified": false
         },
         {
@@ -21812,7 +21884,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-08-21T21:51:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=lPclXOYvm8Q",
           "verified": false
@@ -22001,7 +22073,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-05-26T18:52:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=TWFT4j4Ofr8",
           "verified": false
@@ -22009,7 +22081,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2026-06-30T04:06:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=9fJYAd-TsYw",
           "verified": false
@@ -22116,19 +22188,19 @@
           "verified": false
         },
         {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2025-05-28T18:43:09Z",
-          "videoUrl": "https://www.youtube.com/watch?v=ef7iQnUka9Q",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2026-05-26T20:19:58Z",
+          "videoUrl": "https://www.youtube.com/watch?v=gs8-ARh_jRA",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
           "position": 116,
-          "achievedAt": "2026-05-26T20:19:58Z",
-          "videoUrl": "https://www.youtube.com/watch?v=gs8-ARh_jRA",
+          "achievedAt": "2025-05-28T18:43:09Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ef7iQnUka9Q",
           "verified": false
         },
         {
@@ -22185,6 +22257,14 @@
           "position": 141,
           "achievedAt": "2026-05-10T16:59:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=23_74dtS6lA",
+          "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-02-16T17:00:00Z",
+          "videoUrl": "https://www.youtube.com/watch?v=gPC7E9lzhwo",
           "verified": false
         }
       ]
@@ -22733,6 +22813,14 @@
           "achievedAt": "2025-03-21T22:53:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=Q8Ssvv3QgCE",
           "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-02-16T17:00:00Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Db-i08XV0j8",
+          "verified": false
         }
       ]
     },
@@ -22928,7 +23016,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-09-25T07:09:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=fwnp_XxOqPo",
           "verified": false
@@ -23009,6 +23097,14 @@
           "achievedAt": "2026-05-29T00:31:09Z",
           "videoUrl": "https://www.youtube.com/watch?v=Tono8BT-09k",
           "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-04-26T04:33:43Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ZQgA9-R4CpM",
+          "verified": false
         }
       ]
     },
@@ -23064,9 +23160,17 @@
           "verified": false
         },
         {
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2025-10-27T11:16:34Z",
+          "videoUrl": "https://www.youtube.com/watch?v=iKddewf_-uU&t=55s",
+          "verified": false
+        },
+        {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-08-09T17:47:21Z",
           "videoUrl": "https://www.youtube.com/watch?v=KefS-56UB5k",
           "verified": false
@@ -23074,17 +23178,9 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-03-22T22:05:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=SZO7x8_xfEU",
-          "verified": false
-        },
-        {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2025-10-27T11:16:34Z",
-          "videoUrl": "https://www.youtube.com/watch?v=iKddewf_-uU&t=55s",
           "verified": false
         },
         {
@@ -23517,7 +23613,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-06-24T23:24:30Z",
           "videoUrl": "https://www.youtube.com/watch?v=80C8QDFYD8I",
           "verified": false
@@ -23589,7 +23685,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-06-12T22:53:43Z",
           "videoUrl": "https://www.youtube.com/watch?v=WH4mWemRYyM",
           "verified": false
@@ -23658,7 +23754,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-11-08T20:09:16Z",
           "videoUrl": "https://www.youtube.com/watch?v=xb-5BYttflk",
           "verified": false
@@ -23722,7 +23818,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-07-14T14:39:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=UMbc0OwWfL8",
           "verified": false
@@ -23879,7 +23975,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-11-21T22:18:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=UCMXXr4tsNU",
           "verified": false
@@ -24203,7 +24299,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2023-11-26T22:10:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=8cvtAaPFzGY",
           "verified": false
@@ -24871,7 +24967,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-11-20T02:39:50Z",
           "videoUrl": "https://www.youtube.com/watch?v=wsrB14kVojM",
           "verified": false
@@ -25107,7 +25203,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-11-21T05:28:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=JE7DLEctgZ4",
           "verified": false
@@ -25766,7 +25862,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2025-05-05T12:49:27Z",
           "videoUrl": "https://www.youtube.com/watch?v=ZjS3gwQ7fiU",
           "verified": false
@@ -26869,7 +26965,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-10-26T16:59:09Z",
           "videoUrl": "https://www.youtube.com/watch?v=nJdGmQGrpr4",
           "verified": false
@@ -27044,7 +27140,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-03-07T15:22:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=0Y8H5yFLny0",
           "verified": false
@@ -27373,7 +27469,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-07-03T19:40:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=layErh7e67E",
           "verified": false
@@ -27607,6 +27703,14 @@
           "achievedAt": "2026-07-06T22:14:35Z",
           "videoUrl": "https://www.youtube.com/watch?v=eWfOLuAgM6g",
           "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2025-12-26T12:44:31Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Y7R02cD7HaU",
+          "verified": false
         }
       ]
     },
@@ -27812,7 +27916,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-07-26T13:19:22Z",
           "videoUrl": "https://www.youtube.com/watch?v=b-txn4oM830",
           "verified": false
@@ -27844,7 +27948,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2025-12-24T01:53:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=21_LlLn8_UU",
           "verified": false
@@ -27974,7 +28078,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-10-14T15:02:21Z",
           "videoUrl": "https://www.youtube.com/watch?v=hwT-zPGk3oU",
           "verified": false
@@ -28054,7 +28158,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-09-10T18:51:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=EGkXL1UEWPo",
           "verified": false
@@ -28735,14 +28839,6 @@
           "achievedAt": "2026-03-30T11:08:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=AJTLRLtx1Zc",
           "verified": false
-        },
-        {
-          "levelId": "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
-          "levelName": "DISCONNECT",
-          "position": 150,
-          "achievedAt": "2026-05-14T04:22:56Z",
-          "videoUrl": "https://www.youtube.com/watch?v=AmIgYh6mvgQ",
-          "verified": false
         }
       ]
     },
@@ -29328,7 +29424,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-01-29T01:34:50Z",
           "videoUrl": "https://www.youtube.com/watch?v=dZUUwWlS_S0",
           "verified": false
@@ -29336,7 +29432,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-10-16T18:42:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=TTVLOU-k9-A",
           "verified": false
@@ -29857,7 +29953,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-09-27T22:56:02Z",
           "videoUrl": "https://www.youtube.com/watch?v=_wH-ULmlNLc",
           "verified": false
@@ -30099,14 +30195,6 @@
           "achievedAt": "2026-08-26T10:09:22Z",
           "videoUrl": "https://www.youtube.com/watch?v=AvLRa7oS4Eo",
           "verified": false
-        },
-        {
-          "levelId": "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
-          "levelName": "DISCONNECT",
-          "position": 150,
-          "achievedAt": "2026-05-14T08:40:48Z",
-          "videoUrl": "https://www.youtube.com/watch?v=xhs6XLjiSnA",
-          "verified": false
         }
       ]
     },
@@ -30148,7 +30236,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-03-28T19:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=bdBVKZCYFjw",
           "verified": false
@@ -30349,7 +30437,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-09-13T09:11:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=J5IBuix8BA8",
           "verified": false
@@ -30357,7 +30445,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-12-04T21:21:39Z",
           "videoUrl": "https://www.youtube.com/watch?v=nxUpyrF91XQ",
           "verified": false
@@ -30474,7 +30562,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-10-07T19:36:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=Ii8R3aakV7Y",
           "verified": false
@@ -30883,7 +30971,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-10-15T02:43:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=yWcz-n6gOd0&t=81s",
           "verified": false
@@ -30931,7 +31019,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-08-23T17:35:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=SyNWCxRqqqs&t=13s",
           "verified": false
@@ -31050,7 +31138,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-05-21T00:14:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=OC0nyBSzSAs",
           "verified": false
@@ -31322,19 +31410,19 @@
           "verified": false
         },
         {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2025-02-14T04:46:14Z",
-          "videoUrl": "https://www.youtube.com/watch?v=2KiI1zPbMnw",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2024-03-26T07:29:02Z",
+          "videoUrl": "https://www.youtube.com/watch?v=fg6cRr_SY3M",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
           "position": 116,
-          "achievedAt": "2024-03-26T07:29:02Z",
-          "videoUrl": "https://www.youtube.com/watch?v=fg6cRr_SY3M",
+          "achievedAt": "2025-02-14T04:46:14Z",
+          "videoUrl": "https://www.youtube.com/watch?v=2KiI1zPbMnw",
           "verified": false
         },
         {
@@ -31537,7 +31625,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-10-07T21:18:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=INIa4kX5da8",
           "verified": false
@@ -31836,7 +31924,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2024-12-02T02:55:21Z",
           "videoUrl": "https://www.youtube.com/watch?v=RJUc02Cuji4",
           "verified": false
@@ -31892,7 +31980,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-07-24T17:39:55Z",
           "videoUrl": "https://www.youtube.com/watch?v=DYG8TB0EaOw",
           "verified": false
@@ -31921,7 +32009,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-08-10T16:51:35Z",
           "videoUrl": "https://www.youtube.com/watch?v=ParwprHWtYM&t=248s",
           "verified": false
@@ -32606,7 +32694,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-09-16T18:08:16Z",
           "videoUrl": "https://www.youtube.com/watch?v=9mYQYydyt58&list=PL2MNVLBf6ZI1DYDXdBrbU2DpKgyYTiHvq",
           "verified": false
@@ -32858,7 +32946,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-10-28T12:37:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=O-HayTFnDdk",
           "verified": false
@@ -33039,7 +33127,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-07-24T06:06:02Z",
           "videoUrl": "https://www.youtube.com/watch?v=7blsimAetbo",
           "verified": false
@@ -33135,7 +33223,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-05-18T04:49:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=TVXq14BaMEA",
           "verified": false
@@ -33143,7 +33231,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-11-14T17:01:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=XQ5jsrVhZmA",
           "verified": false
@@ -33271,19 +33359,19 @@
           "verified": false
         },
         {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2025-09-15T19:54:49Z",
-          "videoUrl": "https://www.youtube.com/watch?v=Xd-dSSXUU_Y",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2026-03-29T10:51:05Z",
+          "videoUrl": "https://www.youtube.com/watch?v=tOFZYE8eh9c",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
           "position": 116,
-          "achievedAt": "2026-03-29T10:51:05Z",
-          "videoUrl": "https://www.youtube.com/watch?v=tOFZYE8eh9c",
+          "achievedAt": "2025-09-15T19:54:49Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Xd-dSSXUU_Y",
           "verified": false
         },
         {
@@ -33753,17 +33841,9 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2025-09-10T16:21:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=nQ_HfUQ4jZ0",
-          "verified": false
-        },
-        {
-          "levelId": "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
-          "levelName": "DISCONNECT",
-          "position": 150,
-          "achievedAt": "2025-10-26T14:20:59Z",
-          "videoUrl": "https://www.youtube.com/watch?v=RvNkzNIKU7Q",
           "verified": false
         }
       ]
@@ -33806,7 +33886,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-05-25T14:48:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=FZgGPptayrw",
           "verified": false
@@ -34061,7 +34141,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-05-04T12:14:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=_dOE3cQhCaU",
           "verified": false
@@ -34194,7 +34274,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-11-08T22:45:43Z",
           "videoUrl": "https://www.youtube.com/watch?v=yrBqD8Zrvys",
           "verified": false
@@ -34202,7 +34282,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2026-02-06T05:09:34Z",
           "videoUrl": "https://www.youtube.com/watch?v=Eu3jyuL9Iuk",
           "verified": false
@@ -34783,7 +34863,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-11-27T17:10:45Z",
           "videoUrl": "https://www.youtube.com/watch?v=nd66dqIOQnw",
           "verified": false
@@ -34958,7 +35038,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2025-08-03T14:57:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=IbljdasxaOw&t=10s",
           "verified": false
@@ -35135,7 +35215,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-12-08T21:01:49Z",
           "videoUrl": "https://www.youtube.com/watch?v=M7CakA2_54A",
           "verified": false
@@ -35159,7 +35239,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-09-08T21:17:36Z",
           "videoUrl": "https://www.youtube.com/watch?v=0X7Vx8iUPEU",
           "verified": false
@@ -35886,7 +35966,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-07-20T00:06:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=t-roUk3_ypI&list=PLg_5OBTSp1xnZkFSGimij_TbPO_wpqT2W",
           "verified": false
@@ -36363,7 +36443,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2024-10-11T18:30:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=VKuVdqneG9Y",
           "verified": true
@@ -36474,7 +36554,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-12-14T11:12:34Z",
           "videoUrl": "https://www.youtube.com/watch?v=ETz3K-H78zE",
           "verified": false
@@ -37000,7 +37080,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-11-11T07:11:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=VPY0SuNu3iI",
           "verified": false
@@ -37412,7 +37492,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-07-06T23:49:40Z",
           "videoUrl": "https://www.youtube.com/watch?v=lJO_wLbnxVU",
           "verified": false
@@ -37544,7 +37624,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-08-15T18:30:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=1Zjws4QWP-Y",
           "verified": false
@@ -37589,7 +37669,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2024-10-31T16:43:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=eKbxFx0NshA",
           "verified": false
@@ -37843,7 +37923,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2026-10-26T03:58:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=AhMuTlQTjSI",
           "verified": false
@@ -38226,7 +38306,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-05-31T20:56:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=IbudGHhRG6A",
           "verified": false
@@ -38390,7 +38470,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-01-23T23:39:36Z",
           "videoUrl": "https://www.youtube.com/watch?v=0WC0-ftjQ9w",
           "verified": false
@@ -38596,7 +38676,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-11-23T22:07:34Z",
           "videoUrl": "https://www.youtube.com/watch?v=CyBqc0Na7GQ",
           "verified": false
@@ -38657,7 +38737,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-11-24T22:39:51Z",
           "videoUrl": "https://www.youtube.com/watch?v=47pHSTevNy8",
           "verified": false
@@ -38665,7 +38745,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-11-25T23:19:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=mWYx10c8KIM",
           "verified": false
@@ -39017,7 +39097,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-03-02T18:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=cnyBZ5y0HuI",
           "verified": false
@@ -39171,7 +39251,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-05-23T19:30:49Z",
           "videoUrl": "https://www.youtube.com/watch?v=v1mSfjXVKlw",
           "verified": false
@@ -39282,7 +39362,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2025-02-22T07:09:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=U7MM74dTXuI",
           "verified": true
@@ -39327,7 +39407,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-05-09T19:00:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=xNd28C63gtY",
           "verified": false
@@ -39359,7 +39439,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-05-17T03:40:51Z",
           "videoUrl": "https://www.youtube.com/watch?v=s_OVR5lLij4",
           "verified": false
@@ -39388,7 +39468,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-06-25T18:38:02Z",
           "videoUrl": "https://www.youtube.com/watch?v=H2_JpHYlkps",
           "verified": false
@@ -39441,14 +39521,6 @@
           "position": 130,
           "achievedAt": "2026-07-23T02:55:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=wsj08TRKlYY",
-          "verified": false
-        },
-        {
-          "levelId": "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
-          "levelName": "DISCONNECT",
-          "position": 150,
-          "achievedAt": "2026-07-16T22:05:26Z",
-          "videoUrl": "https://www.youtube.com/watch?v=NahCZ2qsImo",
           "verified": false
         }
       ]
@@ -39523,7 +39595,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-06-12T19:30:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=9me55MtJNEY",
           "verified": false
@@ -39731,7 +39803,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-08-17T14:40:20Z",
           "videoUrl": "https://www.youtube.com/watch?v=7qJWhe9XJmo",
           "verified": false
@@ -39942,7 +40014,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-02-17T17:20:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=1fUdJh845y0",
           "verified": false
@@ -40050,7 +40122,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2024-12-17T18:15:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=ixIZUMKa85I",
           "verified": false
@@ -40201,7 +40273,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-07-19T13:22:19Z",
           "videoUrl": "https://www.youtube.com/watch?v=gn2NbZKuaYo",
           "verified": false
@@ -40463,7 +40535,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-11-04T21:46:30Z",
           "videoUrl": "https://www.youtube.com/watch?v=agLZhqv9MC0&t=1s",
           "verified": false
@@ -40532,7 +40604,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-07-12T16:01:40Z",
           "videoUrl": "https://www.youtube.com/watch?v=MC0P43lnfsA",
           "verified": false
@@ -40540,7 +40612,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-02-09T02:49:58Z",
           "videoUrl": "https://www.youtube.com/watch?v=ArPRMJ9E8-g",
           "verified": false
@@ -40651,7 +40723,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2026-06-30T18:18:29Z",
           "videoUrl": "https://www.youtube.com/watch?v=smMtrYIK7_s",
           "verified": false
@@ -41221,7 +41293,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-12-26T21:10:22Z",
           "videoUrl": "https://www.youtube.com/watch?v=KVFvuK5PKD0",
           "verified": false
@@ -41351,7 +41423,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-05-14T15:08:55Z",
           "videoUrl": "https://www.youtube.com/watch?v=IYCwcSr1lGE",
           "verified": false
@@ -41391,7 +41463,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-08-24T00:18:43Z",
           "videoUrl": "https://www.youtube.com/watch?v=2AvUUsAw4Z0",
           "verified": false
@@ -41420,7 +41492,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-02-28T20:02:31Z",
           "videoUrl": "https://www.youtube.com/watch?v=ukTc6oqfdpM",
           "verified": false
@@ -41711,7 +41783,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-05-15T05:36:21Z",
           "videoUrl": "https://www.youtube.com/watch?v=ezIJNdp5jv0",
           "verified": false
@@ -41791,7 +41863,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-04-01T09:55:34Z",
           "videoUrl": "https://www.youtube.com/watch?v=vFgq1QzMdQI",
           "verified": false
@@ -41947,7 +42019,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-07-12T19:57:08Z",
           "videoUrl": "https://www.youtube.com/watch?v=2yanh8rXUp0",
           "verified": false
@@ -42118,6 +42190,14 @@
           "achievedAt": "2026-08-31T18:02:45Z",
           "videoUrl": "https://www.youtube.com/watch?v=urfTrPSQz6o",
           "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-08-15T13:23:18Z",
+          "videoUrl": "https://www.youtube.com/watch?v=RPKr_Sy4IF4",
+          "verified": false
         }
       ]
     },
@@ -42141,19 +42221,19 @@
           "verified": false
         },
         {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2025-10-10T19:30:11Z",
-          "videoUrl": "https://www.youtube.com/watch?v=MaIi-JvVJOA",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2025-12-07T20:59:52Z",
+          "videoUrl": "https://www.youtube.com/watch?v=fEvKPJdKyIc",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
           "position": 116,
-          "achievedAt": "2025-12-07T20:59:52Z",
-          "videoUrl": "https://www.youtube.com/watch?v=fEvKPJdKyIc",
+          "achievedAt": "2025-10-10T19:30:11Z",
+          "videoUrl": "https://www.youtube.com/watch?v=MaIi-JvVJOA",
           "verified": false
         },
         {
@@ -42191,7 +42271,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-05-02T22:54:27Z",
           "videoUrl": "https://www.youtube.com/watch?v=gXaWKf5HoD4",
           "verified": false
@@ -42331,7 +42411,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-05-28T15:22:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=QTY43Y0S5sc",
           "verified": false
@@ -42443,9 +42523,17 @@
           "verified": false
         },
         {
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2025-10-29T03:49:43Z",
+          "videoUrl": "https://www.youtube.com/watch?v=U-KXdwCRmTM",
+          "verified": false
+        },
+        {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-05-26T20:53:35Z",
           "videoUrl": "https://www.youtube.com/watch?v=yYEyfOQSB0g",
           "verified": false
@@ -42453,17 +42541,9 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2026-04-24T21:10:50Z",
           "videoUrl": "https://www.youtube.com/watch?v=tsowabcbdtA",
-          "verified": false
-        },
-        {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2025-10-29T03:49:43Z",
-          "videoUrl": "https://www.youtube.com/watch?v=U-KXdwCRmTM",
           "verified": false
         },
         {
@@ -42522,7 +42602,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-06-18T18:14:30Z",
           "videoUrl": "https://www.youtube.com/watch?v=oYt4PL56qlU",
           "verified": false
@@ -42575,7 +42655,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-11-04T04:35:39Z",
           "videoUrl": "https://www.youtube.com/watch?v=vSZJBUcxtR0",
           "verified": false
@@ -42607,7 +42687,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-08-21T20:06:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=pdO6zfUAdI4",
           "verified": false
@@ -42803,7 +42883,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-01-07T03:00:38Z",
           "videoUrl": "https://www.youtube.com/watch?v=ccWoOCnxBms",
           "verified": false
@@ -43287,7 +43367,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-08-09T00:04:08Z",
           "videoUrl": "https://www.youtube.com/watch?v=PVo9c3hu_-8",
           "verified": false
@@ -44150,7 +44230,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-12-23T01:37:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=6AzVg4XPZUI",
           "verified": false
@@ -44195,7 +44275,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-02-01T20:02:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=L20JCumoAmQ",
           "verified": false
@@ -44243,7 +44323,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-02-12T20:18:19Z",
           "videoUrl": "https://www.youtube.com/watch?v=Y5mxMTVfbLE",
           "verified": false
@@ -44528,7 +44608,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-01-10T18:48:01Z",
           "videoUrl": "https://www.youtube.com/watch?v=arPf6NzFJ4w",
           "verified": false
@@ -44621,7 +44701,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2023-11-25T23:50:43Z",
           "videoUrl": "https://www.youtube.com/watch?v=fAfzO8nytkY",
           "verified": false
@@ -44801,7 +44881,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-06-08T01:06:35Z",
           "videoUrl": "https://www.youtube.com/watch?v=0BPLWnvySyA",
           "verified": false
@@ -44870,7 +44950,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-08-29T23:29:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=iC70IOwRG7Y",
           "verified": false
@@ -44963,7 +45043,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-04-27T18:44:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=a_wQnX4GAQ8",
           "verified": false
@@ -45408,7 +45488,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-01-20T19:24:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=faSV0Ex2D2s",
           "verified": false
@@ -45473,6 +45553,14 @@
           "achievedAt": "2026-08-09T03:07:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=d2MNyNvGMAw",
           "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-02-16T17:00:44Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Si0KjK_-Q84",
+          "verified": false
         }
       ]
     },
@@ -45519,7 +45607,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-10-15T20:43:01Z",
           "videoUrl": "https://www.youtube.com/watch?v=VNAa1kQG_68",
           "verified": false
@@ -45728,7 +45816,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-09-08T18:49:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=pbXU3yLkpPI",
           "verified": false
@@ -45768,7 +45856,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-06-27T20:37:21Z",
           "videoUrl": "https://www.youtube.com/watch?v=W0mZESgd9sk",
           "verified": false
@@ -45813,7 +45901,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-02-22T17:14:01Z",
           "videoUrl": "https://www.youtube.com/watch?v=Ogmz6gqJNXs",
           "verified": false
@@ -45882,7 +45970,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2024-05-04T13:33:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=n6D2Czjrdao",
           "verified": false
@@ -45919,7 +46007,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-04-18T15:53:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=-hOvDjRjINg",
           "verified": false
@@ -45994,19 +46082,19 @@
           "verified": false
         },
         {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2024-02-15T00:56:32Z",
-          "videoUrl": "https://www.youtube.com/watch?v=N1MogHZRY7w",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2025-07-30T02:31:40Z",
+          "videoUrl": "https://www.youtube.com/watch?v=0m8wyuEO1C4",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
           "position": 116,
-          "achievedAt": "2025-07-30T02:31:40Z",
-          "videoUrl": "https://www.youtube.com/watch?v=0m8wyuEO1C4",
+          "achievedAt": "2024-02-15T00:56:32Z",
+          "videoUrl": "https://www.youtube.com/watch?v=N1MogHZRY7w",
           "verified": false
         },
         {
@@ -46039,6 +46127,14 @@
           "position": 141,
           "achievedAt": "2024-12-21T03:51:30Z",
           "videoUrl": "https://www.youtube.com/watch?v=o2BXT1k3i74",
+          "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2025-12-08T02:14:14Z",
+          "videoUrl": "https://www.youtube.com/watch?v=sPCsgdTrtWI",
           "verified": false
         }
       ]
@@ -46123,7 +46219,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-07-03T11:51:31Z",
           "videoUrl": "https://www.youtube.com/watch?v=OBD4PDIsj34",
           "verified": false
@@ -46213,7 +46309,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-03-11T22:59:22Z",
           "videoUrl": "https://www.youtube.com/watch?v=ktpcRhGft7A",
           "verified": false
@@ -46533,7 +46629,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-10-11T03:49:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=CsPH4Lhg6TM",
           "verified": false
@@ -46562,7 +46658,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-06-01T21:26:20Z",
           "videoUrl": "https://www.youtube.com/watch?v=iJiB-B2xARU",
           "verified": false
@@ -46870,6 +46966,14 @@
           "achievedAt": "2026-11-06T13:46:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=KUy5xu031uA",
           "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-05-02T16:08:27Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Wuy_mRA8b58",
+          "verified": false
         }
       ]
     },
@@ -47014,7 +47118,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-02-27T16:09:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=f32hQn5HhKI",
           "verified": false
@@ -47990,7 +48094,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2025-05-02T20:39:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=521bbo8wPRw",
           "verified": false
@@ -48556,7 +48660,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-07-20T16:21:24Z",
           "videoUrl": "https://www.youtube.com/watch?v=UCW9ei2zHiU",
           "verified": false
@@ -48741,19 +48845,19 @@
           "verified": false
         },
         {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2024-01-26T04:52:22Z",
-          "videoUrl": "https://www.youtube.com/watch?v=nHMcNgOtbgY",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2024-06-13T00:39:05Z",
+          "videoUrl": "https://www.youtube.com/watch?v=bFNlM6BY6UM",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
           "position": 116,
-          "achievedAt": "2024-06-13T00:39:05Z",
-          "videoUrl": "https://www.youtube.com/watch?v=bFNlM6BY6UM",
+          "achievedAt": "2024-01-26T04:52:22Z",
+          "videoUrl": "https://www.youtube.com/watch?v=nHMcNgOtbgY",
           "verified": false
         },
         {
@@ -49050,7 +49154,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-07-21T05:39:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=odzdj7e7L5Q",
           "verified": false
@@ -49542,7 +49646,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-10-08T17:54:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=AaGpZVybjgo",
           "verified": false
@@ -49586,6 +49690,14 @@
           "achievedAt": "2026-09-27T18:13:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=LWpE_dzXYrI",
           "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-04-15T11:06:09Z",
+          "videoUrl": "https://www.youtube.com/watch?v=vLe1m3Sj-yQ",
+          "verified": false
         }
       ]
     },
@@ -49603,9 +49715,17 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2023-10-01T19:00:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=FPfSqlI0T30",
+          "verified": true
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2022-06-03T18:15:10Z",
+          "videoUrl": "https://www.youtube.com/watch?v=M--2oQKrV68",
           "verified": true
         }
       ]
@@ -49624,7 +49744,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-04-19T00:29:39Z",
           "videoUrl": "https://www.youtube.com/watch?v=qWMCk4WVhOw",
           "verified": false
@@ -49756,7 +49876,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-09-09T23:52:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=ciwpA-W9nvk",
           "verified": false
@@ -49793,7 +49913,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-11-02T20:02:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=YEhs3Vr9oDI",
           "verified": false
@@ -49909,7 +50029,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-02-11T17:56:47Z",
           "videoUrl": "https://www.youtube.com/watch?v=VgqWiLKno9k",
           "verified": false
@@ -49917,7 +50037,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-03-24T15:24:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=yMfbeEV-gGI",
           "verified": false
@@ -50004,7 +50124,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-05-02T15:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=HlslwizD-fk",
           "verified": false
@@ -50107,7 +50227,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-06-12T20:21:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=yGDNTEPIo20",
           "verified": false
@@ -50398,7 +50518,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-06-19T23:43:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=98PI5u_AlPc",
           "verified": false
@@ -50440,7 +50560,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-03-12T23:00:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=PaEwb89NxY8",
           "verified": false
@@ -51054,7 +51174,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-04-05T12:17:50Z",
           "videoUrl": "https://www.youtube.com/watch?v=OPSJZpiX7jI",
           "verified": false
@@ -51325,7 +51445,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-03-29T19:03:24Z",
           "videoUrl": "https://www.youtube.com/watch?v=SX6E3UWLZsc",
           "verified": false
@@ -52032,7 +52152,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-03-06T09:05:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=j4xvhzE3sF4",
           "verified": false
@@ -52040,7 +52160,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-09-09T01:18:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=tHuj55YBlz8",
           "verified": false
@@ -52213,7 +52333,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-02-22T04:39:34Z",
           "videoUrl": "https://www.youtube.com/watch?v=h6N245yVIBk",
           "verified": false
@@ -52276,7 +52396,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-12-23T18:51:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=EOk8JZhD1fs",
           "verified": false
@@ -53163,7 +53283,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-01-01T01:44:21Z",
           "videoUrl": "https://www.youtube.com/watch?v=2x-3wbwPWlA",
           "verified": false
@@ -53463,7 +53583,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2026-02-14T14:23:47Z",
           "videoUrl": "https://www.youtube.com/watch?v=odNt40UnbcE",
           "verified": false
@@ -53532,7 +53652,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-09-23T04:26:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=Sd9WXmf14FI",
           "verified": false
@@ -53661,7 +53781,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-08-09T22:04:27Z",
           "videoUrl": "https://www.youtube.com/watch?v=zI-rDgj1wPc",
           "verified": false
@@ -53880,7 +54000,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-04-27T10:55:52Z",
           "videoUrl": "https://www.youtube.com/watch?v=GLiqs5-yuPU",
           "verified": false
@@ -53991,7 +54111,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-06-13T13:53:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=eGASEW7YiUY",
           "verified": false
@@ -54328,19 +54448,19 @@
           "verified": false
         },
         {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2025-10-19T22:03:19Z",
-          "videoUrl": "https://www.youtube.com/watch?v=2dST1s4WZeU",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
+          "position": 114,
+          "achievedAt": "2024-12-08T11:17:50Z",
+          "videoUrl": "https://www.youtube.com/watch?v=jr4Q5deZ8DY&t=9s",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
           "position": 116,
-          "achievedAt": "2024-12-08T11:17:50Z",
-          "videoUrl": "https://www.youtube.com/watch?v=jr4Q5deZ8DY&t=9s",
+          "achievedAt": "2025-10-19T22:03:19Z",
+          "videoUrl": "https://www.youtube.com/watch?v=2dST1s4WZeU",
           "verified": false
         },
         {
@@ -54893,7 +55013,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2026-03-12T01:01:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=6ftVyBgO9is",
           "verified": false
@@ -54969,7 +55089,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-10-19T05:57:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=aNE1UspE0Ow",
           "verified": false
@@ -55061,7 +55181,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-06-13T18:46:45Z",
           "videoUrl": "https://www.youtube.com/watch?v=fULY_Exnm1Y",
           "verified": false
@@ -55109,6 +55229,14 @@
           "position": 125,
           "achievedAt": "2026-01-16T20:27:39Z",
           "videoUrl": "https://www.youtube.com/watch?v=oGTXsLvuBJg",
+          "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2025-12-29T18:28:22Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ADfXhNXcLjw",
           "verified": false
         }
       ]
@@ -55299,7 +55427,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-10-06T01:38:19Z",
           "videoUrl": "https://www.youtube.com/watch?v=JyDiOgLAqgw",
           "verified": false
@@ -55362,7 +55490,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-07-10T16:25:35Z",
           "videoUrl": "https://www.youtube.com/watch?v=n7dDWVsIdi4",
           "verified": false
@@ -55575,7 +55703,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2026-05-24T23:57:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=vTsow3y-wOk",
           "verified": false
@@ -56242,7 +56370,7 @@
         {
           "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
           "levelName": "Jigsaw",
-          "position": 115,
+          "position": 116,
           "achievedAt": "2025-10-12T20:22:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=tYtIV6ZLSsI",
           "verified": false
@@ -56298,19 +56426,19 @@
           "verified": false
         },
         {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
+          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "levelName": "Delta",
           "position": 114,
-          "achievedAt": "2026-07-16T15:29:42Z",
-          "videoUrl": "https://www.youtube.com/watch?v=MFiYJ4rDiq4",
+          "achievedAt": "2026-06-20T17:18:11Z",
+          "videoUrl": "https://www.youtube.com/watch?v=VN91il_0SYE",
           "verified": false
         },
         {
-          "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "levelName": "Delta",
-          "position": 116,
-          "achievedAt": "2026-06-20T17:18:11Z",
-          "videoUrl": "https://www.youtube.com/watch?v=VN91il_0SYE",
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-07-16T15:29:42Z",
+          "videoUrl": "https://www.youtube.com/watch?v=MFiYJ4rDiq4",
           "verified": false
         },
         {
@@ -56807,7 +56935,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2025-09-18T02:43:51Z",
           "videoUrl": "https://www.youtube.com/watch?v=lGbYEYTeBvI",
           "verified": false
@@ -56899,7 +57027,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-07-15T01:39:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=irEBSr3Tj8o",
           "verified": false
@@ -58044,7 +58172,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2024-11-25T19:07:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=WHstBTlP7SE",
           "verified": false
@@ -58525,6 +58653,14 @@
           "achievedAt": "2026-03-18T23:45:34Z",
           "videoUrl": "https://www.youtube.com/watch?v=torDljiVPjQ",
           "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-07-13T15:49:41Z",
+          "videoUrl": "https://www.youtube.com/watch?v=WsUG-qIuyQg",
+          "verified": false
         }
       ]
     },
@@ -58908,7 +59044,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-04-25T15:01:29Z",
           "videoUrl": "https://www.youtube.com/watch?v=3t6FnaQOCdA",
           "verified": false
@@ -58971,7 +59107,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2025-05-30T07:09:49Z",
           "videoUrl": "https://www.youtube.com/watch?v=K0MsaevMm1U",
           "verified": false
@@ -59111,7 +59247,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-11-08T09:35:52Z",
           "videoUrl": "https://www.youtube.com/watch?v=fAxB8NmKxv8",
           "verified": false
@@ -59179,7 +59315,7 @@
         {
           "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
           "levelName": "Waterfall",
-          "position": 114,
+          "position": 115,
           "achievedAt": "2025-11-22T19:24:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=z3zHfjdgNL8",
           "verified": false
@@ -60134,7 +60270,7 @@
         }
       ]
     },
-    "01ef6ee8-1897-4de4-8380-5feaec472a60": {
+    "9701a6b0-466f-4e9e-9313-84c342724d74": {
       "name": "chaseqwe",
       "levels": [
         {
@@ -60739,7 +60875,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-08-15T22:14:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=DTGEt7OtiYQ",
           "verified": false
@@ -61227,519 +61363,13 @@
         }
       ]
     },
-    "55afd9e2-8bd8-4416-b441-34e0df99b5f3": {
-      "name": "angl",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2025-04-15T00:20:17Z",
-          "videoUrl": "https://www.youtube.com/watch?v=0kjIYyggWUM&t=6s",
-          "verified": false
-        }
-      ]
-    },
-    "58212d00-61c8-494e-a8ae-bfba39ade4bb": {
-      "name": "ZsolZEE",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2025-04-19T16:30:05Z",
-          "videoUrl": "https://www.youtube.com/watch?v=x0kJ90ejicY",
-          "verified": false
-        }
-      ]
-    },
-    "32df2b57-af7f-46e5-8066-e78add1396a8": {
-      "name": "Crazy Joe",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2025-08-28T18:37:02Z",
-          "videoUrl": "https://www.youtube.com/watch?v=79aCrBtTYPA",
-          "verified": false
-        }
-      ]
-    },
-    "0314eb52-aff9-47f7-b99a-48fca6dd4e46": {
-      "name": "dze109",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2025-09-13T06:25:40Z",
-          "videoUrl": "https://www.youtube.com/watch?v=8e8bDgatzxY",
-          "verified": false
-        }
-      ]
-    },
-    "a5b28bc6-b0b8-47d9-8566-0c1437a258de": {
-      "name": "RealSweat",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2025-09-28T20:47:15Z",
-          "videoUrl": "https://www.youtube.com/watch?v=tCsKe4UCUkM",
-          "verified": false
-        }
-      ]
-    },
-    "5eddf696-63be-45ab-8d66-e406b4cb121d": {
-      "name": "'",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2025-10-08T14:57:19Z",
-          "videoUrl": "https://www.youtube.com/watch?v=J3tcVbf0A2c",
-          "verified": false
-        }
-      ]
-    },
-    "588aaa4c-b570-4318-be8a-34b248e2d0ad": {
-      "name": "grosia",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2025-11-20T21:15:16Z",
-          "videoUrl": "https://www.youtube.com/watch?v=vB5uXOrtZfA",
-          "verified": false
-        }
-      ]
-    },
-    "dd5327bc-5afc-4a4b-bfbc-cd27be0f3c8e": {
-      "name": "Sergalix",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2025-12-15T15:29:05Z",
-          "videoUrl": "https://www.youtube.com/watch?v=_18l9nRA9G0",
-          "verified": false
-        },
-        {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2025-03-17T13:07:49Z",
-          "videoUrl": "https://www.youtube.com/watch?v=ychWZ9VdfSc",
-          "verified": false
-        }
-      ]
-    },
-    "740e0ea5-62e6-4437-bc9d-fc04431d0222": {
-      "name": "FuntimeFox",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-02-04T20:30:06Z",
-          "videoUrl": "https://www.youtube.com/watch?v=jkZMg-n9FgM",
-          "verified": false
-        }
-      ]
-    },
-    "60f01931-1999-4aff-ba4f-2128e3aa61b6": {
-      "name": "Azy",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-04-01T22:16:31Z",
-          "videoUrl": "https://www.youtube.com/watch?v=3hetuqSl1-E",
-          "verified": false
-        }
-      ]
-    },
-    "4dd1a66c-7515-4a13-89f7-78c943e7aa96": {
-      "name": "_blueberry",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-07-15T15:48:10Z",
-          "videoUrl": "https://www.youtube.com/watch?v=xZETp-5J5W4",
-          "verified": false
-        },
-        {
-          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
-          "levelName": "Shukketsu",
-          "position": 138,
-          "achievedAt": "2024-11-27T11:55:25Z",
-          "videoUrl": "https://www.youtube.com/watch?v=boA61O_6lIs",
-          "verified": false
-        }
-      ]
-    },
-    "6cb9d336-7d03-4412-82f1-11e9976d8525": {
-      "name": "4coco",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-08-02T00:34:03Z",
-          "videoUrl": "https://www.youtube.com/watch?v=fJgq2OmaEYk",
-          "verified": false
-        }
-      ]
-    },
-    "d79d329d-0456-4a31-a258-3f84a329e748": {
-      "name": "HaloShift",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-08-30T17:48:33Z",
-          "videoUrl": "https://www.youtube.com/watch?v=DldEn9NvStU",
-          "verified": false
-        },
-        {
-          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
-          "levelName": "Oblivion",
-          "position": 125,
-          "achievedAt": "2025-11-15T01:31:11Z",
-          "videoUrl": "https://www.youtube.com/watch?v=uw_OGnIGBfo",
-          "verified": false
-        }
-      ]
-    },
-    "f7b52127-67e4-459c-b342-43c2deb5c4ce": {
-      "name": "Kowe",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-09-12T18:11:07Z",
-          "videoUrl": "https://www.youtube.com/watch?v=sHYBIt_igjk",
-          "verified": false
-        }
-      ]
-    },
-    "8f708a7e-f71c-45cc-8aff-f8ae363273ca": {
-      "name": "Chef",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-09-23T00:53:38Z",
-          "videoUrl": "https://www.youtube.com/watch?v=aegVI0UPJYo",
-          "verified": false
-        }
-      ]
-    },
-    "02670171-9b37-467d-9648-b1f5a0840476": {
-      "name": "PENguin",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-09-23T13:38:56Z",
-          "videoUrl": "https://www.youtube.com/watch?v=1AGCGc8_hvg",
-          "verified": false
-        }
-      ]
-    },
-    "95058a06-606c-44d2-b704-590286de5765": {
-      "name": "Scabba",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-09-26T04:24:08Z",
-          "videoUrl": "https://www.youtube.com/watch?v=P0W1B7up0Ro",
-          "verified": false
-        }
-      ]
-    },
-    "d105f002-b016-4edd-b623-a58877b38fa9": {
-      "name": "Leyro",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-09-30T20:37:31Z",
-          "videoUrl": "https://www.youtube.com/watch?v=FBBlp82RYUk",
-          "verified": false
-        }
-      ]
-    },
-    "d81af205-4c26-4398-a36b-666c3b6b3c17": {
-      "name": "宿suжuna儺",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-10-12T21:38:42Z",
-          "videoUrl": "https://www.youtube.com/watch?v=M9TmyWFEF-s",
-          "verified": false
-        },
-        {
-          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
-          "levelName": "Shukketsu",
-          "position": 138,
-          "achievedAt": "2026-09-29T19:05:01Z",
-          "videoUrl": "https://www.youtube.com/watch?v=jkJBvbr3jII",
-          "verified": false
-        }
-      ]
-    },
-    "6220e1ff-0bd6-460e-a321-a38df02b93b6": {
-      "name": "Jeff Besos Prime",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-10-25T12:42:30Z",
-          "videoUrl": "https://www.youtube.com/watch?v=f8sFOmfr-Xc",
-          "verified": false
-        },
-        {
-          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
-          "levelName": "Shukketsu",
-          "position": 138,
-          "achievedAt": "2026-02-23T22:27:33Z",
-          "videoUrl": "https://www.youtube.com/watch?v=ziIyzSUg5WA",
-          "verified": false
-        }
-      ]
-    },
-    "4263d8dd-9dc6-4fc9-8fcc-e56d3f1bd3ea": {
-      "name": "GraftonGD",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-10-26T19:45:07Z",
-          "videoUrl": "https://www.youtube.com/watch?v=HDHxDJ1T2ek",
-          "verified": false
-        }
-      ]
-    },
-    "38d7c6b8-4e56-400b-a57b-975d9e3733f7": {
-      "name": "mr. babineaux",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-11-07T02:32:46Z",
-          "videoUrl": "https://www.youtube.com/watch?v=qoUA01AvuKM",
-          "verified": false
-        }
-      ]
-    },
-    "eddfd44b-7910-4d23-aff8-93d8466ed4bb": {
-      "name": "Carpen",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-11-13T16:50:57Z",
-          "videoUrl": "https://www.youtube.com/watch?v=ppfPE30kjXI",
-          "verified": false
-        }
-      ]
-    },
-    "65b4dfc1-86b4-4e17-a8d2-70deb8ecebee": {
-      "name": "Mironus",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-11-14T19:05:40Z",
-          "videoUrl": "https://www.youtube.com/watch?v=lo2ba79RyVw",
-          "verified": false
-        }
-      ]
-    },
-    "66998d14-3bca-46d0-aa26-ce89de1477fb": {
-      "name": "rapidoluca",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-11-15T22:20:52Z",
-          "videoUrl": "https://www.youtube.com/watch?v=vTJkr60mSQg&t=29s",
-          "verified": false
-        }
-      ]
-    },
-    "5aa53945-4249-4a50-9e56-f0348363de11": {
-      "name": "BURST",
-      "levels": [
-        {
-          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-          "levelName": "Waterfall",
-          "position": 114,
-          "achievedAt": "2026-12-02T01:54:35Z",
-          "videoUrl": "https://www.youtube.com/watch?v=AwHmLYYCHx4",
-          "verified": false
-        }
-      ]
-    },
-    "f6e1b193-b1ee-40ce-994d-2bd273e9b49f": {
-      "name": "Hasik",
-      "levels": [
-        {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2024-02-11T22:30:10Z",
-          "videoUrl": "https://www.youtube.com/watch?v=RS9cdlKPOg4",
-          "verified": false
-        }
-      ]
-    },
-    "2b42581a-1d6c-4f39-a068-bbcf8839d749": {
-      "name": "szamle",
-      "levels": [
-        {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2025-07-01T19:39:44Z",
-          "videoUrl": "https://www.youtube.com/watch?v=ShIOcZZhV9E",
-          "verified": false
-        }
-      ]
-    },
-    "90fb2fa7-cf69-4773-9617-ff0697e01a1a": {
-      "name": "Hyporse",
-      "levels": [
-        {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2025-12-01T21:41:32Z",
-          "videoUrl": "https://www.youtube.com/watch?v=PXvS94H2z7I",
-          "verified": false
-        }
-      ]
-    },
-    "371b2af9-f431-4dfa-bee2-3df2c173c29a": {
-      "name": "zDavid_02",
-      "levels": [
-        {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2026-05-02T03:56:26Z",
-          "videoUrl": "https://www.youtube.com/watch?v=qR3i5U7hyik",
-          "verified": false
-        }
-      ]
-    },
-    "919a435b-5889-4ed4-aee0-a398495d3975": {
-      "name": "Lexy <3",
-      "levels": [
-        {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2026-06-25T22:11:06Z",
-          "videoUrl": "https://www.youtube.com/watch?v=avC8kG4a7Ns",
-          "verified": false
-        },
-        {
-          "levelId": "da77ff62-f03a-40e5-a11c-4753ea7f568a",
-          "levelName": "Critical Heat",
-          "position": 142,
-          "achievedAt": "2025-11-26T17:17:43Z",
-          "videoUrl": "https://www.youtube.com/watch?v=NpNqSZ5mA5g",
-          "verified": false
-        }
-      ]
-    },
-    "c6d4f811-e203-4da1-819a-f126cfef85d7": {
-      "name": "Samule",
-      "levels": [
-        {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2026-08-24T14:56:38Z",
-          "videoUrl": "https://www.youtube.com/watch?v=ARf4s0n7NLA",
-          "verified": false
-        },
-        {
-          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
-          "levelName": "The Golden",
-          "position": 123,
-          "achievedAt": "2026-10-30T21:10:57Z",
-          "videoUrl": "https://www.youtube.com/watch?v=22-qqWCt4LQ",
-          "verified": false
-        }
-      ]
-    },
-    "442678a1-d7c0-4189-b3fb-556e4939633a": {
-      "name": "Zqchi",
-      "levels": [
-        {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2026-11-26T15:25:22Z",
-          "videoUrl": "https://www.youtube.com/watch?v=IY0y6lmRyb0",
-          "verified": false
-        }
-      ]
-    },
-    "c521f839-c3f3-4e4d-915c-f983bf343e6c": {
-      "name": "Xaldz",
-      "levels": [
-        {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 115,
-          "achievedAt": "2026-12-10T02:38:11Z",
-          "videoUrl": "https://www.youtube.com/watch?v=kSQk6nk1LeE",
-          "verified": false
-        },
-        {
-          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
-          "levelName": "The Golden",
-          "position": 123,
-          "achievedAt": "2026-06-24T17:49:45Z",
-          "videoUrl": "https://www.youtube.com/watch?v=FtO84Wv-qFw",
-          "verified": false
-        }
-      ]
-    },
     "a5515c19-6e67-437a-a9c6-724a6fc6e68f": {
       "name": "drema",
       "levels": [
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-11-21T19:36:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=KIRDNfm57LU",
           "verified": false
@@ -61752,7 +61382,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2024-12-31T22:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=OXN6McUpU4Y",
           "verified": false
@@ -61781,7 +61411,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-03-01T00:15:58Z",
           "videoUrl": "https://www.youtube.com/watch?v=uPONq9ddvwo&t=207s",
           "verified": false
@@ -61794,7 +61424,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-03-24T02:32:31Z",
           "videoUrl": "https://www.youtube.com/watch?v=H3JVYei6SeM",
           "verified": false
@@ -61807,7 +61437,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-03-26T20:45:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=6zJHqaRFnS0",
           "verified": false
@@ -61836,7 +61466,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-04-01T00:28:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=ClnzoBiAdmk",
           "verified": false
@@ -61849,7 +61479,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-05-03T15:06:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=70CQGoiyo58",
           "verified": false
@@ -61862,7 +61492,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-06-20T20:53:55Z",
           "videoUrl": "https://www.youtube.com/watch?v=kCeLWc79NQI",
           "verified": false
@@ -61883,7 +61513,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-07-07T23:17:31Z",
           "videoUrl": "https://www.youtube.com/watch?v=u_AKX1NcPgE",
           "verified": false
@@ -61896,7 +61526,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-08-30T18:25:24Z",
           "videoUrl": "https://www.youtube.com/watch?v=CfOOChbTMH4",
           "verified": false
@@ -61909,7 +61539,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-09-20T15:17:39Z",
           "videoUrl": "https://www.youtube.com/watch?v=JBB4KWBR91k",
           "verified": false
@@ -61922,7 +61552,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-10-19T03:20:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=PihLbztm_fE",
           "verified": false
@@ -61951,7 +61581,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-10-21T04:12:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=4Gx0d8VO3Ak",
           "verified": false
@@ -61964,7 +61594,7 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-10-26T20:46:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=VymW-jxdpac",
           "verified": false
@@ -61993,9 +61623,515 @@
         {
           "levelId": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
           "levelName": "Delta",
-          "position": 116,
+          "position": 114,
           "achievedAt": "2026-12-04T22:00:19Z",
           "videoUrl": "https://www.youtube.com/watch?v=jFswSyMydOg",
+          "verified": false
+        }
+      ]
+    },
+    "55afd9e2-8bd8-4416-b441-34e0df99b5f3": {
+      "name": "angl",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2025-04-15T00:20:17Z",
+          "videoUrl": "https://www.youtube.com/watch?v=0kjIYyggWUM&t=6s",
+          "verified": false
+        }
+      ]
+    },
+    "58212d00-61c8-494e-a8ae-bfba39ade4bb": {
+      "name": "ZsolZEE",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2025-04-19T16:30:05Z",
+          "videoUrl": "https://www.youtube.com/watch?v=x0kJ90ejicY",
+          "verified": false
+        }
+      ]
+    },
+    "32df2b57-af7f-46e5-8066-e78add1396a8": {
+      "name": "Crazy Joe",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2025-08-28T18:37:02Z",
+          "videoUrl": "https://www.youtube.com/watch?v=79aCrBtTYPA",
+          "verified": false
+        }
+      ]
+    },
+    "0314eb52-aff9-47f7-b99a-48fca6dd4e46": {
+      "name": "dze109",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2025-09-13T06:25:40Z",
+          "videoUrl": "https://www.youtube.com/watch?v=8e8bDgatzxY",
+          "verified": false
+        }
+      ]
+    },
+    "a5b28bc6-b0b8-47d9-8566-0c1437a258de": {
+      "name": "RealSweat",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2025-09-28T20:47:15Z",
+          "videoUrl": "https://www.youtube.com/watch?v=tCsKe4UCUkM",
+          "verified": false
+        }
+      ]
+    },
+    "5eddf696-63be-45ab-8d66-e406b4cb121d": {
+      "name": "'",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2025-10-08T14:57:19Z",
+          "videoUrl": "https://www.youtube.com/watch?v=J3tcVbf0A2c",
+          "verified": false
+        }
+      ]
+    },
+    "588aaa4c-b570-4318-be8a-34b248e2d0ad": {
+      "name": "grosia",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2025-11-20T21:15:16Z",
+          "videoUrl": "https://www.youtube.com/watch?v=vB5uXOrtZfA",
+          "verified": false
+        }
+      ]
+    },
+    "dd5327bc-5afc-4a4b-bfbc-cd27be0f3c8e": {
+      "name": "Sergalix",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2025-12-15T15:29:05Z",
+          "videoUrl": "https://www.youtube.com/watch?v=_18l9nRA9G0",
+          "verified": false
+        },
+        {
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
+          "position": 116,
+          "achievedAt": "2025-03-17T13:07:49Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ychWZ9VdfSc",
+          "verified": false
+        }
+      ]
+    },
+    "740e0ea5-62e6-4437-bc9d-fc04431d0222": {
+      "name": "FuntimeFox",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-02-04T20:30:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=jkZMg-n9FgM",
+          "verified": false
+        }
+      ]
+    },
+    "60f01931-1999-4aff-ba4f-2128e3aa61b6": {
+      "name": "Azy",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-04-01T22:16:31Z",
+          "videoUrl": "https://www.youtube.com/watch?v=3hetuqSl1-E",
+          "verified": false
+        }
+      ]
+    },
+    "4dd1a66c-7515-4a13-89f7-78c943e7aa96": {
+      "name": "_blueberry",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-07-15T15:48:10Z",
+          "videoUrl": "https://www.youtube.com/watch?v=xZETp-5J5W4",
+          "verified": false
+        },
+        {
+          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
+          "levelName": "Shukketsu",
+          "position": 138,
+          "achievedAt": "2024-11-27T11:55:25Z",
+          "videoUrl": "https://www.youtube.com/watch?v=boA61O_6lIs",
+          "verified": false
+        }
+      ]
+    },
+    "6cb9d336-7d03-4412-82f1-11e9976d8525": {
+      "name": "4coco",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-08-02T00:34:03Z",
+          "videoUrl": "https://www.youtube.com/watch?v=fJgq2OmaEYk",
+          "verified": false
+        }
+      ]
+    },
+    "d79d329d-0456-4a31-a258-3f84a329e748": {
+      "name": "HaloShift",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-08-30T17:48:33Z",
+          "videoUrl": "https://www.youtube.com/watch?v=DldEn9NvStU",
+          "verified": false
+        },
+        {
+          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
+          "levelName": "Oblivion",
+          "position": 125,
+          "achievedAt": "2025-11-15T01:31:11Z",
+          "videoUrl": "https://www.youtube.com/watch?v=uw_OGnIGBfo",
+          "verified": false
+        }
+      ]
+    },
+    "f7b52127-67e4-459c-b342-43c2deb5c4ce": {
+      "name": "Kowe",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-09-12T18:11:07Z",
+          "videoUrl": "https://www.youtube.com/watch?v=sHYBIt_igjk",
+          "verified": false
+        }
+      ]
+    },
+    "8f708a7e-f71c-45cc-8aff-f8ae363273ca": {
+      "name": "Chef",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-09-23T00:53:38Z",
+          "videoUrl": "https://www.youtube.com/watch?v=aegVI0UPJYo",
+          "verified": false
+        }
+      ]
+    },
+    "02670171-9b37-467d-9648-b1f5a0840476": {
+      "name": "PENguin",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-09-23T13:38:56Z",
+          "videoUrl": "https://www.youtube.com/watch?v=1AGCGc8_hvg",
+          "verified": false
+        }
+      ]
+    },
+    "95058a06-606c-44d2-b704-590286de5765": {
+      "name": "Scabba",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-09-26T04:24:08Z",
+          "videoUrl": "https://www.youtube.com/watch?v=P0W1B7up0Ro",
+          "verified": false
+        }
+      ]
+    },
+    "d105f002-b016-4edd-b623-a58877b38fa9": {
+      "name": "Leyro",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-09-30T20:37:31Z",
+          "videoUrl": "https://www.youtube.com/watch?v=FBBlp82RYUk",
+          "verified": false
+        }
+      ]
+    },
+    "d81af205-4c26-4398-a36b-666c3b6b3c17": {
+      "name": "宿suжuna儺",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-10-12T21:38:42Z",
+          "videoUrl": "https://www.youtube.com/watch?v=M9TmyWFEF-s",
+          "verified": false
+        },
+        {
+          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
+          "levelName": "Shukketsu",
+          "position": 138,
+          "achievedAt": "2026-09-29T19:05:01Z",
+          "videoUrl": "https://www.youtube.com/watch?v=jkJBvbr3jII",
+          "verified": false
+        }
+      ]
+    },
+    "6220e1ff-0bd6-460e-a321-a38df02b93b6": {
+      "name": "Jeff Besos Prime",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-10-25T12:42:30Z",
+          "videoUrl": "https://www.youtube.com/watch?v=f8sFOmfr-Xc",
+          "verified": false
+        },
+        {
+          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
+          "levelName": "Shukketsu",
+          "position": 138,
+          "achievedAt": "2026-02-23T22:27:33Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ziIyzSUg5WA",
+          "verified": false
+        }
+      ]
+    },
+    "4263d8dd-9dc6-4fc9-8fcc-e56d3f1bd3ea": {
+      "name": "GraftonGD",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-10-26T19:45:07Z",
+          "videoUrl": "https://www.youtube.com/watch?v=HDHxDJ1T2ek",
+          "verified": false
+        }
+      ]
+    },
+    "38d7c6b8-4e56-400b-a57b-975d9e3733f7": {
+      "name": "mr. babineaux",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-11-07T02:32:46Z",
+          "videoUrl": "https://www.youtube.com/watch?v=qoUA01AvuKM",
+          "verified": false
+        }
+      ]
+    },
+    "eddfd44b-7910-4d23-aff8-93d8466ed4bb": {
+      "name": "Carpen",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-11-13T16:50:57Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ppfPE30kjXI",
+          "verified": false
+        }
+      ]
+    },
+    "65b4dfc1-86b4-4e17-a8d2-70deb8ecebee": {
+      "name": "Mironus",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-11-14T19:05:40Z",
+          "videoUrl": "https://www.youtube.com/watch?v=lo2ba79RyVw",
+          "verified": false
+        }
+      ]
+    },
+    "66998d14-3bca-46d0-aa26-ce89de1477fb": {
+      "name": "rapidoluca",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-11-15T22:20:52Z",
+          "videoUrl": "https://www.youtube.com/watch?v=vTJkr60mSQg&t=29s",
+          "verified": false
+        }
+      ]
+    },
+    "5aa53945-4249-4a50-9e56-f0348363de11": {
+      "name": "BURST",
+      "levels": [
+        {
+          "levelId": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+          "levelName": "Waterfall",
+          "position": 115,
+          "achievedAt": "2026-12-02T01:54:35Z",
+          "videoUrl": "https://www.youtube.com/watch?v=AwHmLYYCHx4",
+          "verified": false
+        }
+      ]
+    },
+    "f6e1b193-b1ee-40ce-994d-2bd273e9b49f": {
+      "name": "Hasik",
+      "levels": [
+        {
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
+          "position": 116,
+          "achievedAt": "2024-02-11T22:30:10Z",
+          "videoUrl": "https://www.youtube.com/watch?v=RS9cdlKPOg4",
+          "verified": false
+        }
+      ]
+    },
+    "2b42581a-1d6c-4f39-a068-bbcf8839d749": {
+      "name": "szamle",
+      "levels": [
+        {
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
+          "position": 116,
+          "achievedAt": "2025-07-01T19:39:44Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ShIOcZZhV9E",
+          "verified": false
+        }
+      ]
+    },
+    "90fb2fa7-cf69-4773-9617-ff0697e01a1a": {
+      "name": "Hyporse",
+      "levels": [
+        {
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
+          "position": 116,
+          "achievedAt": "2025-12-01T21:41:32Z",
+          "videoUrl": "https://www.youtube.com/watch?v=PXvS94H2z7I",
+          "verified": false
+        }
+      ]
+    },
+    "371b2af9-f431-4dfa-bee2-3df2c173c29a": {
+      "name": "zDavid_02",
+      "levels": [
+        {
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
+          "position": 116,
+          "achievedAt": "2026-05-02T03:56:26Z",
+          "videoUrl": "https://www.youtube.com/watch?v=qR3i5U7hyik",
+          "verified": false
+        }
+      ]
+    },
+    "919a435b-5889-4ed4-aee0-a398495d3975": {
+      "name": "Lexy <3",
+      "levels": [
+        {
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
+          "position": 116,
+          "achievedAt": "2026-06-25T22:11:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=avC8kG4a7Ns",
+          "verified": false
+        },
+        {
+          "levelId": "da77ff62-f03a-40e5-a11c-4753ea7f568a",
+          "levelName": "Critical Heat",
+          "position": 142,
+          "achievedAt": "2025-11-26T17:17:43Z",
+          "videoUrl": "https://www.youtube.com/watch?v=NpNqSZ5mA5g",
+          "verified": false
+        }
+      ]
+    },
+    "c6d4f811-e203-4da1-819a-f126cfef85d7": {
+      "name": "Samule",
+      "levels": [
+        {
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
+          "position": 116,
+          "achievedAt": "2026-08-24T14:56:38Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ARf4s0n7NLA",
+          "verified": false
+        },
+        {
+          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
+          "levelName": "The Golden",
+          "position": 123,
+          "achievedAt": "2026-10-30T21:10:57Z",
+          "videoUrl": "https://www.youtube.com/watch?v=22-qqWCt4LQ",
+          "verified": false
+        }
+      ]
+    },
+    "442678a1-d7c0-4189-b3fb-556e4939633a": {
+      "name": "Zqchi",
+      "levels": [
+        {
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
+          "position": 116,
+          "achievedAt": "2026-11-26T15:25:22Z",
+          "videoUrl": "https://www.youtube.com/watch?v=IY0y6lmRyb0",
+          "verified": false
+        }
+      ]
+    },
+    "c521f839-c3f3-4e4d-915c-f983bf343e6c": {
+      "name": "Xaldz",
+      "levels": [
+        {
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
+          "position": 116,
+          "achievedAt": "2026-12-10T02:38:11Z",
+          "videoUrl": "https://www.youtube.com/watch?v=kSQk6nk1LeE",
+          "verified": false
+        },
+        {
+          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
+          "levelName": "The Golden",
+          "position": 123,
+          "achievedAt": "2026-06-24T17:49:45Z",
+          "videoUrl": "https://www.youtube.com/watch?v=FtO84Wv-qFw",
           "verified": false
         }
       ]
@@ -62096,6 +62232,14 @@
           "position": 147,
           "achievedAt": "2026-05-17T15:19:40Z",
           "videoUrl": "https://www.youtube.com/watch?v=lThSD_ZjJ7U",
+          "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-08-15T22:15:52Z",
+          "videoUrl": "https://www.youtube.com/watch?v=9u8iElzAf40",
           "verified": false
         }
       ]
@@ -62756,6 +62900,14 @@
           "achievedAt": "2026-06-24T18:46:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=T7bRrriByLw",
           "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-04-05T04:27:31Z",
+          "videoUrl": "https://www.youtube.com/watch?v=As4DCmz-dxc",
+          "verified": false
         }
       ]
     },
@@ -62952,7 +63104,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-11-07T21:52:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=f4XuQvdOrBE",
           "verified": false
@@ -63375,7 +63527,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2025-07-29T22:07:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=sSzukjvO8Go",
           "verified": false
@@ -63772,7 +63924,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-12-13T16:35:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=OSyMCHdOyGg",
           "verified": false
@@ -64304,7 +64456,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-10-02T14:36:36Z",
           "videoUrl": "https://www.youtube.com/watch?v=0Lq1DksP9p8",
           "verified": false
@@ -64884,6 +65036,14 @@
           "position": 124,
           "achievedAt": "2026-12-11T18:23:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=R4K9byU8EWI",
+          "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-10-25T17:15:40Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ihFRT6KC9jc",
           "verified": false
         }
       ]
@@ -66650,6 +66810,14 @@
           "achievedAt": "2026-10-14T16:55:35Z",
           "videoUrl": "https://www.youtube.com/watch?v=58do3lYudE0",
           "verified": false
+        },
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-08-05T11:54:33Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Q6jEvBdX9q4",
+          "verified": false
         }
       ]
     },
@@ -66936,7 +67104,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-08-25T00:54:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=XZ_06DGz8VA",
           "verified": false
@@ -67223,7 +67391,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-12-16T19:49:29Z",
           "videoUrl": "https://www.youtube.com/watch?v=EH0CguMaG2A",
           "verified": false
@@ -67393,14 +67561,6 @@
           "position": 138,
           "achievedAt": "2026-08-05T00:36:43Z",
           "videoUrl": "https://www.youtube.com/watch?v=Y2v-NiVDcQ8",
-          "verified": false
-        },
-        {
-          "levelId": "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
-          "levelName": "DISCONNECT",
-          "position": 150,
-          "achievedAt": "2026-05-15T21:36:42Z",
-          "videoUrl": "https://www.youtube.com/watch?v=Qr36dq1NsvQ",
           "verified": false
         }
       ]
@@ -69304,7 +69464,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-08-02T00:47:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=AAY7vNABeGU",
           "verified": false
@@ -69336,9 +69496,17 @@
           "verified": false
         },
         {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-09-17T18:29:58Z",
+          "videoUrl": "https://www.youtube.com/watch?v=miFq00t6gow",
+          "verified": false
+        },
+        {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-10-08T04:10:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=mTXGsqt-h8Q",
           "verified": false
@@ -70039,7 +70207,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-01-05T19:47:30Z",
           "videoUrl": "https://www.youtube.com/watch?v=Sa7OvejWPnk",
           "verified": false
@@ -70704,13 +70872,39 @@
         }
       ]
     },
+    "85ffb0a4-ff57-4fe5-971e-24cb793748ae": {
+      "name": "ItzGabrix",
+      "levels": [
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-03-15T02:01:46Z",
+          "videoUrl": "https://www.youtube.com/watch?v=rWEiJBKvWpo",
+          "verified": false
+        }
+      ]
+    },
+    "5b015960-5d1b-4d10-9156-2c9ce09ee3fb": {
+      "name": "unlsto",
+      "levels": [
+        {
+          "levelId": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+          "levelName": "Henken",
+          "position": 148,
+          "achievedAt": "2026-09-07T12:21:34Z",
+          "videoUrl": "https://www.youtube.com/watch?v=uzNl7WUF9p4",
+          "verified": false
+        }
+      ]
+    },
     "07e39195-424b-4f04-85bd-95d3466f506e": {
       "name": "garrowpop",
       "levels": [
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2025-09-27T04:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=fZSH5zZQES8",
           "verified": false
@@ -70723,7 +70917,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-06-03T15:39:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=e4fupAgXd3o",
           "verified": false
@@ -70736,7 +70930,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-08-07T17:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=-5ur8T4WrkI",
           "verified": false
@@ -70749,7 +70943,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-09-04T18:14:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=4dP44vihjfM",
           "verified": false
@@ -70762,7 +70956,7 @@
         {
           "levelId": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
           "levelName": "Starlit Stroll",
-          "position": 148,
+          "position": 149,
           "achievedAt": "2026-10-02T22:32:49Z",
           "videoUrl": "https://www.youtube.com/watch?v=CDeq0PDa6PM",
           "verified": false
@@ -70775,7 +70969,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2024-10-20T12:12:22Z",
           "videoUrl": "https://www.youtube.com/watch?v=Djkf34grBZw",
           "verified": false
@@ -70788,7 +70982,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-04-29T13:59:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=juNFvs4vd5w",
           "verified": false
@@ -70801,7 +70995,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-07-10T01:05:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=FFgUVR9er6c",
           "verified": false
@@ -70814,7 +71008,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2025-07-24T16:00:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=u1zITwsdQrQ&t=1s",
           "verified": false
@@ -70827,7 +71021,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-05-06T00:37:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=ZKEKojJ6CQo",
           "verified": false
@@ -70840,7 +71034,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-06-18T00:28:24Z",
           "videoUrl": "https://www.youtube.com/watch?v=o_ZA80Gepl8",
           "verified": false
@@ -70853,7 +71047,7 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-08-24T20:38:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=c5L3xBJX51k",
           "verified": false
@@ -70866,35 +71060,9 @@
         {
           "levelId": "68308581-f1b6-4c0f-8851-82449ab1977f",
           "levelName": "The Paroxysm of Rage",
-          "position": 149,
+          "position": 150,
           "achievedAt": "2026-10-06T20:54:22Z",
           "videoUrl": "https://www.youtube.com/watch?v=p8ICcJOL7fk",
-          "verified": false
-        }
-      ]
-    },
-    "1ab687fb-a924-49ab-85b3-1c51d29369fe": {
-      "name": "elinore",
-      "levels": [
-        {
-          "levelId": "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
-          "levelName": "DISCONNECT",
-          "position": 150,
-          "achievedAt": "2025-10-13T21:45:06Z",
-          "videoUrl": "https://www.youtube.com/watch?v=HxHo-LzwSao",
-          "verified": true
-        }
-      ]
-    },
-    "922eb123-0a29-49ad-93ef-883a044c11a3": {
-      "name": "vjwhl",
-      "levels": [
-        {
-          "levelId": "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
-          "levelName": "DISCONNECT",
-          "position": 150,
-          "achievedAt": "2026-05-04T11:07:53Z",
-          "videoUrl": "https://www.youtube.com/watch?v=N2yD7AIJKF0",
           "verified": false
         }
       ]
