@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:49:09.637Z",
+  "generatedAt": "2026-12-16T23:06:19.003Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -345213,6 +345213,11 @@
         "date": "2026-11-21",
         "position": 116,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-16",
+        "position": 114,
+        "reason": "Raised from #116 to #114"
       }
     ],
     "f4a5c70e-fe96-48e9-9ff1-448805bd4541": [
@@ -370127,6 +370132,11 @@
         "date": "2026-11-21",
         "position": 115,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-16",
+        "position": 116,
+        "reason": "Moved down — Delta was raised to #114"
       }
     ],
     "9f68ca24-5d53-4038-9c7f-cce12ab1f648": [
@@ -389127,6 +389137,11 @@
         "date": "2026-12-09",
         "position": 149,
         "reason": "Moved down — Blood Echo was raised to #131"
+      },
+      {
+        "date": "2026-12-16",
+        "position": 150,
+        "reason": "Moved down — Henken was raised to #148"
       }
     ],
     "8043f305-e0fe-46ed-acb5-93d4917a82f3": [
@@ -403529,6 +403544,11 @@
         "date": "2026-11-21",
         "position": 114,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-16",
+        "position": 115,
+        "reason": "Moved down — Delta was raised to #114"
       }
     ],
     "ce45f65a-d144-4613-9c81-f67aefd5fffb": [
@@ -414495,6 +414515,11 @@
         "date": "2026-12-09",
         "position": 148,
         "reason": "Moved down — Blood Echo was raised to #131"
+      },
+      {
+        "date": "2026-12-16",
+        "position": 149,
+        "reason": "Moved down — Henken was raised to #148"
       }
     ],
     "9215b489-4966-4465-a08f-52d4af1b3a50": [
@@ -419346,6 +419371,11 @@
         "date": "2026-11-21",
         "position": 151,
         "reason": "Moved down — frame reframe was placed at #124"
+      },
+      {
+        "date": "2026-12-16",
+        "position": 152,
+        "reason": "Moved down — Henken was raised to #148"
       }
     ],
     "697f2982-16c0-4041-bad7-db60f6134ced": [
@@ -424041,6 +424071,11 @@
         "date": "2026-11-21",
         "position": 152,
         "reason": "Moved down — frame reframe was placed at #124"
+      },
+      {
+        "date": "2026-12-16",
+        "position": 148,
+        "reason": "Raised from #152 to #148"
       }
     ],
     "ecabf47d-a7fb-4eaf-90fb-0737e5452e5a": [
@@ -425882,6 +425917,11 @@
         "date": "2026-11-21",
         "position": 150,
         "reason": "Moved down — frame reframe was placed at #124"
+      },
+      {
+        "date": "2026-12-16",
+        "position": 151,
+        "reason": "Moved down — Henken was raised to #148"
       }
     ],
     "61ade6ee-e274-45b9-9537-3362259f8625": [
@@ -433676,9 +433716,9 @@
       "e6132f57-97c2-413e-82e2-bbdf2702ce83",
       "994ebf0f-e54e-49e4-bb7d-24097535d19d",
       "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+      "f3416b47-4beb-48af-b248-5c12bc8f1d72",
       "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
       "ab157b89-82de-436e-817a-24e4ad8a38ba",
-      "f3416b47-4beb-48af-b248-5c12bc8f1d72",
       "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
       "7e39c9be-cbcc-4aff-a23c-08add685a336",
       "5531d67e-30cb-4cec-b42b-8b826830a7d7",
@@ -433710,11 +433750,11 @@
       "c43eb1e4-b38d-466a-8da5-987204999072",
       "7f6345fe-1f7b-4aaf-8cf6-a1e8f611f5bd",
       "e8324cab-fc88-47c0-993d-87ce9de64a00",
+      "53fb0da7-8845-4736-9832-c1f98bb388cc",
       "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
       "68308581-f1b6-4c0f-8851-82449ab1977f",
       "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
       "c2837416-7fb4-4866-ba91-e9c134a0a59a",
-      "53fb0da7-8845-4736-9832-c1f98bb388cc",
       "6f5299ae-a62f-4701-b5a8-ace004b8f7ef",
       "dca848e9-1f8d-4c37-a1fd-e7a00e66d08f",
       "7103a26a-fb0e-4e4b-b3a6-716007df87c1",
@@ -437445,6 +437485,6 @@
       "5162c4b3-66ef-4549-b8c4-97b2c4b5e6ed": "PRINTER PAPER",
       "03af92e3-c4b8-41d2-a61a-9876405cc158": "MEMORY LEAK"
     },
-    "lastEventFingerprint": "2026-12-16T16:37:59.541439Z|4cd4666e-180c-4d05-a041-8577e351984f|{\"Lowered\":{\"new_position\":1558,\"old_position\":1549}}"
+    "lastEventFingerprint": "2026-12-16T22:48:58.970647Z|f3416b47-4beb-48af-b248-5c12bc8f1d72|{\"Raised\":{\"new_position\":114,\"old_position\":116}}"
   }
 }

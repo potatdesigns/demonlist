@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:49:09.383Z",
+  "generatedAt": "2026-12-16T23:06:18.812Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -19892,10 +19892,266 @@
       ]
     },
     {
-      "id": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
-      "name": "Waterfall",
+      "id": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+      "name": "Delta",
       "position": 114,
       "points": 2290,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 93917362,
+      "two_player": false,
+      "tags": [
+        {
+          "id": "8ef590da-0cb1-4da8-89c3-b7318067d2da",
+          "list_id": "classic",
+          "name": "2.1",
+          "description": "Extreme demons released in update 2.1.",
+          "category": "Version"
+        },
+        {
+          "id": "264239a1-9478-4560-a1f6-d68e7e43575c",
+          "list_id": "classic",
+          "name": "XL",
+          "description": "Extreme demons that are extra long in length (2-2:59 minutes).",
+          "category": "Length"
+        },
+        {
+          "id": "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
+          "list_id": "classic",
+          "name": "Overall",
+          "description": "Extreme demons with a balanced mix of all gameplay types.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
+          "list_id": "classic",
+          "name": "Fast-Paced",
+          "description": "Extreme demons with fast-paced gameplay.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "a062e9a5-58de-4405-b285-1fd35e87e117",
+          "list_id": "classic",
+          "name": "Flow",
+          "description": "Extreme demons where the gameplay flows well with the music.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
+          "list_id": "classic",
+          "name": "High CPS",
+          "description": "Extreme demons requiring a high number of clicks per second.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
+          "list_id": "classic",
+          "name": "Learny",
+          "description": "Extreme demons that take longer than usual to memorize.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ea20e1e4-2954-4511-ad58-6082931302bf",
+          "list_id": "classic",
+          "name": "Nerve Control",
+          "description": "Extreme demons that challenge a player’s ability to stay calm near the end.",
+          "category": "Gameplay"
+        }
+      ],
+      "song": 39464,
+      "edel_enjoyment": 62.625,
+      "is_edel_pending": false,
+      "gddl_tier": 35.666666666666664,
+      "nlw_tier": null,
+      "nlw_tier_estimate": null,
+      "description": "Intensely colorful and very sleek design megacollab hosted by Drakosa and Artsiburn. High-cps spinoff of the greek letter series (Gamma, Sigma & Omega) and memorable for its flashy effects and incredible colors. Also features a very satisfying drop-down out of the section at 67% into a new one to the song's key change.",
+      "publisher": {
+        "id": "fa35ea6b-81e5-42d6-ab78-dff77001df0b",
+        "username": "drakosa",
+        "global_name": "Drakosa"
+      },
+      "verifications": [
+        {
+          "id": "da63c9b1-3450-4af3-a97d-f01c40500db4",
+          "submitted_by": {
+            "id": "07b9abc9-2273-47bf-b462-22c2b2b213ee",
+            "username": "doggiegd",
+            "global_name": "Doggie"
+          },
+          "mobile": false,
+          "video_url": "https://www.youtube.com/watch?v=_rr3J8DkIm4",
+          "completion_time_verified": true,
+          "achieved_at": "2023-08-30T21:00:17Z",
+          "hide_video": false,
+          "created_at": "2023-10-05T23:22:49Z",
+          "updated_at": "2023-10-05T23:22:49Z"
+        }
+      ],
+      "creators": [
+        {
+          "id": "031d6c51-6226-4b2a-931e-3de7f878343d",
+          "username": "8a765bc66",
+          "global_name": "Zanna83"
+        },
+        {
+          "id": "03f93163-3147-4174-880f-b0b3e8c26ad4",
+          "username": "mercurydt",
+          "global_name": "MercuryDT"
+        },
+        {
+          "id": "07b9abc9-2273-47bf-b462-22c2b2b213ee",
+          "username": "doggiegd",
+          "global_name": "Doggie"
+        },
+        {
+          "id": "087be2f0-b7ab-4983-b65b-b20a390bf232",
+          "username": "390a55cbe",
+          "global_name": "crumche"
+        },
+        {
+          "id": "0d4ab186-ae2c-4b75-a62d-8fbb0b58c883",
+          "username": "28056a403",
+          "global_name": "Gizbro"
+        },
+        {
+          "id": "149495c3-c879-4a71-b45a-893fe1fb56f9",
+          "username": "artsiburn",
+          "global_name": "Artsi"
+        },
+        {
+          "id": "1bfda48b-3d3e-4d08-9686-292e504c689e",
+          "username": "1b0a3f187",
+          "global_name": "Ryder"
+        },
+        {
+          "id": "4ad8d90b-c33e-42ff-8301-a29d946ce214",
+          "username": "5f84f78a5",
+          "global_name": "Novaach"
+        },
+        {
+          "id": "4c21ee99-f85e-4da8-b7b0-d21e50eba9b9",
+          "username": "12_kelvin",
+          "global_name": "12_Kelvin"
+        },
+        {
+          "id": "4c5c46de-2bb8-4539-9479-cef1a1c9980b",
+          "username": "6c8e36a86",
+          "global_name": "Consuno"
+        },
+        {
+          "id": "531fa63f-498b-4f26-b59f-9329ac4e7028",
+          "username": "appledesuu",
+          "global_name": "AppleCr"
+        },
+        {
+          "id": "617bbca9-7712-4299-839c-e98fdafd3905",
+          "username": "6a1bdb5b5",
+          "global_name": "enzollz"
+        },
+        {
+          "id": "738cc9f1-bdee-4763-b7e4-7d006cb90409",
+          "username": "41323f545",
+          "global_name": "UltraCharge"
+        },
+        {
+          "id": "79a2d5d1-3633-4d43-8460-372c66aab393",
+          "username": "ked4ri",
+          "global_name": "kedi"
+        },
+        {
+          "id": "866850c2-f2e1-4436-b12e-774466cf41ce",
+          "username": "dreamzonegd",
+          "global_name": "DreamZoneGD"
+        },
+        {
+          "id": "b22b4f8f-868c-4bc7-a71f-c57c70bf4a61",
+          "username": "4e866b74f",
+          "global_name": "npesta"
+        },
+        {
+          "id": "c79a9a87-73e9-4b70-9b1e-5862070ca647",
+          "username": "a38fcc368",
+          "global_name": "Loogiah"
+        },
+        {
+          "id": "cb91e535-25de-44dc-8e77-fd417a660b14",
+          "username": "136676faa",
+          "global_name": "Blitzer"
+        },
+        {
+          "id": "cf6d41b6-81df-4b7b-b1dd-4a1fe24b6f7a",
+          "username": "a5563414f",
+          "global_name": "Goobfrudla"
+        },
+        {
+          "id": "d047f156-d5ac-43f7-9354-8c42763b1e2c",
+          "username": "78c1ec804",
+          "global_name": "DTDom"
+        },
+        {
+          "id": "dd6585cb-1733-4872-85e0-dd9ca8fb4392",
+          "username": "rynoxiouss",
+          "global_name": "Rynoxious"
+        },
+        {
+          "id": "e4cb0877-0fb8-4913-97b2-dcbd24c74d55",
+          "username": "diamondsplash",
+          "global_name": "diamond"
+        },
+        {
+          "id": "eca13d9c-5e62-4657-b35b-769693e65dfe",
+          "username": "f7ed3c72f",
+          "global_name": "Tamori"
+        },
+        {
+          "id": "ef0369da-d291-49c5-8059-7d212f6a30fb",
+          "username": "cdmusic",
+          "global_name": "CDMusic"
+        },
+        {
+          "id": "fa35ea6b-81e5-42d6-ab78-dff77001df0b",
+          "username": "drakosa",
+          "global_name": "Drakosa"
+        }
+      ],
+      "updates": [],
+      "packs": [],
+      "custom_copies": [
+        {
+          "list_id": "classic",
+          "id": "454b4ea4-fea2-4d5c-be3d-cfc7d12674c8",
+          "level_id": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "copy_id": 98934899,
+          "added_by": "b8b350cf-7362-4ff6-b747-7cda741ebd6e",
+          "id_types": [
+            "BugFix"
+          ],
+          "status": "Banned",
+          "published": false,
+          "description": "Outdated gameplay",
+          "created_at": "2026-11-04T20:02:18.409093Z"
+        },
+        {
+          "list_id": "classic",
+          "id": "8fbac71b-ee03-49b2-bc5a-157a99d2320b",
+          "level_id": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
+          "copy_id": 114853187,
+          "added_by": "2f3fae1f-5dcb-495c-912d-87b42abc2077",
+          "id_types": [
+            "Ldm"
+          ],
+          "status": "Banned",
+          "published": false,
+          "description": "LDM too strong",
+          "created_at": "2026-11-03T20:49:12.444076Z"
+        }
+      ]
+    },
+    {
+      "id": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
+      "name": "Waterfall",
+      "position": 115,
+      "points": 2280,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 110991117,
@@ -20182,8 +20438,8 @@
     {
       "id": "ab157b89-82de-436e-817a-24e4ad8a38ba",
       "name": "Jigsaw",
-      "position": 115,
-      "points": 2280,
+      "position": 116,
+      "points": 2270,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 95031870,
@@ -20427,262 +20683,6 @@
       "updates": [],
       "packs": [],
       "custom_copies": []
-    },
-    {
-      "id": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-      "name": "Delta",
-      "position": 116,
-      "points": 2270,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 93917362,
-      "two_player": false,
-      "tags": [
-        {
-          "id": "8ef590da-0cb1-4da8-89c3-b7318067d2da",
-          "list_id": "classic",
-          "name": "2.1",
-          "description": "Extreme demons released in update 2.1.",
-          "category": "Version"
-        },
-        {
-          "id": "264239a1-9478-4560-a1f6-d68e7e43575c",
-          "list_id": "classic",
-          "name": "XL",
-          "description": "Extreme demons that are extra long in length (2-2:59 minutes).",
-          "category": "Length"
-        },
-        {
-          "id": "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
-          "list_id": "classic",
-          "name": "Overall",
-          "description": "Extreme demons with a balanced mix of all gameplay types.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
-          "list_id": "classic",
-          "name": "Fast-Paced",
-          "description": "Extreme demons with fast-paced gameplay.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "a062e9a5-58de-4405-b285-1fd35e87e117",
-          "list_id": "classic",
-          "name": "Flow",
-          "description": "Extreme demons where the gameplay flows well with the music.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
-          "list_id": "classic",
-          "name": "High CPS",
-          "description": "Extreme demons requiring a high number of clicks per second.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
-          "list_id": "classic",
-          "name": "Learny",
-          "description": "Extreme demons that take longer than usual to memorize.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "ea20e1e4-2954-4511-ad58-6082931302bf",
-          "list_id": "classic",
-          "name": "Nerve Control",
-          "description": "Extreme demons that challenge a player’s ability to stay calm near the end.",
-          "category": "Gameplay"
-        }
-      ],
-      "song": 39464,
-      "edel_enjoyment": 62.625,
-      "is_edel_pending": false,
-      "gddl_tier": 35.666666666666664,
-      "nlw_tier": null,
-      "nlw_tier_estimate": null,
-      "description": "Intensely colorful and very sleek design megacollab hosted by Drakosa and Artsiburn. High-cps spinoff of the greek letter series (Gamma, Sigma & Omega) and memorable for its flashy effects and incredible colors. Also features a very satisfying drop-down out of the section at 67% into a new one to the song's key change.",
-      "publisher": {
-        "id": "fa35ea6b-81e5-42d6-ab78-dff77001df0b",
-        "username": "drakosa",
-        "global_name": "Drakosa"
-      },
-      "verifications": [
-        {
-          "id": "da63c9b1-3450-4af3-a97d-f01c40500db4",
-          "submitted_by": {
-            "id": "07b9abc9-2273-47bf-b462-22c2b2b213ee",
-            "username": "doggiegd",
-            "global_name": "Doggie"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=_rr3J8DkIm4",
-          "completion_time_verified": true,
-          "achieved_at": "2023-08-30T21:00:17Z",
-          "hide_video": false,
-          "created_at": "2023-10-05T23:22:49Z",
-          "updated_at": "2023-10-05T23:22:49Z"
-        }
-      ],
-      "creators": [
-        {
-          "id": "031d6c51-6226-4b2a-931e-3de7f878343d",
-          "username": "8a765bc66",
-          "global_name": "Zanna83"
-        },
-        {
-          "id": "03f93163-3147-4174-880f-b0b3e8c26ad4",
-          "username": "mercurydt",
-          "global_name": "MercuryDT"
-        },
-        {
-          "id": "07b9abc9-2273-47bf-b462-22c2b2b213ee",
-          "username": "doggiegd",
-          "global_name": "Doggie"
-        },
-        {
-          "id": "087be2f0-b7ab-4983-b65b-b20a390bf232",
-          "username": "390a55cbe",
-          "global_name": "crumche"
-        },
-        {
-          "id": "0d4ab186-ae2c-4b75-a62d-8fbb0b58c883",
-          "username": "28056a403",
-          "global_name": "Gizbro"
-        },
-        {
-          "id": "149495c3-c879-4a71-b45a-893fe1fb56f9",
-          "username": "artsiburn",
-          "global_name": "Artsi"
-        },
-        {
-          "id": "1bfda48b-3d3e-4d08-9686-292e504c689e",
-          "username": "1b0a3f187",
-          "global_name": "Ryder"
-        },
-        {
-          "id": "4ad8d90b-c33e-42ff-8301-a29d946ce214",
-          "username": "5f84f78a5",
-          "global_name": "Novaach"
-        },
-        {
-          "id": "4c21ee99-f85e-4da8-b7b0-d21e50eba9b9",
-          "username": "12_kelvin",
-          "global_name": "12_Kelvin"
-        },
-        {
-          "id": "4c5c46de-2bb8-4539-9479-cef1a1c9980b",
-          "username": "6c8e36a86",
-          "global_name": "Consuno"
-        },
-        {
-          "id": "531fa63f-498b-4f26-b59f-9329ac4e7028",
-          "username": "appledesuu",
-          "global_name": "AppleCr"
-        },
-        {
-          "id": "617bbca9-7712-4299-839c-e98fdafd3905",
-          "username": "6a1bdb5b5",
-          "global_name": "enzollz"
-        },
-        {
-          "id": "738cc9f1-bdee-4763-b7e4-7d006cb90409",
-          "username": "41323f545",
-          "global_name": "UltraCharge"
-        },
-        {
-          "id": "79a2d5d1-3633-4d43-8460-372c66aab393",
-          "username": "ked4ri",
-          "global_name": "kedi"
-        },
-        {
-          "id": "866850c2-f2e1-4436-b12e-774466cf41ce",
-          "username": "dreamzonegd",
-          "global_name": "DreamZoneGD"
-        },
-        {
-          "id": "b22b4f8f-868c-4bc7-a71f-c57c70bf4a61",
-          "username": "4e866b74f",
-          "global_name": "npesta"
-        },
-        {
-          "id": "c79a9a87-73e9-4b70-9b1e-5862070ca647",
-          "username": "a38fcc368",
-          "global_name": "Loogiah"
-        },
-        {
-          "id": "cb91e535-25de-44dc-8e77-fd417a660b14",
-          "username": "136676faa",
-          "global_name": "Blitzer"
-        },
-        {
-          "id": "cf6d41b6-81df-4b7b-b1dd-4a1fe24b6f7a",
-          "username": "a5563414f",
-          "global_name": "Goobfrudla"
-        },
-        {
-          "id": "d047f156-d5ac-43f7-9354-8c42763b1e2c",
-          "username": "78c1ec804",
-          "global_name": "DTDom"
-        },
-        {
-          "id": "dd6585cb-1733-4872-85e0-dd9ca8fb4392",
-          "username": "rynoxiouss",
-          "global_name": "Rynoxious"
-        },
-        {
-          "id": "e4cb0877-0fb8-4913-97b2-dcbd24c74d55",
-          "username": "diamondsplash",
-          "global_name": "diamond"
-        },
-        {
-          "id": "eca13d9c-5e62-4657-b35b-769693e65dfe",
-          "username": "f7ed3c72f",
-          "global_name": "Tamori"
-        },
-        {
-          "id": "ef0369da-d291-49c5-8059-7d212f6a30fb",
-          "username": "cdmusic",
-          "global_name": "CDMusic"
-        },
-        {
-          "id": "fa35ea6b-81e5-42d6-ab78-dff77001df0b",
-          "username": "drakosa",
-          "global_name": "Drakosa"
-        }
-      ],
-      "updates": [],
-      "packs": [],
-      "custom_copies": [
-        {
-          "list_id": "classic",
-          "id": "454b4ea4-fea2-4d5c-be3d-cfc7d12674c8",
-          "level_id": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "copy_id": 98934899,
-          "added_by": "b8b350cf-7362-4ff6-b747-7cda741ebd6e",
-          "id_types": [
-            "BugFix"
-          ],
-          "status": "Banned",
-          "published": false,
-          "description": "Outdated gameplay",
-          "created_at": "2026-11-04T20:02:18.409093Z"
-        },
-        {
-          "list_id": "classic",
-          "id": "8fbac71b-ee03-49b2-bc5a-157a99d2320b",
-          "level_id": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
-          "copy_id": 114853187,
-          "added_by": "2f3fae1f-5dcb-495c-912d-87b42abc2077",
-          "id_types": [
-            "Ldm"
-          ],
-          "status": "Banned",
-          "published": false,
-          "description": "LDM too strong",
-          "created_at": "2026-11-03T20:49:12.444076Z"
-        }
-      ]
     },
     {
       "id": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
@@ -21888,6 +21888,35 @@
         }
       ],
       "custom_copies": [
+        {
+          "list_id": "classic",
+          "id": "b2476859-3e0d-49ed-99db-4c33a33a5088",
+          "level_id": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
+          "copy_id": 113087479,
+          "added_by": "b8b350cf-7362-4ff6-b747-7cda741ebd6e",
+          "id_types": [
+            "StartPos"
+          ],
+          "status": "Allowed",
+          "published": true,
+          "description": "StartPos by Nayloren",
+          "created_at": "2026-12-16T22:35:26.178743Z"
+        },
+        {
+          "list_id": "classic",
+          "id": "2b24b60c-e6bd-4571-b6a2-bece6d0f16d6",
+          "level_id": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
+          "copy_id": 151020952,
+          "added_by": "b8b350cf-7362-4ff6-b747-7cda741ebd6e",
+          "id_types": [
+            "Ldm",
+            "StartPos"
+          ],
+          "status": "Allowed",
+          "published": false,
+          "description": null,
+          "created_at": "2026-12-16T22:27:51.312943Z"
+        },
         {
           "list_id": "classic",
           "id": "e6ff02f2-e3a2-4e2b-a71b-734b3654d3b6",
@@ -25285,10 +25314,145 @@
       "custom_copies": []
     },
     {
-      "id": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
-      "name": "Starlit Stroll",
+      "id": "53fb0da7-8845-4736-9832-c1f98bb388cc",
+      "name": "Henken",
       "position": 148,
       "points": 1990,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 80714349,
+      "two_player": false,
+      "tags": [
+        {
+          "id": "8ef590da-0cb1-4da8-89c3-b7318067d2da",
+          "list_id": "classic",
+          "name": "2.1",
+          "description": "Extreme demons released in update 2.1.",
+          "category": "Version"
+        },
+        {
+          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
+          "list_id": "classic",
+          "name": "Long",
+          "description": "Extreme demons that are long in length (1-1:59 minutes).",
+          "category": "Length"
+        },
+        {
+          "id": "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
+          "list_id": "classic",
+          "name": "Overall",
+          "description": "Extreme demons with a balanced mix of all gameplay types.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "52c89b81-c65a-4bfe-99ac-c45249dbb727",
+          "list_id": "classic",
+          "name": "Ship",
+          "description": "Extreme demons that feature mostly ship gameplay.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
+          "list_id": "classic",
+          "name": "Wave",
+          "description": "Extreme demons that feature mostly wave gameplay.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
+          "list_id": "classic",
+          "name": "Chokepoints",
+          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+          "list_id": "classic",
+          "name": "Timings",
+          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
+          "category": "Gameplay"
+        }
+      ],
+      "song": 445475,
+      "edel_enjoyment": 70.33333333,
+      "is_edel_pending": false,
+      "gddl_tier": 35,
+      "nlw_tier": "Merciless",
+      "nlw_tier_estimate": null,
+      "description": "A megacollab with an entirely Polish creator roster notable for its muted colours, timing-based gameplay and difficult wave sections near the end. Much of the difficulty also lies in the first half, and contains the occasional fixed hitbox here and there.",
+      "publisher": {
+        "id": "36b41fab-3de1-4255-b534-58f6a0e26a59",
+        "username": "plolek",
+        "global_name": "PLoLek"
+      },
+      "verifications": [
+        {
+          "id": "6e40c264-a205-45dc-895b-72f6b0c7c36e",
+          "submitted_by": {
+            "id": "20371fdc-1fcd-4938-ba9e-f1b93a423389",
+            "username": "825de6500",
+            "global_name": "Gokill"
+          },
+          "mobile": false,
+          "video_url": "https://www.youtube.com/watch?v=M--2oQKrV68",
+          "completion_time_verified": true,
+          "achieved_at": "2022-06-03T18:15:10Z",
+          "hide_video": false,
+          "created_at": "2025-12-07T20:52:59.233672Z",
+          "updated_at": "2025-12-07T20:52:59.233672Z"
+        }
+      ],
+      "creators": [
+        {
+          "id": "0d769ef8-1bdd-4e1b-b737-c80b88e4a090",
+          "username": "shtaba",
+          "global_name": "shtaba"
+        },
+        {
+          "id": "36b41fab-3de1-4255-b534-58f6a0e26a59",
+          "username": "plolek",
+          "global_name": "PLoLek"
+        },
+        {
+          "id": "500b2c92-32a5-423c-b742-17bb39586fe2",
+          "username": "4c43628f9",
+          "global_name": "Avati"
+        },
+        {
+          "id": "56ae5509-c833-4135-b5fa-72f79c963678",
+          "username": "5c8e8e553",
+          "global_name": "Nekon"
+        },
+        {
+          "id": "a9d4e70c-0dd3-41ce-81bc-9f3f911466f8",
+          "username": "2dc7b6f0e",
+          "global_name": "JuzGiew"
+        },
+        {
+          "id": "d8a1fa54-53e3-4a2e-8538-5552286715e7",
+          "username": "aba8763c0",
+          "global_name": "Asuith"
+        },
+        {
+          "id": "e37bc609-6ce0-448e-8bd8-88d867ea9b11",
+          "username": "ca2348b55",
+          "global_name": "Yozyo"
+        },
+        {
+          "id": "f05e3839-6d5a-4852-9aba-6c9822320bbe",
+          "username": "1565b5e92",
+          "global_name": "Janucha"
+        }
+      ],
+      "updates": [],
+      "packs": [],
+      "custom_copies": []
+    },
+    {
+      "id": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
+      "name": "Starlit Stroll",
+      "position": 149,
+      "points": 1983,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 115380769,
@@ -25403,8 +25567,8 @@
     {
       "id": "68308581-f1b6-4c0f-8851-82449ab1977f",
       "name": "The Paroxysm of Rage",
-      "position": 149,
-      "points": 1983,
+      "position": 150,
+      "points": 1975,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 87071894,
@@ -25525,108 +25689,6 @@
           "published": false,
           "description": null,
           "created_at": "2026-06-23T20:59:52.149872Z"
-        }
-      ]
-    },
-    {
-      "id": "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
-      "name": "DISCONNECT",
-      "position": 150,
-      "points": 1975,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 127023313,
-      "two_player": false,
-      "tags": [
-        {
-          "id": "cb2c6069-1491-4560-acae-4af73a133683",
-          "list_id": "classic",
-          "name": "2.2",
-          "description": "Extreme demons released in update 2.2.",
-          "category": "Version"
-        },
-        {
-          "id": "264239a1-9478-4560-a1f6-d68e7e43575c",
-          "list_id": "classic",
-          "name": "XL",
-          "description": "Extreme demons that are extra long in length (2-2:59 minutes).",
-          "category": "Length"
-        },
-        {
-          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
-          "list_id": "classic",
-          "name": "High CPS",
-          "description": "Extreme demons requiring a high number of clicks per second.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "bd88fca4-20a8-4b9f-bffd-4d8b17e33659",
-          "list_id": "classic",
-          "name": "Memory",
-          "description": "Extreme demons with gameplay that can’t be easily read visually.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "ea20e1e4-2954-4511-ad58-6082931302bf",
-          "list_id": "classic",
-          "name": "Nerve Control",
-          "description": "Extreme demons that challenge a player’s ability to stay calm near the end.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "fbd44034-9db7-46bf-b283-2daa384b6af0",
-          "list_id": "classic",
-          "name": "NONG",
-          "description": "Extreme demons that use songs not found on Newgrounds.",
-          "category": "Other"
-        }
-      ],
-      "song": null,
-      "edel_enjoyment": 73.57142857,
-      "is_edel_pending": false,
-      "gddl_tier": 35,
-      "nlw_tier": null,
-      "nlw_tier_estimate": null,
-      "description": "",
-      "publisher": {
-        "id": "249ca75a-8d0b-4c23-a57a-2185b62e35cd",
-        "username": "df78358d5",
-        "global_name": "MCres"
-      },
-      "verifications": [
-        {
-          "id": "bc189730-552b-4ad9-a765-b1edf35ab2cf",
-          "submitted_by": {
-            "id": "1ab687fb-a924-49ab-85b3-1c51d29369fe",
-            "username": "elinorepls",
-            "global_name": "elinore"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=HxHo-LzwSao",
-          "completion_time_verified": true,
-          "achieved_at": "2025-10-13T21:45:06Z",
-          "hide_video": false,
-          "created_at": "2026-01-03T06:13:50.515638Z",
-          "updated_at": "2026-01-03T06:13:50.515638Z"
-        }
-      ],
-      "creators": [],
-      "updates": [],
-      "packs": [],
-      "custom_copies": [
-        {
-          "list_id": "classic",
-          "id": "42aaefc9-524f-4a02-be1e-81c74e459675",
-          "level_id": "aa5788c8-80a2-4df1-a5a0-3f1b7533935e",
-          "copy_id": 129388317,
-          "added_by": "975906c7-1e66-45aa-aa00-53095d43e462",
-          "id_types": [
-            "Ldm"
-          ],
-          "status": "Allowed",
-          "published": true,
-          "description": null,
-          "created_at": "2026-02-23T05:17:40.170716Z"
         }
       ]
     }
