@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:06:19.003Z",
+  "generatedAt": "2026-12-17T07:53:50.810Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -402400,6 +402400,11 @@
         "date": "2026-10-18",
         "position": 13,
         "reason": "Moved down — Artemis 13 was placed at #2"
+      },
+      {
+        "date": "2026-12-17",
+        "position": 12,
+        "reason": "Swapped with Quanteuse processing — moved from #13 to #12"
       }
     ],
     "1f42a361-5393-4a82-b172-2c34aeb945c1": [
@@ -427129,6 +427134,11 @@
         "date": "2026-10-18",
         "position": 12,
         "reason": "Moved down — Artemis 13 was placed at #2"
+      },
+      {
+        "date": "2026-12-17",
+        "position": 13,
+        "reason": "Swapped with BOOBAWAMBA — moved from #12 to #13"
       }
     ],
     "7a2b622a-0ae5-4ad0-aaa4-379b71c0351b": [
@@ -433614,8 +433624,8 @@
       "84080532-a440-4069-882c-88a286aabee1",
       "b55de8a2-94d8-41c1-a933-17124e4461e9",
       "64f09701-c651-41ef-ab1b-96a1c4913bd3",
-      "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
       "2d363340-d8ae-4049-a729-a5cf50c0252b",
+      "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
       "b986f5e6-2368-40df-9082-060d509d14f1",
       "458bbbdb-a121-4a8f-a7a4-5ea68be04484",
       "7b90f819-624d-461a-9987-f1b6a0a54ef2",
@@ -437485,6 +437495,6 @@
       "5162c4b3-66ef-4549-b8c4-97b2c4b5e6ed": "PRINTER PAPER",
       "03af92e3-c4b8-41d2-a61a-9876405cc158": "MEMORY LEAK"
     },
-    "lastEventFingerprint": "2026-12-16T22:48:58.970647Z|f3416b47-4beb-48af-b248-5c12bc8f1d72|{\"Raised\":{\"new_position\":114,\"old_position\":116}}"
+    "lastEventFingerprint": "2026-12-17T05:35:36.580046Z|2d363340-d8ae-4049-a729-a5cf50c0252b|{\"Swapped\":{\"upper_position\":12,\"upper_level\":{\"id\":\"2d363340-d8ae-4049-a729-a5cf50c0252b\",\"name\":\"BOOBAWAMBA\",\"level_id\":110816181,\"two_player\":false},\"other_level\":{\"id\":\"e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf\",\"name\":\"Quanteuse processing\",\"level_id\":117692518,\"two_player\":false}}}"
   }
 }

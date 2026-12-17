@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:12:18.177Z",
+  "generatedAt": "2026-12-17T07:53:40.511Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -2357,115 +2357,10 @@
       ]
     },
     {
-      "id": "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
-      "name": "Quanteuse processing",
-      "position": 12,
-      "points": 4418,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 117692518,
-      "two_player": false,
-      "tags": [
-        {
-          "id": "cb2c6069-1491-4560-acae-4af73a133683",
-          "list_id": "classic",
-          "name": "2.2",
-          "description": "Extreme demons released in update 2.2.",
-          "category": "Version"
-        },
-        {
-          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
-          "list_id": "classic",
-          "name": "Long",
-          "description": "Extreme demons that are long in length (1-1:59 minutes).",
-          "category": "Length"
-        },
-        {
-          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
-          "list_id": "classic",
-          "name": "Wave",
-          "description": "Extreme demons that feature mostly wave gameplay.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "0ccb4d72-a68f-48fe-acce-7b1363c55698",
-          "list_id": "classic",
-          "name": "Gimmicky",
-          "description": "Extreme demons with unconventional or unique gameplay mechanics.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
-          "list_id": "classic",
-          "name": "Learny",
-          "description": "Extreme demons that take longer than usual to memorize.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "41e31113-f4df-4947-8565-e4118c264da7",
-          "list_id": "classic",
-          "name": "Slow-Paced",
-          "description": "Extreme demons with slower-paced gameplay.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
-          "list_id": "classic",
-          "name": "Timings",
-          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
-          "category": "Gameplay"
-        }
-      ],
-      "song": null,
-      "edel_enjoyment": 44.16666667,
-      "is_edel_pending": true,
-      "gddl_tier": 39,
-      "nlw_tier": null,
-      "nlw_tier_estimate": null,
-      "description": "An uncanny and extremely raw superbuffed remake of the main level Blast Processing, with gameplay by Renn241 and Blankb. Not meant to be a serious level.",
-      "publisher": {
-        "id": "b03cf94a-6c18-4bc2-83bf-e912f0535b17",
-        "username": "f7183736b",
-        "global_name": "Renn241"
-      },
-      "verifications": [
-        {
-          "id": "7050180f-9165-490e-bbfd-d38cad42ec43",
-          "submitted_by": {
-            "id": "bd3100d4-4bc7-48f8-bbb8-b3732ed0a799",
-            "username": "zoinkgd",
-            "global_name": "Zoink"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=j5NC0u1Q91Q",
-          "completion_time_verified": true,
-          "achieved_at": "2025-01-02T22:30:06Z",
-          "hide_video": false,
-          "created_at": "2026-01-19T00:51:56.503345Z",
-          "updated_at": "2026-01-19T00:51:56.503345Z"
-        }
-      ],
-      "creators": [
-        {
-          "id": "b03cf94a-6c18-4bc2-83bf-e912f0535b17",
-          "username": "f7183736b",
-          "global_name": "Renn241"
-        },
-        {
-          "id": "e508d79b-9bdf-4a04-8548-78fff3a779cc",
-          "username": "blankb",
-          "global_name": "Blankb"
-        }
-      ],
-      "updates": [],
-      "packs": [],
-      "custom_copies": []
-    },
-    {
       "id": "2d363340-d8ae-4049-a729-a5cf50c0252b",
       "name": "BOOBAWAMBA",
-      "position": 13,
-      "points": 4373,
+      "position": 12,
+      "points": 4418,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 110816181,
@@ -2565,6 +2460,111 @@
           "id": "f1a5f931-7806-477c-abda-f87d68d2bec8",
           "username": "5b7e146c4",
           "global_name": "TheLetterV"
+        }
+      ],
+      "updates": [],
+      "packs": [],
+      "custom_copies": []
+    },
+    {
+      "id": "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
+      "name": "Quanteuse processing",
+      "position": 13,
+      "points": 4373,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 117692518,
+      "two_player": false,
+      "tags": [
+        {
+          "id": "cb2c6069-1491-4560-acae-4af73a133683",
+          "list_id": "classic",
+          "name": "2.2",
+          "description": "Extreme demons released in update 2.2.",
+          "category": "Version"
+        },
+        {
+          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
+          "list_id": "classic",
+          "name": "Long",
+          "description": "Extreme demons that are long in length (1-1:59 minutes).",
+          "category": "Length"
+        },
+        {
+          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
+          "list_id": "classic",
+          "name": "Wave",
+          "description": "Extreme demons that feature mostly wave gameplay.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "0ccb4d72-a68f-48fe-acce-7b1363c55698",
+          "list_id": "classic",
+          "name": "Gimmicky",
+          "description": "Extreme demons with unconventional or unique gameplay mechanics.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
+          "list_id": "classic",
+          "name": "Learny",
+          "description": "Extreme demons that take longer than usual to memorize.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "41e31113-f4df-4947-8565-e4118c264da7",
+          "list_id": "classic",
+          "name": "Slow-Paced",
+          "description": "Extreme demons with slower-paced gameplay.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+          "list_id": "classic",
+          "name": "Timings",
+          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
+          "category": "Gameplay"
+        }
+      ],
+      "song": null,
+      "edel_enjoyment": 44.16666667,
+      "is_edel_pending": true,
+      "gddl_tier": 39,
+      "nlw_tier": null,
+      "nlw_tier_estimate": null,
+      "description": "An uncanny and extremely raw superbuffed remake of the main level Blast Processing, with gameplay by Renn241 and Blankb. Not meant to be a serious level.",
+      "publisher": {
+        "id": "b03cf94a-6c18-4bc2-83bf-e912f0535b17",
+        "username": "f7183736b",
+        "global_name": "Renn241"
+      },
+      "verifications": [
+        {
+          "id": "7050180f-9165-490e-bbfd-d38cad42ec43",
+          "submitted_by": {
+            "id": "bd3100d4-4bc7-48f8-bbb8-b3732ed0a799",
+            "username": "zoinkgd",
+            "global_name": "Zoink"
+          },
+          "mobile": false,
+          "video_url": "https://www.youtube.com/watch?v=j5NC0u1Q91Q",
+          "completion_time_verified": true,
+          "achieved_at": "2025-01-02T22:30:06Z",
+          "hide_video": false,
+          "created_at": "2026-01-19T00:51:56.503345Z",
+          "updated_at": "2026-01-19T00:51:56.503345Z"
+        }
+      ],
+      "creators": [
+        {
+          "id": "b03cf94a-6c18-4bc2-83bf-e912f0535b17",
+          "username": "f7183736b",
+          "global_name": "Renn241"
+        },
+        {
+          "id": "e508d79b-9bdf-4a04-8548-78fff3a779cc",
+          "username": "blankb",
+          "global_name": "Blankb"
         }
       ],
       "updates": [],
@@ -18974,7 +18974,7 @@
       "song": null,
       "edel_enjoyment": 56.17241379,
       "is_edel_pending": false,
-      "gddl_tier": 35.57142857142857,
+      "gddl_tier": 35.625,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "Dark hell-themed level with a song straight out of a horror movie. Recognizable for its iconic fast-paced wave sections and 16% of the level being a black screen. Formerly an impossible level, and was part of the triple top 1 rate alongside Slaughterhouse and Firework.",
