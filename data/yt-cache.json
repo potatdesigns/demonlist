@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:03:57.428Z",
+  "generatedAt": "2026-12-17T14:58:05.222Z",
   "levels": {
     "94fddf8f-5edf-4db6-8ba7-9106d5b67d08": {
       "name": "Society",
@@ -2710,27 +2710,6 @@
       },
       "discoveredAt": "2026-12-16T18:46:58.554Z"
     },
-    "aa5788c8-80a2-4df1-a5a0-3f1b7533935e": {
-      "name": "DISCONNECT",
-      "position": 150,
-      "verifier": {
-        "id": "HxHo-LzwSao",
-        "url": "https://www.youtube.com/watch?v=HxHo-LzwSao",
-        "title": "DISCONNECT VERIFIED",
-        "channel": "Elinore",
-        "viewCount": 36198,
-        "viewsCheckedAt": "2026-12-17T09:03:56.656Z"
-      },
-      "showcase": {
-        "id": "ZBSysGnG1CE",
-        "url": "https://www.youtube.com/watch?v=ZBSysGnG1CE",
-        "title": "this broke my eyes",
-        "channel": "Neiro",
-        "viewCount": 25974,
-        "viewsCheckedAt": "2026-12-17T09:03:56.656Z"
-      },
-      "discoveredAt": "2026-12-16T18:46:58.554Z"
-    },
     "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87": {
       "name": "Starlit Stroll",
       "position": 148,
@@ -3150,12 +3129,33 @@
         "viewsCheckedAt": "2026-12-17T09:03:56.656Z"
       },
       "discoveredAt": "2026-12-16T18:46:58.554Z"
+    },
+    "53fb0da7-8845-4736-9832-c1f98bb388cc": {
+      "name": "Henken",
+      "position": 148,
+      "verifier": {
+        "id": "M--2oQKrV68",
+        "url": "https://www.youtube.com/watch?v=M--2oQKrV68",
+        "title": "\"Henken\" by Plolek and Yozyo VERIFIED (Extreme Demon)",
+        "channel": "Gokill GD",
+        "viewCount": 53742,
+        "viewsCheckedAt": "2026-12-17T14:58:05.222Z"
+      },
+      "showcase": {
+        "id": "-HhIFBFXDJg",
+        "url": "https://www.youtube.com/watch?v=-HhIFBFXDJg",
+        "title": "NEW TOP 15 VERIFIED! | Henken - Geometry Dash",
+        "channel": "Neiro",
+        "viewCount": 77594,
+        "viewsCheckedAt": "2026-12-17T14:58:05.222Z"
+      },
+      "discoveredAt": "2026-12-17T14:58:05.222Z"
     }
   },
   "channelIndex": {
     "UCZwP1iUQiAKYQp5w-9mJb_w": {
       "name": "Nexus",
-      "newestVideoId": "tzMcNBp5CH8",
+      "newestVideoId": "N_dY8VvH82U",
       "oldestPageToken": null,
       "backfillDone": true,
       "videos": {
@@ -33315,12 +33315,31 @@
           ],
           "description": "Level: Sakupen End 7 by JapanDemi\nID: 153855399\nSong: Heavenly Horrors by NemesisTheory\nhttps://www.newgrounds.com/audio/listen/486419",
           "checkedAt": "2026-12-16T03:35:37.282Z"
+        },
+        "N_dY8VvH82U": {
+          "title": "ROBTOP RATE THIS",
+          "channel": "Nexus [GD]",
+          "viewCount": 44196,
+          "levelIds": [
+            "136119584",
+            "975170"
+          ],
+          "description": "This has been unrated for way too long, 9 months later and RobTop still hasn't seen it, hopefully this video helps\n\nLevel: CORE by Kiriia\n\nID: 136119584\n\nSong: Fashion Show by KORAII\nhttps://www.newgrounds.com/audio/listen/975170",
+          "checkedAt": "2026-12-17T14:58:01.325Z"
+        },
+        "GoiofRid3BA": {
+          "title": "Duelo Maestro's Ending... #shorts #geometrydash",
+          "channel": "Nexus [GD]",
+          "viewCount": 41306,
+          "levelIds": [],
+          "description": "",
+          "checkedAt": "2026-12-17T14:58:01.325Z"
         }
       }
     },
     "UCCj0f5y47A94_dahjTbem-A": {
       "name": "Neiro",
-      "newestVideoId": "p6gEl3RhUHM",
+      "newestVideoId": "vdwMF-u25_0",
       "oldestPageToken": null,
       "backfillDone": true,
       "videos": {
@@ -58708,6 +58727,16 @@
             "153855399"
           ],
           "checkedAt": "2026-12-16T18:46:26.035Z"
+        },
+        "vdwMF-u25_0": {
+          "title": "Silent Aquamarine [IMPOSSIBLE]",
+          "channel": "Neiro",
+          "viewCount": 18375,
+          "levelIds": [
+            "718319",
+            "149518503"
+          ],
+          "checkedAt": "2026-12-17T14:58:01.955Z"
         }
       }
     },
