@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:06:18.812Z",
+  "generatedAt": "2026-12-17T01:12:18.177Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -19715,7 +19715,7 @@
       "song": -14,
       "edel_enjoyment": 43.29166667,
       "is_edel_pending": false,
-      "gddl_tier": 35.09375,
+      "gddl_tier": 35.088235294117645,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "Infamous 1.9 styled megacollab with a long history of verifiers, a revamp, and controversies. A remake of the impossible level Silent Akbar. Reigned as an overwhelmingly intimidating top 1 for more than 17 months.",
@@ -20745,7 +20745,7 @@
         }
       ],
       "song": 953530,
-      "edel_enjoyment": 72.47619048,
+      "edel_enjoyment": 71,
       "is_edel_pending": false,
       "gddl_tier": 35.625,
       "nlw_tier": null,
@@ -25377,7 +25377,7 @@
       "edel_enjoyment": 70.33333333,
       "is_edel_pending": false,
       "gddl_tier": 35,
-      "nlw_tier": "Merciless",
+      "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "A megacollab with an entirely Polish creator roster notable for its muted colours, timing-based gameplay and difficult wave sections near the end. Much of the difficulty also lies in the first half, and contains the occasional fixed hitbox here and there.",
       "publisher": {
