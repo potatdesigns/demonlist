@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:53:50.810Z",
+  "generatedAt": "2026-12-17T10:25:14.313Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -374896,6 +374896,11 @@
         "date": "2026-12-12",
         "position": 1414,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-17",
+        "position": 1415,
+        "reason": "Moved down — Doop was raised to #1384"
       }
     ],
     "2b21bef2-3eba-489c-bac2-59ff8d74f0e1": [
@@ -434819,7 +434824,6 @@
       "70fa8e01-d84f-4d22-9b11-99854d9ca89c",
       "1a5c1be8-7785-4752-adc0-f210738efb01",
       "57db1e50-455a-489c-ba05-66f0d5202736",
-      "17b696e6-96e8-4a69-96f8-f931aa870bfd",
       "5dfb7313-ece0-4d3b-9fde-bff319e9cce8",
       "6025837e-1fea-47d6-9041-93d8c8c11c86",
       "ad48a7ec-8aad-4263-ba3f-b6348c44daee",
@@ -434915,6 +434919,7 @@
       "f1cb2ad3-b27a-4fc6-8cc7-80ea44696bf1",
       "e14a0028-9be0-4dc0-addf-9134f3b8d4e7",
       "9d0c8bfe-0365-49f1-b4d9-75f0e6c29a2a",
+      "17b696e6-96e8-4a69-96f8-f931aa870bfd",
       "a3826760-d23f-4363-ae89-9f294794f16f",
       "c84c78f9-3265-4e5d-b855-b8b19f685f9d",
       "13eecb2d-4781-4945-ba87-8c59f256db65",
@@ -434996,6 +435001,7 @@
       "8b37e199-31e6-440d-a1c6-a7c9d5cef4d6",
       "6c1b3ac4-71db-4ad3-93f9-b4fb33c77fd0",
       "4b5ac290-31f6-4b86-998a-03fa88827329",
+      "d98a451b-365f-4653-bb03-427af39fb7cd",
       "b35b4ebf-2fe7-4479-a376-2f5d05a725f8",
       "7960da51-fbec-4653-bfd5-3913bf33faae",
       "f846a9dc-1585-460f-bad6-b0bfd43b1e66",
@@ -435080,7 +435086,6 @@
       "95acf792-6f39-4132-929f-85429baabf4f",
       "33aaa0f5-c0bc-4f4e-a054-71b13be8d23f",
       "617a8bb7-d528-4f6e-b5c8-f910939ade36",
-      "d98a451b-365f-4653-bb03-427af39fb7cd",
       "c866578c-c231-456b-a197-89ad6d7d8bf6",
       "5b097d76-ff7b-4474-878e-d995e17ec863",
       "9e38d2bf-5fb0-45f7-92f5-789b759be90e",
@@ -437495,6 +437500,6 @@
       "5162c4b3-66ef-4549-b8c4-97b2c4b5e6ed": "PRINTER PAPER",
       "03af92e3-c4b8-41d2-a61a-9876405cc158": "MEMORY LEAK"
     },
-    "lastEventFingerprint": "2026-12-17T05:35:36.580046Z|2d363340-d8ae-4049-a729-a5cf50c0252b|{\"Swapped\":{\"upper_position\":12,\"upper_level\":{\"id\":\"2d363340-d8ae-4049-a729-a5cf50c0252b\",\"name\":\"BOOBAWAMBA\",\"level_id\":110816181,\"two_player\":false},\"other_level\":{\"id\":\"e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf\",\"name\":\"Quanteuse processing\",\"level_id\":117692518,\"two_player\":false}}}"
+    "lastEventFingerprint": "2026-12-17T09:19:21.183825Z|17b696e6-96e8-4a69-96f8-f931aa870bfd|{\"Lowered\":{\"new_position\":1302,\"old_position\":1207}}"
   }
 }
