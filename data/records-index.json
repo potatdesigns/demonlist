@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:40:25.972Z",
+  "generatedAt": "2026-12-18T11:54:08.364Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -53690,7 +53690,7 @@
       ]
     },
     "1e130fc3-23fa-4bcd-9548-f6c240b7a74e": {
-      "name": "vapidf",
+      "name": "vapidf twitch clips and vods",
       "levels": [
         {
           "levelId": "0029b449-c191-4a9b-91a2-40a3c96037f6",
@@ -69410,6 +69410,19 @@
           "position": 135,
           "achievedAt": "2026-11-26T01:19:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=ckW2qqaLZ2I",
+          "verified": false
+        }
+      ]
+    },
+    "a04c13e7-cd7f-46cf-9d53-7180d2cfdb8f": {
+      "name": "Synchronized",
+      "levels": [
+        {
+          "levelId": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
+          "levelName": "UNKNOWN",
+          "position": 135,
+          "achievedAt": "2026-12-08T15:08:36Z",
+          "videoUrl": "https://www.youtube.com/watch?v=xatvhX9cPVM",
           "verified": false
         }
       ]
