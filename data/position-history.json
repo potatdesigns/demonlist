@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:25:14.313Z",
+  "generatedAt": "2026-12-18T02:59:58.406Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -178602,6 +178602,11 @@
         "date": "2026-12-12",
         "position": 548,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 549,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "376d12d9-c36c-440b-abdc-74df26faaaf6": [
@@ -211462,6 +211467,11 @@
         "date": "2026-12-12",
         "position": 563,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 564,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "d2e7ae0f-e5f1-476b-96f3-b20511d1bcae": [
@@ -225144,6 +225154,11 @@
         "date": "2026-12-12",
         "position": 582,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 583,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "304f0f25-1c21-4c64-b66a-1a0fd4737473": [
@@ -227461,6 +227476,11 @@
         "date": "2026-12-12",
         "position": 553,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 554,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "a8fdc010-2fe8-46cb-b2d3-8638579233ca": [
@@ -229983,6 +230003,11 @@
         "date": "2026-12-12",
         "position": 599,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 600,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "2e3ab25d-7517-48f4-a319-0dcaee9dd55e": [
@@ -232335,6 +232360,11 @@
         "date": "2026-12-12",
         "position": 551,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 552,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "8c8280a7-7fe4-4b67-b17d-eb06cd1bddab": [
@@ -234687,6 +234717,11 @@
         "date": "2026-12-12",
         "position": 554,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 555,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "2a933b79-f577-4842-9c8a-224a134b2506": [
@@ -241298,6 +241333,11 @@
         "date": "2026-12-12",
         "position": 558,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 559,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc": [
@@ -267985,6 +268025,11 @@
         "date": "2026-12-12",
         "position": 580,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 581,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "40beee36-4cbd-47df-a936-f6513a2d9ed2": [
@@ -278946,6 +278991,11 @@
         "date": "2026-12-12",
         "position": 657,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 658,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "6e4aa435-2b39-44c4-9788-396a98487c4d": [
@@ -310545,6 +310595,11 @@
         "date": "2026-12-12",
         "position": 617,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 618,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "eb481554-c20d-4d2f-8465-054ce87a1a2d": [
@@ -331558,6 +331613,16 @@
         "date": "2026-12-12",
         "position": 783,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-17",
+        "position": 784,
+        "reason": "Moved down — Begin was raised to #778"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 785,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "01e17fa2-f8e4-4639-b2db-3bac3101846a": [
@@ -346990,6 +347055,11 @@
         "date": "2026-12-12",
         "position": 556,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 557,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "ac489d55-f4c5-4237-843d-54b9eda8f1b0": [
@@ -374901,6 +374971,21 @@
         "date": "2026-12-17",
         "position": 1415,
         "reason": "Moved down — Doop was raised to #1384"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 1416,
+        "reason": "Moved down — MAKE IT FUNKY NOW was placed at #1172"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 1417,
+        "reason": "Moved down — TWO HANDS REQUIRED was placed at #1036"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 1418,
+        "reason": "Moved down — Roses was placed at #548"
       }
     ],
     "2b21bef2-3eba-489c-bac2-59ff8d74f0e1": [
@@ -434165,6 +434250,7 @@
       "13e9df45-7602-4722-9dea-30ad08937e75",
       "718614ee-8daa-4c21-872f-af84920f5b07",
       "5e272f5e-d1ea-4f9c-85ce-bb3a6f73876b",
+      "c9d2cf48-316d-4ece-9d91-6b6975a3f2ea",
       "27e9fca3-4ff7-4817-b09f-cb5582afed2c",
       "ce51847b-30bd-4dd1-9d33-31362ab753f6",
       "26425c6c-fd97-43cf-9e4e-22abffbfc3f7",
@@ -434395,6 +434481,7 @@
       "13e79210-5c32-4d78-9341-90090e161c3e",
       "2cc142e3-31a8-480b-a453-61e71b50891e",
       "de29588f-58a4-4dd7-b20b-37b2246c2511",
+      "8fea873d-8e43-472b-b3bc-826d71af0db4",
       "d7205634-b2d4-410f-a2d9-1a4e21c761fe",
       "2e4f4156-e426-4671-bdb5-fb6cd0442685",
       "9d5a453d-a6b9-41b6-a647-f9e18b3a3524",
@@ -434488,7 +434575,6 @@
       "2f239387-5d90-4886-93e0-f88faf980c7a",
       "74b03f86-6d02-40d0-a379-18bfc4c89c84",
       "a3583b34-a5bc-48d0-923d-e24ba4dbac3e",
-      "8fea873d-8e43-472b-b3bc-826d71af0db4",
       "809e0b4c-0e8f-467b-af0e-2703cf63ba03",
       "ae99c7a9-3412-4ef0-aa9e-c8ff7dab4e7e",
       "e66325ba-eca0-4068-8790-d40ab1d23f7b",
@@ -434579,6 +434665,7 @@
       "ab3db711-62f3-4e47-9136-01154692388a",
       "28eefe29-1c3b-416d-a125-9438941a5de4",
       "5a9dd929-a0cc-4493-a2c2-7e6503048996",
+      "f4846515-92b4-46da-a07b-738a3309b044",
       "0c3cf206-3ed2-4fde-b7fb-01e463cc1976",
       "25869e71-a2f4-4976-ab6b-d899afb5e046",
       "a2587fc2-2924-461c-a063-b8b47f2b04d1",
@@ -434652,6 +434739,7 @@
       "002ca78f-92bc-4f47-b3b3-725cc762e14f",
       "5577d4c6-1049-41d1-a38c-9da99d42435f",
       "f78609b0-59bb-44dd-925d-662e9d631c52",
+      "45735870-786f-4e21-80b6-e3e3dc344e56",
       "e6d58f63-c2f2-4f4a-8e54-cfcfb2ccdcab",
       "97e7a3a9-f6f2-4da0-974c-4285e580b376",
       "de5b3a9a-1b71-4daa-b125-ad8536797356",
@@ -434687,7 +434775,6 @@
       "b034e7b6-76da-4fa2-8bc1-b9b4f56d0730",
       "1891bfcb-2179-431c-9d12-6057c77aab81",
       "1d945547-2a16-4527-9175-33384be9b40c",
-      "f4846515-92b4-46da-a07b-738a3309b044",
       "645e44af-bc7d-4ef3-8c57-1fab502592ea",
       "0461a521-582b-4235-a208-06058cfb5b29",
       "0831384c-c59e-4ab2-b3ca-d43d11d99f24",
@@ -434789,6 +434876,7 @@
       "24c0102b-6475-41c9-a36f-e8fa4f58197e",
       "345e2276-7d2e-40f5-8466-b1bd4600c066",
       "bc7035e5-9e89-42b2-a707-a4203c5b7934",
+      "14d42802-05f2-48a4-bb1c-ccc74e31226e",
       "d04590e6-083b-4438-97f5-d420df42a9be",
       "1e2e50f6-d677-40b1-a7f1-fe549dc535d6",
       "3fc464d3-7d59-4c10-aecf-b13d8e2bf86d",
@@ -435063,6 +435151,7 @@
       "7d06512a-a525-42f2-9b79-e6429d8ac9b9",
       "f07e2aa3-2443-4290-8421-872faf5aef21",
       "4f5e769a-6a1f-4b2d-a7cf-11e87bbcc29d",
+      "488d1d33-47df-4e76-af49-915eccc315fa",
       "de046aa0-f5c2-466c-ad06-13708f3eb325",
       "224cd928-01de-4464-865e-d1e0b144abab",
       "193ae907-b13a-4a48-9d77-1cecb91876a6",
@@ -435146,6 +435235,7 @@
       "042e302e-8af7-4a3c-a0ae-8cd9feea358c",
       "0ae8971f-4817-442d-b2d6-bfb22ffda5da",
       "822a9a23-b2ee-4a52-8d65-19f73f95df69",
+      "ea5024cf-4704-43f9-ae13-6f3efe5d97d1",
       "6e6d19c1-2bb9-4fb0-8fa2-bbfdfd8e6ee1",
       "7ba400c0-b9eb-4ced-a981-58f3addbf91b",
       "7d2968ac-9086-4137-a474-f5e351cd6747",
@@ -435256,7 +435346,6 @@
       "273fda71-9499-4983-a459-8ad32613ffc3",
       "6792ca5a-7d02-45d5-bc45-41852a58d782",
       "27b7a86f-9329-41a1-8ca9-27a0489c9d3a",
-      "8198f26d-fd16-4cbe-bf82-a2764e99f949",
       "f9dfe1fe-8c9a-4946-b699-c5f23af19026",
       "be646f54-6aff-4d2d-90d8-0666a23c6886",
       "c5dc63c8-d4b6-453d-b40d-1b68c8311446",
@@ -435275,6 +435364,7 @@
       "34c7cd03-a711-4445-aa64-550c271d0bd7",
       "e4262593-1e53-4406-8d26-941b4fe0f905",
       "50dc826e-b3fd-4464-95fe-fab4d5137f77",
+      "4aeeddcc-ee69-4a21-8c09-2c806a182620",
       "5225397b-ba97-40e0-b2c0-c7ff3cffd543",
       "789d6695-8f55-40cc-9200-8c5662295b90",
       "e31148dd-811a-41b9-97ce-36060707882e",
@@ -435285,6 +435375,7 @@
       "66ceb77d-900b-4fbb-95ea-cd567250eb0c",
       "d2dd87f6-7b00-44ae-bf8f-ca610e08df48",
       "fedf5860-8cb3-44e0-976e-c8a46caa6fbc",
+      "8198f26d-fd16-4cbe-bf82-a2764e99f949",
       "5095bed6-806c-4963-9b0d-d120e9a0e7f4",
       "78d2148c-d0eb-468e-979a-aee250514f02",
       "1c6a1073-e2f2-401c-ad64-8622d519a342",
@@ -437500,6 +437591,6 @@
       "5162c4b3-66ef-4549-b8c4-97b2c4b5e6ed": "PRINTER PAPER",
       "03af92e3-c4b8-41d2-a61a-9876405cc158": "MEMORY LEAK"
     },
-    "lastEventFingerprint": "2026-12-17T09:19:21.183825Z|17b696e6-96e8-4a69-96f8-f931aa870bfd|{\"Lowered\":{\"new_position\":1302,\"old_position\":1207}}"
+    "lastEventFingerprint": "2026-12-18T01:06:47.514683Z|c9d2cf48-316d-4ece-9d91-6b6975a3f2ea|{\"Placed\":{\"new_position\":548,\"status\":\"MainList\"}}"
   }
 }
