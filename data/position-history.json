@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:59:58.406Z",
+  "generatedAt": "2026-12-18T09:09:39.533Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -31334,6 +31334,11 @@
         "date": "2026-12-12",
         "position": 286,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 285,
+        "reason": "Moved up — Gracefully was lowered to #288"
       }
     ],
     "56002f69-116c-4321-b4a3-130df1bea6f8": [
@@ -40008,6 +40013,11 @@
         "date": "2026-12-12",
         "position": 285,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 284,
+        "reason": "Moved up — Gracefully was lowered to #288"
       }
     ],
     "b91a726a-0f1f-4a19-ac84-9802b16c30a1": [
@@ -45506,6 +45516,11 @@
         "date": "2026-12-12",
         "position": 287,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 286,
+        "reason": "Moved up — Gracefully was lowered to #288"
       }
     ],
     "2f0de150-b63e-4218-b021-9dc89695ff36": [
@@ -296217,6 +296232,11 @@
         "date": "2026-12-12",
         "position": 288,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 287,
+        "reason": "Moved up — Gracefully was lowered to #288"
       }
     ],
     "da77ff62-f03a-40e5-a11c-4753ea7f568a": [
@@ -298231,6 +298251,11 @@
         "date": "2026-12-12",
         "position": 284,
         "reason": "Moved down — Isolation was placed at #167"
+      },
+      {
+        "date": "2026-12-18",
+        "position": 288,
+        "reason": "Lowered from #284 to #288"
       }
     ],
     "20c0ea80-99d8-4474-87c8-2bd814a1ea73": [
@@ -433986,11 +434011,11 @@
       "0bd7e38a-152b-403d-81f6-39b019aada28",
       "e8baab49-301a-4fb6-89c3-d7a2ff69fb71",
       "9f052bd7-9038-4d07-a572-cf31045ad5d2",
-      "96f87d0c-dbd4-4452-a121-15739f7bf06e",
       "62fc2ce2-c539-40c8-8c15-97d3b05e50f6",
       "ce627a2f-ed3f-498a-ba3c-c808449107d7",
       "c658cc61-4991-4f45-a401-54a20eb6b780",
       "93ad7efc-8923-431d-b1d2-561c16fa44cd",
+      "96f87d0c-dbd4-4452-a121-15739f7bf06e",
       "2f0de150-b63e-4218-b021-9dc89695ff36",
       "6113c143-f544-4707-8ddc-8396d37aca92",
       "b91a726a-0f1f-4a19-ac84-9802b16c30a1",
@@ -437591,6 +437616,6 @@
       "5162c4b3-66ef-4549-b8c4-97b2c4b5e6ed": "PRINTER PAPER",
       "03af92e3-c4b8-41d2-a61a-9876405cc158": "MEMORY LEAK"
     },
-    "lastEventFingerprint": "2026-12-18T01:06:47.514683Z|c9d2cf48-316d-4ece-9d91-6b6975a3f2ea|{\"Placed\":{\"new_position\":548,\"status\":\"MainList\"}}"
+    "lastEventFingerprint": "2026-12-18T06:35:10.011391Z|96f87d0c-dbd4-4452-a121-15739f7bf06e|{\"Lowered\":{\"new_position\":288,\"old_position\":284}}"
   }
 }
