@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:18:35.030Z",
+  "generatedAt": "2026-12-18T23:59:35.268Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -23231,145 +23231,10 @@
       "custom_copies": []
     },
     {
-      "id": "aea0cadd-9429-4f79-9d6d-8179bb518d73",
-      "name": "Heavenly Sakupen",
-      "position": 134,
-      "points": 2104,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 123467310,
-      "two_player": false,
-      "tags": [
-        {
-          "id": "0ae927de-47a2-4a77-921c-20324a546b2c",
-          "list_id": "classic",
-          "name": "1.9PS",
-          "description": "Extreme demons released on the 1.9 private server.",
-          "category": "Version"
-        },
-        {
-          "id": "2f0b395c-56de-4adc-8fa5-4680e4782144",
-          "list_id": "classic",
-          "name": "Medium",
-          "description": "Extreme demons that are medium in length (30-59 seconds).",
-          "category": "Length"
-        },
-        {
-          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
-          "list_id": "classic",
-          "name": "Wave",
-          "description": "Extreme demons that feature mostly wave gameplay.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
-          "list_id": "classic",
-          "name": "Chokepoints",
-          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
-          "list_id": "classic",
-          "name": "Fast-Paced",
-          "description": "Extreme demons with fast-paced gameplay.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
-          "list_id": "classic",
-          "name": "High CPS",
-          "description": "Extreme demons requiring a high number of clicks per second.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "1126a7d5-658a-4b03-91cb-698160156bbc",
-          "list_id": "classic",
-          "name": "Unbalanced",
-          "description": "Extreme demons with particularly difficult sections that are hard to pass.",
-          "category": "Gameplay"
-        }
-      ],
-      "song": 60919,
-      "edel_enjoyment": 67,
-      "is_edel_pending": false,
-      "gddl_tier": 35,
-      "nlw_tier": null,
-      "nlw_tier_estimate": "Top 150",
-      "description": "1.9 GDPS extreme demon top 5 that is absurdbly unbalanced, featuring 2 extremely short wave parts where 90% of the difficulty lies in there, the first one being miles harder than the second one, and also containing a chokeable cube and ship parts between those 2 wave sections, being the rest of the level extremely easy. Has nothing to do with other \"Sakupen\" levels.\n",
-      "publisher": {
-        "id": "f2c6daba-658c-4026-94b5-28c199dd93f7",
-        "username": ".youknowwho2",
-        "global_name": "YouknowwhoGD"
-      },
-      "verifications": [
-        {
-          "id": "499e5aab-ce7b-460b-b95f-21480793eb01",
-          "submitted_by": {
-            "id": "74fe2a05-eea2-4f45-b333-9e9b0443376b",
-            "username": "fusion425",
-            "global_name": "fusion425"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=4uwSVZBrtfg",
-          "completion_time_verified": true,
-          "achieved_at": "2025-08-03T05:02:50Z",
-          "hide_video": false,
-          "created_at": "2026-08-16T00:24:06.746627Z",
-          "updated_at": "2026-08-16T00:24:06.746627Z"
-        }
-      ],
-      "creators": [
-        {
-          "id": "1cf23704-bea1-4c1e-a6ad-ab67c8e08e25",
-          "username": "59b0da1d4",
-          "global_name": "CelestialCat"
-        },
-        {
-          "id": "2f868358-fb25-429c-aa02-758552dea0c8",
-          "username": "1526fb649",
-          "global_name": "civi"
-        },
-        {
-          "id": "37b3d526-3692-4ee3-b469-526537785330",
-          "username": "xsolarion",
-          "global_name": "solarion"
-        },
-        {
-          "id": "4b1b799f-09b2-48d6-8c77-883cbdf72d04",
-          "username": "4b843f0fd",
-          "global_name": "limit"
-        },
-        {
-          "id": "76e8a366-b2d9-4c82-a7e5-b17bee50b181",
-          "username": "rtmj",
-          "global_name": "Artimeows"
-        },
-        {
-          "id": "b504b78a-fadb-4255-af58-546fa01d0c17",
-          "username": "72b80fd01",
-          "global_name": "Arct"
-        },
-        {
-          "id": "f2c6daba-658c-4026-94b5-28c199dd93f7",
-          "username": ".youknowwho2",
-          "global_name": "YouknowwhoGD"
-        },
-        {
-          "id": "f4790ea2-5e3f-4fc5-bb8f-05bd60a61f39",
-          "username": "dfe1326bd",
-          "global_name": "fwefwe"
-        }
-      ],
-      "updates": [],
-      "packs": [],
-      "custom_copies": []
-    },
-    {
       "id": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
       "name": "UNKNOWN",
-      "position": 135,
-      "points": 2095,
+      "position": 134,
+      "points": 2107,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 88203501,
@@ -23687,8 +23552,8 @@
     {
       "id": "e1ac9cab-8dd7-438e-98c9-fd844b1f3da3",
       "name": "SPIRIT OVERCLOCK",
-      "position": 136,
-      "points": 2087,
+      "position": 135,
+      "points": 2098,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 132751236,
@@ -23760,8 +23625,8 @@
     {
       "id": "2f954949-01cb-4946-be55-a8cb76b04794",
       "name": "azure blast",
-      "position": 137,
-      "points": 2078,
+      "position": 136,
+      "points": 2090,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 120060187,
@@ -23913,8 +23778,8 @@
     {
       "id": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
       "name": "Shukketsu",
-      "position": 138,
-      "points": 2070,
+      "position": 137,
+      "points": 2082,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 75286957,
@@ -24069,8 +23934,8 @@
     {
       "id": "05c75b96-b138-47d7-847d-c13fb2650a41",
       "name": "Breakcore",
-      "position": 139,
-      "points": 2062,
+      "position": 138,
+      "points": 2073,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 123674931,
@@ -24170,8 +24035,8 @@
     {
       "id": "b158e365-0f31-485e-816d-be35f8623bf2",
       "name": "idontknowwhatthisis",
-      "position": 140,
-      "points": 2054,
+      "position": 139,
+      "points": 2065,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 137334994,
@@ -24268,8 +24133,8 @@
     {
       "id": "48ef05df-7d3d-4653-8fdd-8cc67917c3b2",
       "name": "Aerial Gleam",
-      "position": 141,
-      "points": 2045,
+      "position": 140,
+      "points": 2057,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 79771070,
@@ -24478,8 +24343,8 @@
     {
       "id": "da77ff62-f03a-40e5-a11c-4753ea7f568a",
       "name": "Critical Heat",
-      "position": 142,
-      "points": 2037,
+      "position": 141,
+      "points": 2049,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 88442157,
@@ -24589,6 +24454,141 @@
           }
         }
       ],
+      "custom_copies": []
+    },
+    {
+      "id": "aea0cadd-9429-4f79-9d6d-8179bb518d73",
+      "name": "Heavenly Sakupen",
+      "position": 142,
+      "points": 2041,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 123467310,
+      "two_player": false,
+      "tags": [
+        {
+          "id": "0ae927de-47a2-4a77-921c-20324a546b2c",
+          "list_id": "classic",
+          "name": "1.9PS",
+          "description": "Extreme demons released on the 1.9 private server.",
+          "category": "Version"
+        },
+        {
+          "id": "2f0b395c-56de-4adc-8fa5-4680e4782144",
+          "list_id": "classic",
+          "name": "Medium",
+          "description": "Extreme demons that are medium in length (30-59 seconds).",
+          "category": "Length"
+        },
+        {
+          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
+          "list_id": "classic",
+          "name": "Wave",
+          "description": "Extreme demons that feature mostly wave gameplay.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
+          "list_id": "classic",
+          "name": "Chokepoints",
+          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
+          "list_id": "classic",
+          "name": "Fast-Paced",
+          "description": "Extreme demons with fast-paced gameplay.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
+          "list_id": "classic",
+          "name": "High CPS",
+          "description": "Extreme demons requiring a high number of clicks per second.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "1126a7d5-658a-4b03-91cb-698160156bbc",
+          "list_id": "classic",
+          "name": "Unbalanced",
+          "description": "Extreme demons with particularly difficult sections that are hard to pass.",
+          "category": "Gameplay"
+        }
+      ],
+      "song": 60919,
+      "edel_enjoyment": 67,
+      "is_edel_pending": false,
+      "gddl_tier": 35,
+      "nlw_tier": null,
+      "nlw_tier_estimate": "Top 150",
+      "description": "1.9 GDPS extreme demon top 5 that is absurdbly unbalanced, featuring 2 extremely short wave parts where 90% of the difficulty lies in there, the first one being miles harder than the second one, and also containing a chokeable cube and ship parts between those 2 wave sections, being the rest of the level extremely easy. Has nothing to do with other \"Sakupen\" levels.\n",
+      "publisher": {
+        "id": "f2c6daba-658c-4026-94b5-28c199dd93f7",
+        "username": ".youknowwho2",
+        "global_name": "YouknowwhoGD"
+      },
+      "verifications": [
+        {
+          "id": "499e5aab-ce7b-460b-b95f-21480793eb01",
+          "submitted_by": {
+            "id": "74fe2a05-eea2-4f45-b333-9e9b0443376b",
+            "username": "fusion425",
+            "global_name": "fusion425"
+          },
+          "mobile": false,
+          "video_url": "https://www.youtube.com/watch?v=4uwSVZBrtfg",
+          "completion_time_verified": true,
+          "achieved_at": "2025-08-03T05:02:50Z",
+          "hide_video": false,
+          "created_at": "2026-08-16T00:24:06.746627Z",
+          "updated_at": "2026-08-16T00:24:06.746627Z"
+        }
+      ],
+      "creators": [
+        {
+          "id": "1cf23704-bea1-4c1e-a6ad-ab67c8e08e25",
+          "username": "59b0da1d4",
+          "global_name": "CelestialCat"
+        },
+        {
+          "id": "2f868358-fb25-429c-aa02-758552dea0c8",
+          "username": "1526fb649",
+          "global_name": "civi"
+        },
+        {
+          "id": "37b3d526-3692-4ee3-b469-526537785330",
+          "username": "xsolarion",
+          "global_name": "solarion"
+        },
+        {
+          "id": "4b1b799f-09b2-48d6-8c77-883cbdf72d04",
+          "username": "4b843f0fd",
+          "global_name": "limit"
+        },
+        {
+          "id": "76e8a366-b2d9-4c82-a7e5-b17bee50b181",
+          "username": "rtmj",
+          "global_name": "Artimeows"
+        },
+        {
+          "id": "b504b78a-fadb-4255-af58-546fa01d0c17",
+          "username": "72b80fd01",
+          "global_name": "Arct"
+        },
+        {
+          "id": "f2c6daba-658c-4026-94b5-28c199dd93f7",
+          "username": ".youknowwho2",
+          "global_name": "YouknowwhoGD"
+        },
+        {
+          "id": "f4790ea2-5e3f-4fc5-bb8f-05bd60a61f39",
+          "username": "dfe1326bd",
+          "global_name": "fwefwe"
+        }
+      ],
+      "updates": [],
+      "packs": [],
       "custom_copies": []
     },
     {
