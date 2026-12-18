@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:54:08.364Z",
+  "generatedAt": "2026-12-18T17:16:29.025Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -70481,6 +70481,19 @@
           "position": 141,
           "achievedAt": "2026-11-20T02:45:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=F7t4EjSdCuM",
+          "verified": false
+        }
+      ]
+    },
+    "5a1946a2-0297-4441-978d-deecf408f97c": {
+      "name": "qaxk",
+      "levels": [
+        {
+          "levelId": "48ef05df-7d3d-4653-8fdd-8cc67917c3b2",
+          "levelName": "Aerial Gleam",
+          "position": 141,
+          "achievedAt": "2026-12-17T01:16:31Z",
+          "videoUrl": "https://www.youtube.com/watch?v=bs31AO2bocs",
           "verified": false
         }
       ]
