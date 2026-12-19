@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:35:52.322Z",
+  "generatedAt": "2026-12-19T11:24:14.148Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -23600,6 +23600,14 @@
           "verified": false
         },
         {
+          "levelId": "7236da3d-a27b-4a7d-b3ac-aa2a6aff1119",
+          "levelName": "Gaggatrondra",
+          "position": 74,
+          "achievedAt": "2026-12-18T19:05:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=IGqCosb9A9g",
+          "verified": false
+        },
+        {
           "levelId": "4cfb07b5-3e6e-4d7e-9833-d7f013a85064",
           "levelName": "The Plunge",
           "position": 79,
@@ -43781,7 +43789,7 @@
       ]
     },
     "ba0ff5c2-1829-426e-bfe3-bd72a43065b5": {
-      "name": "𝐓𝐨𝐛 🌸",
+      "name": "Tob 🌸",
       "levels": [
         {
           "levelId": "c586d155-f78c-43f6-933c-3c11c4aa6600",
