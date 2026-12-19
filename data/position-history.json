@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:44:18.374Z",
+  "generatedAt": "2026-12-19T22:39:00.739Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -434852,6 +434852,7 @@
       "9db6b586-f7cc-44f8-bd59-8bc36c372bc4",
       "82e0e54e-f215-44ae-8bd2-d6d066607247",
       "1a945e40-ddf5-4188-8ca3-7a259a42f018",
+      "5c4d1820-2c22-4572-9e19-bfd83fd5923d",
       "1ce9749b-1017-406c-b1f4-c2e86be97df9",
       "84624cc9-d32c-4082-b530-07cfb475dc35",
       "743fe359-cfdf-4076-a4cc-708bd995d15b",
@@ -435012,7 +435013,6 @@
       "8e7a7673-b919-44e6-a7ad-cdf954cd12ca",
       "7b027458-cf0a-4f52-8bec-2dc03ab3b2f7",
       "23a5328b-c351-41ce-b73e-23308809e943",
-      "5c4d1820-2c22-4572-9e19-bfd83fd5923d",
       "b55294c2-236e-4a52-b851-8c711ceed2fa",
       "3e3bf12e-d358-49d6-83f8-768573961cff",
       "c26cc0e3-89c4-414d-a6bb-8fd5c03d6520",
@@ -435441,10 +435441,10 @@
       "25b00ea2-39f9-40b2-90ff-caf9f86943b3",
       "a36b06ea-9973-40c3-a753-8fa5fe8735bc",
       "b9b3d7ed-0cf1-4906-a367-414d59ae083a",
-      "7abbef78-43ba-44eb-bf8f-85cf3dd24df3",
       "66ceb77d-900b-4fbb-95ea-cd567250eb0c",
       "d2dd87f6-7b00-44ae-bf8f-ca610e08df48",
       "fedf5860-8cb3-44e0-976e-c8a46caa6fbc",
+      "7abbef78-43ba-44eb-bf8f-85cf3dd24df3",
       "8198f26d-fd16-4cbe-bf82-a2764e99f949",
       "5095bed6-806c-4963-9b0d-d120e9a0e7f4",
       "78d2148c-d0eb-468e-979a-aee250514f02",
@@ -437661,6 +437661,6 @@
       "5162c4b3-66ef-4549-b8c4-97b2c4b5e6ed": "PRINTER PAPER",
       "03af92e3-c4b8-41d2-a61a-9876405cc158": "MEMORY LEAK"
     },
-    "lastEventFingerprint": "2026-12-19T06:51:11.419500Z|d812139f-919f-41d0-b552-9edac3825ebf|{\"Removed\":{\"old_position\":null}}"
+    "lastEventFingerprint": "2026-12-19T21:58:00.112815Z|7abbef78-43ba-44eb-bf8f-85cf3dd24df3|{\"MovedToLegacy\":{\"new_position\":1672,\"old_position\":1669}}"
   }
 }
