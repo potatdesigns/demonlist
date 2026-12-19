@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:24:14.148Z",
+  "generatedAt": "2026-12-19T16:26:00.787Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -61550,6 +61550,19 @@
           "position": 113,
           "achievedAt": "2026-12-11T01:51:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=pOm_ZGzWPGo",
+          "verified": false
+        }
+      ]
+    },
+    "4627c077-95db-46db-a95f-fd8e8638f4eb": {
+      "name": "quantumrootbeer",
+      "levels": [
+        {
+          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+          "levelName": "Tartarus",
+          "position": 113,
+          "achievedAt": "2026-12-14T03:22:03Z",
+          "videoUrl": "https://www.youtube.com/watch?v=3zuKODNob7Q",
           "verified": false
         }
       ]
