@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:18:28.880Z",
+  "generatedAt": "2026-12-20T13:54:29.168Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -7889,10 +7889,111 @@
       "custom_copies": []
     },
     {
+      "id": "581d8714-28e4-4f11-ab8a-e7ebcbd76b2e",
+      "name": "Dajski",
+      "position": 46,
+      "points": 3329,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 147209756,
+      "two_player": false,
+      "tags": [
+        {
+          "id": "cb2c6069-1491-4560-acae-4af73a133683",
+          "list_id": "classic",
+          "name": "2.2",
+          "description": "Extreme demons released in update 2.2.",
+          "category": "Version"
+        },
+        {
+          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
+          "list_id": "classic",
+          "name": "Long",
+          "description": "Extreme demons that are long in length (1-1:59 minutes).",
+          "category": "Length"
+        },
+        {
+          "id": "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
+          "list_id": "classic",
+          "name": "Overall",
+          "description": "Extreme demons with a balanced mix of all gameplay types.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
+          "list_id": "classic",
+          "name": "Fast-Paced",
+          "description": "Extreme demons with fast-paced gameplay.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "a062e9a5-58de-4405-b285-1fd35e87e117",
+          "list_id": "classic",
+          "name": "Flow",
+          "description": "Extreme demons where the gameplay flows well with the music.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
+          "list_id": "classic",
+          "name": "High CPS",
+          "description": "Extreme demons requiring a high number of clicks per second.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+          "list_id": "classic",
+          "name": "Timings",
+          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
+          "category": "Gameplay"
+        },
+        {
+          "id": "fbd44034-9db7-46bf-b283-2daa384b6af0",
+          "list_id": "classic",
+          "name": "NONG",
+          "description": "Extreme demons that use songs not found on Newgrounds.",
+          "category": "Other"
+        }
+      ],
+      "song": null,
+      "edel_enjoyment": null,
+      "is_edel_pending": false,
+      "gddl_tier": null,
+      "nlw_tier": null,
+      "nlw_tier_estimate": "Top 75",
+      "description": null,
+      "publisher": {
+        "id": "242a79bf-7a04-432e-a6c6-49f35207c6d6",
+        "username": "b0de6cf02",
+        "global_name": "Nyataliee"
+      },
+      "verifications": [
+        {
+          "id": "e0d58a11-146f-4c48-9d72-44d51fe7f5ad",
+          "submitted_by": {
+            "id": "20fe2621-d306-4ef6-8387-9eeee498b266",
+            "username": "ailaide",
+            "global_name": "Ailaide"
+          },
+          "mobile": false,
+          "video_url": "https://youtu.be/xVud9hUilqc?si=ePpBLsEd0Y8qjLA9",
+          "completion_time_verified": true,
+          "achieved_at": "2026-12-07T18:57:44.907438Z",
+          "hide_video": false,
+          "created_at": "2026-12-07T18:57:44.907437Z",
+          "updated_at": "2026-12-07T18:57:44.907438Z"
+        }
+      ],
+      "creators": [],
+      "updates": [],
+      "packs": [],
+      "custom_copies": []
+    },
+    {
       "id": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
       "name": "CHIL",
-      "position": 46,
-      "points": 3326,
+      "position": 47,
+      "points": 3306,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 114281093,
@@ -7999,8 +8100,8 @@
     {
       "id": "b0f62595-314d-4648-b23e-12756382c126",
       "name": "Sakupen Circles",
-      "position": 47,
-      "points": 3303,
+      "position": 48,
+      "points": 3283,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 76962930,
@@ -8185,8 +8286,8 @@
     {
       "id": "61ade6ee-e274-45b9-9537-3362259f8625",
       "name": "The Salt Factory",
-      "position": 48,
-      "points": 3280,
+      "position": 49,
+      "points": 3261,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113045735,
@@ -8331,8 +8432,8 @@
     {
       "id": "70810896-8147-445f-82d0-028cce2297da",
       "name": "Master of Puppets",
-      "position": 49,
-      "points": 3258,
+      "position": 50,
+      "points": 3239,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 136396693,
@@ -8897,8 +8998,8 @@
     {
       "id": "99bfbecd-4821-4914-85fd-dd0bb613510e",
       "name": "Silentlocked",
-      "position": 50,
-      "points": 3236,
+      "position": 51,
+      "points": 3218,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113959291,
@@ -9064,8 +9165,8 @@
     {
       "id": "cfb5fb27-a0d8-48bc-8ed9-bae291e24f1a",
       "name": "Eyes in the Water",
-      "position": 51,
-      "points": 3215,
+      "position": 52,
+      "points": 3197,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 95851008,
@@ -9217,8 +9318,8 @@
     {
       "id": "1178244d-6482-4ef5-a299-c022eb193757",
       "name": "CONVULSION",
-      "position": 52,
-      "points": 3193,
+      "position": 53,
+      "points": 3176,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113322063,
@@ -9318,8 +9419,8 @@
     {
       "id": "7081880b-fe8c-4d3f-8557-a895b7aee521",
       "name": "Snowbound",
-      "position": 53,
-      "points": 3173,
+      "position": 54,
+      "points": 3155,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 120289520,
@@ -9489,8 +9590,8 @@
     {
       "id": "007000f3-c6b4-440a-a4b3-af7e86e132e9",
       "name": "Firework",
-      "position": 54,
-      "points": 3152,
+      "position": 55,
+      "points": 3135,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 75206202,
@@ -9722,8 +9823,8 @@
     {
       "id": "213ff25e-eac6-47fb-baee-6180b436ec8d",
       "name": "Through The Gates",
-      "position": 55,
-      "points": 3132,
+      "position": 56,
+      "points": 3115,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 49072489,
@@ -9887,8 +9988,8 @@
     {
       "id": "f79695b9-ddb2-46ab-bef6-a231917db6d5",
       "name": "Apocalyptic Trilogy",
-      "position": 56,
-      "points": 3112,
+      "position": 57,
+      "points": 3095,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113443235,
@@ -10155,8 +10256,8 @@
     {
       "id": "01746dbe-64c3-486a-ba55-e2008bedaed1",
       "name": "Pinnacle of Life",
-      "position": 57,
-      "points": 3092,
+      "position": 58,
+      "points": 3076,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 144012996,
@@ -10376,8 +10477,8 @@
     {
       "id": "51200df7-7a51-455c-b2c8-25cc6f6f0114",
       "name": "NervHell",
-      "position": 58,
-      "points": 3073,
+      "position": 59,
+      "points": 3057,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 143718114,
@@ -10527,8 +10628,8 @@
     {
       "id": "72bf2c18-1299-408b-bca2-3da986956632",
       "name": "KOSETSU",
-      "position": 59,
-      "points": 3054,
+      "position": 60,
+      "points": 3038,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 109439644,
@@ -10687,8 +10788,8 @@
     {
       "id": "db14f08e-b813-475f-8518-6cdcd7db20b9",
       "name": "BLAZEIT",
-      "position": 60,
-      "points": 3035,
+      "position": 61,
+      "points": 3019,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 143757358,
@@ -10781,8 +10882,8 @@
     {
       "id": "210ae17a-e6bf-4851-91be-85501194dbf3",
       "name": "Voltage (ThePurgatory)",
-      "position": 61,
-      "points": 3016,
+      "position": 62,
+      "points": 3001,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 131599104,
@@ -10990,8 +11091,8 @@
     {
       "id": "56d52163-e3e2-4357-9843-29002b100e07",
       "name": "NOMAD",
-      "position": 62,
-      "points": 2998,
+      "position": 63,
+      "points": 2983,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 115077305,
@@ -11127,8 +11228,8 @@
     {
       "id": "c40aeba7-841e-47e8-8c05-9e02dddedb83",
       "name": "Loops of Fury",
-      "position": 63,
-      "points": 2980,
+      "position": 64,
+      "points": 2965,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 126571887,
@@ -11259,8 +11360,8 @@
     {
       "id": "68f7dca1-2735-431b-84f5-5fe940e27da8",
       "name": "Fracture",
-      "position": 64,
-      "points": 2962,
+      "position": 65,
+      "points": 2948,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 99703915,
@@ -11357,8 +11458,8 @@
     {
       "id": "c59d6dce-489a-40b2-aa8e-e91ff760fc2e",
       "name": "Calibrate",
-      "position": 65,
-      "points": 2944,
+      "position": 66,
+      "points": 2930,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 136981369,
@@ -11458,8 +11559,8 @@
     {
       "id": "c586d155-f78c-43f6-933c-3c11c4aa6600",
       "name": "poocubed",
-      "position": 66,
-      "points": 2927,
+      "position": 67,
+      "points": 2913,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 85133223,
@@ -11709,8 +11810,8 @@
     {
       "id": "4fac9298-93ae-4553-abe9-72a562567318",
       "name": "MINUSdry",
-      "position": 67,
-      "points": 2910,
+      "position": 68,
+      "points": 2896,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 89414220,
@@ -11845,8 +11946,8 @@
     {
       "id": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
       "name": "Deadlier Clubstep",
-      "position": 68,
-      "points": 2893,
+      "position": 69,
+      "points": 2879,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 96314787,
@@ -11987,8 +12088,8 @@
     {
       "id": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
       "name": "The Hallucination",
-      "position": 69,
-      "points": 2876,
+      "position": 70,
+      "points": 2863,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 81139702,
@@ -12151,8 +12252,8 @@
     {
       "id": "146c9eed-2b47-483c-93a2-6b336adea84a",
       "name": "COMBUSTION",
-      "position": 70,
-      "points": 2859,
+      "position": 71,
+      "points": 2847,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 94359172,
@@ -12277,8 +12378,8 @@
     {
       "id": "b2252317-dcf2-432d-ba36-59642218803c",
       "name": "Saul Goodman",
-      "position": 71,
-      "points": 2843,
+      "position": 72,
+      "points": 2831,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 90477539,
@@ -12459,8 +12560,8 @@
     {
       "id": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
       "name": "BRITNEY NO SCLEARS",
-      "position": 72,
-      "points": 2827,
+      "position": 73,
+      "points": 2815,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 125317359,
@@ -12585,8 +12686,8 @@
     {
       "id": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
       "name": "Stellar Night",
-      "position": 73,
-      "points": 2811,
+      "position": 74,
+      "points": 2799,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 83244159,
@@ -12721,8 +12822,8 @@
     {
       "id": "7236da3d-a27b-4a7d-b3ac-aa2a6aff1119",
       "name": "Gaggatrondra",
-      "position": 74,
-      "points": 2796,
+      "position": 75,
+      "points": 2783,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 114990369,
@@ -12857,8 +12958,8 @@
     {
       "id": "0e3577a5-b567-4ea0-b39b-43920d3b7caf",
       "name": "Sevvend Clubstep",
-      "position": 75,
-      "points": 2780,
+      "position": 76,
+      "points": 2768,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 120255728,
@@ -13017,8 +13118,8 @@
     {
       "id": "94000633-1b00-4e52-ae77-48fab8aecf9d",
       "name": "Edge of Destiny",
-      "position": 76,
-      "points": 2765,
+      "position": 77,
+      "points": 2753,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 89187968,
@@ -13278,8 +13379,8 @@
     {
       "id": "64b042d2-a084-4a84-83c6-fcc830e84a2e",
       "name": "Losing Your Mind",
-      "position": 77,
-      "points": 2750,
+      "position": 78,
+      "points": 2738,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 139508889,
@@ -13372,8 +13473,8 @@
     {
       "id": "2471e1cc-ff59-471f-bc1c-eca3651a8591",
       "name": "Haunted Ship",
-      "position": 78,
-      "points": 2735,
+      "position": 79,
+      "points": 2723,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 143523624,
@@ -13524,8 +13625,8 @@
     {
       "id": "4cfb07b5-3e6e-4d7e-9833-d7f013a85064",
       "name": "The Plunge",
-      "position": 79,
-      "points": 2720,
+      "position": 80,
+      "points": 2709,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113220284,
@@ -13654,8 +13755,8 @@
     {
       "id": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
       "name": "Solar Flare",
-      "position": 80,
-      "points": 2705,
+      "position": 81,
+      "points": 2694,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 90390075,
@@ -13826,8 +13927,8 @@
     {
       "id": "822815ac-fcb8-40b3-b42d-bd692095129c",
       "name": "The Catacombs",
-      "position": 81,
-      "points": 2691,
+      "position": 82,
+      "points": 2680,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 104232191,
@@ -13916,8 +14017,8 @@
     {
       "id": "0bee4513-5d63-4c8a-b769-de32bdf5a331",
       "name": "Mayhem",
-      "position": 82,
-      "points": 2677,
+      "position": 83,
+      "points": 2666,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 82544060,
@@ -14078,8 +14179,8 @@
     {
       "id": "21bb5019-d59c-4f9b-94de-281cf4b0ced7",
       "name": "LIMBO",
-      "position": 83,
-      "points": 2663,
+      "position": 84,
+      "points": 2652,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 86084399,
@@ -14443,8 +14544,8 @@
     {
       "id": "0029b449-c191-4a9b-91a2-40a3c96037f6",
       "name": "Codependence (Solo)",
-      "position": 84,
-      "points": 2649,
+      "position": 85,
+      "points": 2638,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 62556400,
@@ -14706,8 +14807,8 @@
     {
       "id": "33f22458-6142-45b2-a45e-9cc488be8304",
       "name": "Collapse (Nexel)",
-      "position": 85,
-      "points": 2635,
+      "position": 86,
+      "points": 2625,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113256247,
@@ -14864,8 +14965,8 @@
     {
       "id": "46351fca-4eee-46c3-a8ac-c9f3d930e89d",
       "name": "Belladonna",
-      "position": 86,
-      "points": 2621,
+      "position": 87,
+      "points": 2611,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 94969889,
@@ -14973,8 +15074,8 @@
     {
       "id": "7d12b962-b2e5-4e36-97f5-9b1da3db7b19",
       "name": "CHROMACAVE",
-      "position": 87,
-      "points": 2608,
+      "position": 88,
+      "points": 2598,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 131497860,
@@ -15128,8 +15229,8 @@
     {
       "id": "5dd207e6-8773-471c-a153-4fae56250ad4",
       "name": "Wavterminal",
-      "position": 88,
-      "points": 2594,
+      "position": 89,
+      "points": 2585,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 128093374,
@@ -15242,8 +15343,8 @@
     {
       "id": "345a0d2d-b272-4f17-9264-4ef3407f5314",
       "name": "walter white",
-      "position": 89,
-      "points": 2581,
+      "position": 90,
+      "points": 2572,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 81011195,
@@ -15383,8 +15484,8 @@
     {
       "id": "2c273751-18cc-4871-87e4-5a1a9879e05e",
       "name": "Infinite Chaos",
-      "position": 90,
-      "points": 2568,
+      "position": 91,
+      "points": 2559,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 119689515,
@@ -15574,8 +15675,8 @@
     {
       "id": "fe68a17e-503f-4d9c-bec0-fde6bd847a69",
       "name": "Make Paul Dance",
-      "position": 91,
-      "points": 2555,
+      "position": 92,
+      "points": 2546,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 115860808,
@@ -15701,8 +15802,8 @@
     {
       "id": "876b0b3b-0916-4764-94dc-2e433f8109c3",
       "name": "Operation Evolution",
-      "position": 92,
-      "points": 2543,
+      "position": 93,
+      "points": 2533,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 114999625,
@@ -15918,8 +16019,8 @@
     {
       "id": "59a49d83-77fd-4890-a04d-689f1947ad16",
       "name": "Damascus",
-      "position": 93,
-      "points": 2530,
+      "position": 94,
+      "points": 2521,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93339534,
@@ -16369,8 +16470,8 @@
     {
       "id": "9e4fe89f-e634-41f6-a1d7-c388d426856b",
       "name": "Decks Dark",
-      "position": 94,
-      "points": 2518,
+      "position": 95,
+      "points": 2509,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 95719795,
@@ -16494,8 +16595,8 @@
     {
       "id": "cfad0fb6-7ff9-4c8d-841b-d9cf2221443d",
       "name": "SARYYX NEVER CLEAR",
-      "position": 95,
-      "points": 2505,
+      "position": 96,
+      "points": 2496,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 95998005,
@@ -16674,8 +16775,8 @@
     {
       "id": "52df535a-4674-4af7-8004-bcd5453883a9",
       "name": "The Yangire",
-      "position": 96,
-      "points": 2493,
+      "position": 97,
+      "points": 2484,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 110500920,
@@ -16941,8 +17042,8 @@
     {
       "id": "d7373b5b-fa60-4b67-9683-cf3c1f088a8d",
       "name": "Climax",
-      "position": 97,
-      "points": 2481,
+      "position": 98,
+      "points": 2472,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 95049815,
@@ -17060,8 +17161,8 @@
     {
       "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
       "name": "ORDINARY",
-      "position": 98,
-      "points": 2469,
+      "position": 99,
+      "points": 2460,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 105593215,
@@ -17230,8 +17331,8 @@
     {
       "id": "9484f345-fbfb-4d82-bb6b-faa642aa3d80",
       "name": "Sinister Silence",
-      "position": 99,
-      "points": 2457,
+      "position": 100,
+      "points": 2449,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 82249742,
@@ -17868,8 +17969,8 @@
     {
       "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
       "name": "THE JET ENGINE",
-      "position": 100,
-      "points": 2445,
+      "position": 101,
+      "points": 2437,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 122941596,
@@ -17955,8 +18056,8 @@
     {
       "id": "9c12bb17-9512-4771-b6e9-9e51c819ed01",
       "name": "Coalescence",
-      "position": 101,
-      "points": 2434,
+      "position": 102,
+      "points": 2426,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 108708033,
@@ -18147,8 +18248,8 @@
     {
       "id": "174221f2-19ab-48b4-8a81-50733db8bd3f",
       "name": "Midnight",
-      "position": 102,
-      "points": 2422,
+      "position": 103,
+      "points": 2414,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 96083028,
@@ -18292,8 +18393,8 @@
     {
       "id": "e444695d-3fc6-4dc8-82f2-0da259ad6dc9",
       "name": "Doppler (Solo)",
-      "position": 103,
-      "points": 2411,
+      "position": 104,
+      "points": 2403,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 133489881,
@@ -18425,8 +18526,8 @@
     {
       "id": "80533210-51be-417f-a492-22edff194d94",
       "name": "Cimmerian Shade",
-      "position": 104,
-      "points": 2400,
+      "position": 105,
+      "points": 2392,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93340783,
@@ -18527,8 +18628,8 @@
     {
       "id": "46b88712-6024-4018-b526-7d103659bcb4",
       "name": "PSYCHOPATH (DeniPol)",
-      "position": 105,
-      "points": 2388,
+      "position": 106,
+      "points": 2381,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 103925676,
@@ -18625,8 +18726,8 @@
     {
       "id": "1a093f68-cff4-48bc-9b95-02e2aed07104",
       "name": "TrakineS",
-      "position": 106,
-      "points": 2377,
+      "position": 107,
+      "points": 2370,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 125788781,
@@ -18792,8 +18893,8 @@
     {
       "id": "414afb01-7ce8-4237-ba08-5da2ed4ee3ef",
       "name": "Between Duality",
-      "position": 107,
-      "points": 2366,
+      "position": 108,
+      "points": 2359,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 137757402,
@@ -18907,8 +19008,8 @@
     {
       "id": "5ff9fbb4-05b0-42cf-87f0-808e3482f29a",
       "name": "arcturus",
-      "position": 108,
-      "points": 2356,
+      "position": 109,
+      "points": 2348,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 72315402,
@@ -19048,8 +19149,8 @@
     {
       "id": "2a8c1979-8f50-4652-8ff0-223471a9a7b5",
       "name": "Diabolic ClubStep",
-      "position": 109,
-      "points": 2345,
+      "position": 110,
+      "points": 2338,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 73214186,
@@ -19159,8 +19260,8 @@
     {
       "id": "eae489bc-dbf9-47b3-9c23-9730f5343d06",
       "name": "BEELINE (Solo)",
-      "position": 110,
-      "points": 2334,
+      "position": 111,
+      "points": 2327,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93792764,
@@ -19290,8 +19391,8 @@
     {
       "id": "e6132f57-97c2-413e-82e2-bbdf2702ce83",
       "name": "DreamStep",
-      "position": 111,
-      "points": 2324,
+      "position": 112,
+      "points": 2317,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 129235528,
@@ -19379,8 +19480,8 @@
     {
       "id": "994ebf0f-e54e-49e4-bb7d-24097535d19d",
       "name": "Sonic Wave Infinity",
-      "position": 112,
-      "points": 2313,
+      "position": 113,
+      "points": 2306,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 69685815,
@@ -19662,8 +19763,8 @@
     {
       "id": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
       "name": "Tartarus",
-      "position": 113,
-      "points": 2303,
+      "position": 114,
+      "points": 2296,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 59075347,
@@ -19894,8 +19995,8 @@
     {
       "id": "f3416b47-4beb-48af-b248-5c12bc8f1d72",
       "name": "Delta",
-      "position": 114,
-      "points": 2293,
+      "position": 115,
+      "points": 2286,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93917362,
@@ -20150,8 +20251,8 @@
     {
       "id": "5c8c6aa7-fc03-4adc-9363-02c6a30cc817",
       "name": "Waterfall",
-      "position": 115,
-      "points": 2283,
+      "position": 116,
+      "points": 2276,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 110991117,
@@ -20438,8 +20539,8 @@
     {
       "id": "ab157b89-82de-436e-817a-24e4ad8a38ba",
       "name": "Jigsaw",
-      "position": 116,
-      "points": 2273,
+      "position": 117,
+      "points": 2266,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 95031870,
@@ -20687,8 +20788,8 @@
     {
       "id": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
       "name": "Trickshot",
-      "position": 117,
-      "points": 2263,
+      "position": 118,
+      "points": 2256,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 136135870,
@@ -20797,8 +20898,8 @@
     {
       "id": "7e39c9be-cbcc-4aff-a23c-08add685a336",
       "name": "BPATA MPAKA",
-      "position": 118,
-      "points": 2253,
+      "position": 119,
+      "points": 2246,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 109947627,
@@ -21057,8 +21158,8 @@
     {
       "id": "5531d67e-30cb-4cec-b42b-8b826830a7d7",
       "name": "Natural Disaster",
-      "position": 119,
-      "points": 2243,
+      "position": 120,
+      "points": 2237,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 107741051,
@@ -21284,8 +21385,8 @@
     {
       "id": "d022317b-32cc-462b-98a1-9aa37a6c8431",
       "name": "The Wonder of You",
-      "position": 120,
-      "points": 2233,
+      "position": 121,
+      "points": 2227,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 94858072,
@@ -21442,8 +21543,8 @@
     {
       "id": "be331419-aac0-449a-aac3-b5bc78d3c2bd",
       "name": "Dualist (Solo)",
-      "position": 121,
-      "points": 2224,
+      "position": 122,
+      "points": 2218,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 130464801,
@@ -21549,8 +21650,8 @@
     {
       "id": "6f662d8e-ce54-4d7d-855d-d8fef3d3d13a",
       "name": "Sanctity",
-      "position": 122,
-      "points": 2214,
+      "position": 123,
+      "points": 2208,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 135547923,
@@ -21696,8 +21797,8 @@
     {
       "id": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
       "name": "The Golden",
-      "position": 123,
-      "points": 2205,
+      "position": 124,
+      "points": 2199,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 60978746,
@@ -21979,8 +22080,8 @@
     {
       "id": "70607b1e-a97c-444a-b598-dbeb9bb2f30b",
       "name": "frame reframe",
-      "position": 124,
-      "points": 2195,
+      "position": 125,
+      "points": 2190,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 148183384,
@@ -22059,8 +22160,8 @@
     {
       "id": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
       "name": "Oblivion",
-      "position": 125,
-      "points": 2186,
+      "position": 126,
+      "points": 2180,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 71025973,
@@ -22256,8 +22357,8 @@
     {
       "id": "03bbc794-51e3-4ad7-8c13-28070b97c9e9",
       "name": "Viprin UFO",
-      "position": 126,
-      "points": 2177,
+      "position": 127,
+      "points": 2171,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 107238250,
@@ -22405,8 +22506,8 @@
     {
       "id": "f8b060e5-3bda-43ec-ba57-1b439863caa5",
       "name": "NETWORK (Agat3)",
-      "position": 127,
-      "points": 2168,
+      "position": 128,
+      "points": 2162,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 95176417,
@@ -22508,8 +22609,8 @@
     {
       "id": "92ce0a98-11ae-4aca-9188-a8a56c5bb02d",
       "name": "ATOMIC CANNON Mk III",
-      "position": 128,
-      "points": 2159,
+      "position": 129,
+      "points": 2153,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 104672501,
@@ -22669,8 +22770,8 @@
     {
       "id": "231fdd45-f2f7-40a0-bb86-3743eba20ec0",
       "name": "Terminal Rampancy",
-      "position": 129,
-      "points": 2150,
+      "position": 130,
+      "points": 2144,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 90057148,
@@ -22763,8 +22864,8 @@
     {
       "id": "aa141ae4-eb2e-4fa2-a26b-a244d070e54b",
       "name": "Verdant Landscape",
-      "position": 130,
-      "points": 2141,
+      "position": 131,
+      "points": 2136,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 76543324,
@@ -22918,8 +23019,8 @@
     {
       "id": "5b183ded-437a-4a25-8c81-8341fca626db",
       "name": "Blood Echo",
-      "position": 131,
-      "points": 2132,
+      "position": 132,
+      "points": 2127,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 112242564,
@@ -23024,8 +23125,8 @@
     {
       "id": "5476e168-1f14-4250-b7df-d01f2d029367",
       "name": "Levigo",
-      "position": 132,
-      "points": 2124,
+      "position": 133,
+      "points": 2118,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 97086864,
@@ -23139,8 +23240,8 @@
     {
       "id": "d53edfd9-3a71-48f4-8c44-862cd83fccf3",
       "name": "Checked Steam",
-      "position": 133,
-      "points": 2115,
+      "position": 134,
+      "points": 2110,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 105748155,
@@ -23233,8 +23334,8 @@
     {
       "id": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
       "name": "UNKNOWN",
-      "position": 134,
-      "points": 2106,
+      "position": 135,
+      "points": 2101,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 88203501,
@@ -23552,8 +23653,8 @@
     {
       "id": "e1ac9cab-8dd7-438e-98c9-fd844b1f3da3",
       "name": "SPIRIT OVERCLOCK",
-      "position": 135,
-      "points": 2098,
+      "position": 136,
+      "points": 2093,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 132751236,
@@ -23625,8 +23726,8 @@
     {
       "id": "2f954949-01cb-4946-be55-a8cb76b04794",
       "name": "azure blast",
-      "position": 136,
-      "points": 2089,
+      "position": 137,
+      "points": 2084,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 120060187,
@@ -23778,8 +23879,8 @@
     {
       "id": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
       "name": "Shukketsu",
-      "position": 137,
-      "points": 2081,
+      "position": 138,
+      "points": 2076,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 75286957,
@@ -23934,8 +24035,8 @@
     {
       "id": "05c75b96-b138-47d7-847d-c13fb2650a41",
       "name": "Breakcore",
-      "position": 138,
-      "points": 2073,
+      "position": 139,
+      "points": 2068,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 123674931,
@@ -24035,8 +24136,8 @@
     {
       "id": "b158e365-0f31-485e-816d-be35f8623bf2",
       "name": "idontknowwhatthisis",
-      "position": 139,
-      "points": 2064,
+      "position": 140,
+      "points": 2060,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 137334994,
@@ -24133,8 +24234,8 @@
     {
       "id": "48ef05df-7d3d-4653-8fdd-8cc67917c3b2",
       "name": "Aerial Gleam",
-      "position": 140,
-      "points": 2056,
+      "position": 141,
+      "points": 2052,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 79771070,
@@ -24343,8 +24444,8 @@
     {
       "id": "da77ff62-f03a-40e5-a11c-4753ea7f568a",
       "name": "Critical Heat",
-      "position": 141,
-      "points": 2048,
+      "position": 142,
+      "points": 2043,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 88442157,
@@ -24459,8 +24560,8 @@
     {
       "id": "aea0cadd-9429-4f79-9d6d-8179bb518d73",
       "name": "Heavenly Sakupen",
-      "position": 142,
-      "points": 2040,
+      "position": 143,
+      "points": 2035,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 123467310,
@@ -24594,8 +24695,8 @@
     {
       "id": "8d02375c-8c31-4352-af21-d4533f63e3af",
       "name": "WOBBLING MACHINE (Solo)",
-      "position": 143,
-      "points": 2032,
+      "position": 144,
+      "points": 2028,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 87130877,
@@ -24722,8 +24823,8 @@
     {
       "id": "0ccd1fd2-5803-44b4-8ce3-bd749907e748",
       "name": "Crystal Crusher (Solo)",
-      "position": 144,
-      "points": 2024,
+      "position": 145,
+      "points": 2020,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93732702,
@@ -24839,8 +24940,8 @@
     {
       "id": "c43eb1e4-b38d-466a-8da5-987204999072",
       "name": "limbo but uwu ig idk",
-      "position": 145,
-      "points": 2016,
+      "position": 146,
+      "points": 2012,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 110705712,
@@ -24979,8 +25080,8 @@
     {
       "id": "7f6345fe-1f7b-4aaf-8cf6-a1e8f611f5bd",
       "name": "Graceful",
-      "position": 146,
-      "points": 2009,
+      "position": 147,
+      "points": 2004,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 71885708,
@@ -25190,8 +25291,8 @@
     {
       "id": "e8324cab-fc88-47c0-993d-87ce9de64a00",
       "name": "paranoia (amplitron)",
-      "position": 147,
-      "points": 2001,
+      "position": 148,
+      "points": 1996,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 113364415,
@@ -25316,8 +25417,8 @@
     {
       "id": "53fb0da7-8845-4736-9832-c1f98bb388cc",
       "name": "Henken",
-      "position": 148,
-      "points": 1993,
+      "position": 149,
+      "points": 1989,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 80714349,
@@ -25451,8 +25552,8 @@
     {
       "id": "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87",
       "name": "Starlit Stroll",
-      "position": 149,
-      "points": 1986,
+      "position": 150,
+      "points": 1981,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 115380769,
@@ -25563,134 +25664,6 @@
         }
       ],
       "custom_copies": []
-    },
-    {
-      "id": "68308581-f1b6-4c0f-8851-82449ab1977f",
-      "name": "The Paroxysm of Rage",
-      "position": 150,
-      "points": 1978,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 87071894,
-      "two_player": false,
-      "tags": [
-        {
-          "id": "8ef590da-0cb1-4da8-89c3-b7318067d2da",
-          "list_id": "classic",
-          "name": "2.1",
-          "description": "Extreme demons released in update 2.1.",
-          "category": "Version"
-        },
-        {
-          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
-          "list_id": "classic",
-          "name": "Long",
-          "description": "Extreme demons that are long in length (1-1:59 minutes).",
-          "category": "Length"
-        },
-        {
-          "id": "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
-          "list_id": "classic",
-          "name": "Overall",
-          "description": "Extreme demons with a balanced mix of all gameplay types.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "52c89b81-c65a-4bfe-99ac-c45249dbb727",
-          "list_id": "classic",
-          "name": "Ship",
-          "description": "Extreme demons that feature mostly ship gameplay.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
-          "list_id": "classic",
-          "name": "Wave",
-          "description": "Extreme demons that feature mostly wave gameplay.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
-          "list_id": "classic",
-          "name": "Timings",
-          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
-          "category": "Gameplay"
-        }
-      ],
-      "song": 219635,
-      "edel_enjoyment": 59.5862069,
-      "is_edel_pending": false,
-      "gddl_tier": 35,
-      "nlw_tier": null,
-      "nlw_tier_estimate": null,
-      "description": "Superbuffed remake of Paroxysm to the point of almost copying. Slightly upgrades the visuals, and adds an extension with some glitchy effects.",
-      "publisher": {
-        "id": "48bc2cab-81bb-4c63-a653-bf1c31ddacfb",
-        "username": "3122242d0",
-        "global_name": "Zacanaii"
-      },
-      "verifications": [
-        {
-          "id": "fbe2a3e4-7b1a-4954-8bc4-ea92511822ab",
-          "submitted_by": {
-            "id": "55648a7e-45b7-4993-bfe7-7614b4a47970",
-            "username": "turtlgd",
-            "global_name": "turtl"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=nq3i1qJQeEk",
-          "completion_time_verified": true,
-          "achieved_at": "2022-12-24T13:08:50Z",
-          "hide_video": false,
-          "created_at": "2024-06-03T18:18:00Z",
-          "updated_at": "2024-06-03T18:18:00Z"
-        }
-      ],
-      "creators": [
-        {
-          "id": "48bc2cab-81bb-4c63-a653-bf1c31ddacfb",
-          "username": "3122242d0",
-          "global_name": "Zacanaii"
-        },
-        {
-          "id": "ebe37b02-c3b6-40c0-934b-d00cfc0e0ac9",
-          "username": "05136295c",
-          "global_name": "Evil Buds"
-        }
-      ],
-      "updates": [],
-      "packs": [],
-      "custom_copies": [
-        {
-          "list_id": "classic",
-          "id": "3338362a-51e7-4d57-9a90-7b8da6c6bc7b",
-          "level_id": "68308581-f1b6-4c0f-8851-82449ab1977f",
-          "copy_id": 106770367,
-          "added_by": "81944479-099d-464b-bb46-acb7ef1f0319",
-          "id_types": [
-            "BugFix",
-            "StartPos"
-          ],
-          "status": "Allowed",
-          "published": false,
-          "description": "bugfix and sp",
-          "created_at": "2026-08-09T02:47:04.870344Z"
-        },
-        {
-          "list_id": "classic",
-          "id": "a70702b5-ccef-4ffb-9243-d4c850c52a9f",
-          "level_id": "68308581-f1b6-4c0f-8851-82449ab1977f",
-          "copy_id": 112895016,
-          "added_by": "9c0bed54-f7ba-4f80-8918-dfc34c7166af",
-          "id_types": [
-            "Ldm"
-          ],
-          "status": "Banned",
-          "published": false,
-          "description": null,
-          "created_at": "2026-06-23T20:59:52.149872Z"
-        }
-      ]
     }
   ]
 }
