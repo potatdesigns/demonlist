@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:54:29.405Z",
+  "generatedAt": "2026-12-20T22:00:28.651Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -439623,8 +439623,9 @@
       "290ed251-e92f-432b-a310-a8e82ecefe8c": "Daytona",
       "78a28670-522a-4c11-a224-60c83c64d55b": "Entwined Room",
       "5162c4b3-66ef-4549-b8c4-97b2c4b5e6ed": "PRINTER PAPER",
-      "03af92e3-c4b8-41d2-a61a-9876405cc158": "MEMORY LEAK"
+      "03af92e3-c4b8-41d2-a61a-9876405cc158": "MEMORY LEAK",
+      "ba5cf011-9667-4042-b06c-fa77ffcd90e9": "Night Terrors EX"
     },
-    "lastEventFingerprint": "2026-12-20T10:36:46.524284Z|581d8714-28e4-4f11-ab8a-e7ebcbd76b2e|{\"Placed\":{\"new_position\":46,\"status\":\"MainList\"}}"
+    "lastEventFingerprint": "2026-12-20T20:29:47.590550Z|ba5cf011-9667-4042-b06c-fa77ffcd90e9|\"Pending\""
   }
 }
