@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:57:52.126Z",
+  "generatedAt": "2026-12-20T14:11:57.894Z",
   "levels": {
     "94fddf8f-5edf-4db6-8ba7-9106d5b67d08": {
       "name": "Society",
@@ -2647,27 +2647,6 @@
       },
       "discoveredAt": "2026-12-19T13:57:58.370Z"
     },
-    "68308581-f1b6-4c0f-8851-82449ab1977f": {
-      "name": "The Paroxysm of Rage",
-      "position": 150,
-      "verifier": {
-        "id": "nq3i1qJQeEk",
-        "url": "https://www.youtube.com/watch?v=nq3i1qJQeEk",
-        "title": "The Paroxysm of Rage VERIFIED (Top 20) by Zacanaii & Evil Buds",
-        "channel": "turtl",
-        "viewCount": 50825,
-        "viewsCheckedAt": "2026-12-20T12:57:51.441Z"
-      },
-      "showcase": {
-        "id": "0ap21i99o7Y",
-        "url": "https://www.youtube.com/watch?v=0ap21i99o7Y",
-        "title": "NEW TOP 20?! | \"The Paroxysm of Rage\" by Zacanaii - Geometry Dash",
-        "channel": "Neiro",
-        "viewCount": 41788,
-        "viewsCheckedAt": "2026-12-20T12:57:51.441Z"
-      },
-      "discoveredAt": "2026-12-19T13:57:58.370Z"
-    },
     "5b183ded-437a-4a25-8c81-8341fca626db": {
       "name": "Blood Echo",
       "position": 131,
@@ -3150,12 +3129,33 @@
         "viewsCheckedAt": "2026-12-20T12:57:51.441Z"
       },
       "discoveredAt": "2026-12-19T13:57:58.370Z"
+    },
+    "581d8714-28e4-4f11-ab8a-e7ebcbd76b2e": {
+      "name": "Dajski",
+      "position": 46,
+      "verifier": {
+        "id": "xVud9hUilqc",
+        "url": "https://www.youtube.com/watch?v=xVud9hUilqc",
+        "title": "\"Dajski\" VERIFIED! (Hardest Demon) by Nataliee",
+        "channel": "Ailaide",
+        "viewCount": 6600,
+        "viewsCheckedAt": "2026-12-20T14:11:57.894Z"
+      },
+      "showcase": {
+        "id": "uwVmBydcE28",
+        "url": "https://www.youtube.com/watch?v=uwVmBydcE28",
+        "title": "【4K】 \"Dajski\" by Nyataliee | Geometry Dash 2.2",
+        "channel": "Newly Rated Extremes",
+        "viewCount": 1294,
+        "viewsCheckedAt": "2026-12-20T14:11:57.894Z"
+      },
+      "discoveredAt": "2026-12-20T14:11:57.894Z"
     }
   },
   "channelIndex": {
     "UCZwP1iUQiAKYQp5w-9mJb_w": {
       "name": "Nexus",
-      "newestVideoId": "_fRFpiKdI4s",
+      "newestVideoId": "1PXhQOCf1os",
       "oldestPageToken": null,
       "backfillDone": true,
       "videos": {
@@ -33363,12 +33363,23 @@
           "levelIds": [],
           "description": "",
           "checkedAt": "2026-12-19T13:57:23.559Z"
+        },
+        "1PXhQOCf1os": {
+          "title": "THEIR FIRST LEVEL EVER?",
+          "channel": "Nexus [GD]",
+          "viewCount": 54111,
+          "levelIds": [
+            "131889907",
+            "1188754"
+          ],
+          "description": "Level: Surface Vertex by Mescalight\nID: 131889907\nSong: Surface Tension by DJVI\nhttps://www.newgrounds.com/audio/listen/1188754",
+          "checkedAt": "2026-12-20T14:11:54.797Z"
         }
       }
     },
     "UCCj0f5y47A94_dahjTbem-A": {
       "name": "Neiro",
-      "newestVideoId": "aIP94ei6yYc",
+      "newestVideoId": "MRlCN7mNNuw",
       "oldestPageToken": null,
       "backfillDone": true,
       "videos": {
@@ -58801,6 +58812,45 @@
             "151508658"
           ],
           "checkedAt": "2026-12-19T13:57:24.222Z"
+        },
+        "MRlCN7mNNuw": {
+          "title": "SILENT HELIOPOLIS [IMPOSSIBLE]",
+          "channel": "Neiro",
+          "viewCount": 4865,
+          "levelIds": [
+            "1546698",
+            "152162918"
+          ],
+          "checkedAt": "2026-12-20T14:11:55.008Z"
+        },
+        "1s6raA10BDU": {
+          "title": "Grief by Robtop - Geometry Dash 2.2",
+          "channel": "Neiro",
+          "viewCount": 24751,
+          "levelIds": [
+            "153379231"
+          ],
+          "checkedAt": "2026-12-20T14:11:55.008Z"
+        },
+        "NMxfz61MhOw": {
+          "title": "Grief [S]",
+          "channel": "Neiro",
+          "viewCount": 10701,
+          "levelIds": [
+            "482872",
+            "119485203"
+          ],
+          "checkedAt": "2026-12-20T14:11:55.008Z"
+        },
+        "lSrnZx9jCEY": {
+          "title": "GRIEF x Met Chan Ship Trials",
+          "channel": "Neiro",
+          "viewCount": 5685,
+          "levelIds": [
+            "482872",
+            "154007894"
+          ],
+          "checkedAt": "2026-12-20T14:11:55.008Z"
         }
       }
     },
@@ -107140,7 +107190,7 @@
     },
     "UClz5PjabyNVXnb0UsoQn0cw": {
       "name": "Newly Rated Extremes",
-      "newestVideoId": "kjHvfd1_Fhk",
+      "newestVideoId": "JHsGqV6DAxw",
       "oldestPageToken": null,
       "backfillDone": true,
       "videos": {
@@ -116053,6 +116103,16 @@
             "1470404"
           ],
           "checkedAt": "2026-12-16T18:46:28.042Z"
+        },
+        "JHsGqV6DAxw": {
+          "title": "【4K】 \"Night Terrors EX\" by ItsHybrid & more | Geometry Dash 2.2",
+          "channel": "Newly Rated Extremes",
+          "viewCount": 1411,
+          "levelIds": [
+            "151592022",
+            "541008"
+          ],
+          "checkedAt": "2026-12-20T14:11:57.074Z"
         }
       }
     },
