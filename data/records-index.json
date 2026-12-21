@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:40:28.968Z",
+  "generatedAt": "2026-12-21T14:01:09.657Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -17282,6 +17282,14 @@
           "position": 51,
           "achievedAt": "2026-02-01T07:08:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=AId_bFk2S3E",
+          "verified": false
+        },
+        {
+          "levelId": "7081880b-fe8c-4d3f-8557-a895b7aee521",
+          "levelName": "Snowbound",
+          "position": 54,
+          "achievedAt": "2026-12-20T18:00:08Z",
+          "videoUrl": "https://www.youtube.com/watch?v=yPAlLrX-AWA",
           "verified": false
         },
         {
@@ -36406,6 +36414,14 @@
           "verified": false
         },
         {
+          "levelId": "6f662d8e-ce54-4d7d-855d-d8fef3d3d13a",
+          "levelName": "Sanctity",
+          "position": 123,
+          "achievedAt": "2026-12-15T16:34:57Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ysHY6Mbul_0",
+          "verified": false
+        },
+        {
           "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
           "levelName": "The Golden",
           "position": 124,
@@ -43608,6 +43624,14 @@
           "verified": false
         },
         {
+          "levelId": "cfad0fb6-7ff9-4c8d-841b-d9cf2221443d",
+          "levelName": "SARYYX NEVER CLEAR",
+          "position": 96,
+          "achievedAt": "2026-12-16T15:25:51Z",
+          "videoUrl": "https://www.youtube.com/watch?v=lQXv0MFQj4E",
+          "verified": false
+        },
+        {
           "levelId": "174221f2-19ab-48b4-8a81-50733db8bd3f",
           "levelName": "Midnight",
           "position": 103,
@@ -44330,6 +44354,14 @@
           "position": 138,
           "achievedAt": "2024-08-28T08:52:52Z",
           "videoUrl": "https://www.youtube.com/watch?v=oWmBDk9TD4I&t=23s",
+          "verified": false
+        },
+        {
+          "levelId": "e8324cab-fc88-47c0-993d-87ce9de64a00",
+          "levelName": "paranoia (amplitron)",
+          "position": 148,
+          "achievedAt": "2026-12-13T19:15:43Z",
+          "videoUrl": "https://www.youtube.com/watch?v=hOAWExIylVI",
           "verified": false
         }
       ]
@@ -61693,6 +61725,19 @@
           "position": 134,
           "achievedAt": "2026-05-03T01:43:27Z",
           "videoUrl": "https://www.youtube.com/watch?v=Lb7_gam7K_Y",
+          "verified": false
+        }
+      ]
+    },
+    "d2056060-16b7-4a3c-a440-1ab2f8a99b5c": {
+      "name": "AsymmetricDual",
+      "levels": [
+        {
+          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+          "levelName": "Tartarus",
+          "position": 114,
+          "achievedAt": "2026-12-18T01:08:54Z",
+          "videoUrl": "https://www.youtube.com/watch?v=QC6khotCkMk",
           "verified": false
         }
       ]
