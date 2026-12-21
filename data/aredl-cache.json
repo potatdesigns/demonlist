@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:00:28.407Z",
+  "generatedAt": "2026-12-21T00:56:07.039Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -2057,11 +2057,6 @@
           "global_name": "Don"
         },
         {
-          "id": "6e056256-35b1-4038-a37e-f03c6f49793d",
-          "username": "a40ff0558",
-          "global_name": "iKrazo"
-        },
-        {
           "id": "6f5efee0-1d0c-466e-8c64-8188e91e95ed",
           "username": "15f0b643b",
           "global_name": "Apunch"
@@ -2070,6 +2065,11 @@
           "id": "7a51f826-86a8-4672-acd8-1ffa55f49979",
           "username": "whippie37",
           "global_name": "Whippie37"
+        },
+        {
+          "id": "80003a82-306e-4f5e-a677-d0c99de36b84",
+          "username": "ikrazo",
+          "global_name": "iKrazo"
         },
         {
           "id": "843a11c3-925d-4044-bc08-7c0ca34ff653",
@@ -14611,7 +14611,7 @@
       "song": 727020,
       "edel_enjoyment": 65.62903226,
       "is_edel_pending": false,
-      "gddl_tier": 35,
+      "gddl_tier": 36,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "2-player megacollab released in 2020 by TCTeam. It took roughly 3 years after the level's release for it to be verified solo. Aged surprisingly well.",
@@ -16904,14 +16904,14 @@
           "global_name": "Yoonsrdynamix"
         },
         {
+          "id": "52b88bd2-2571-44a3-81ee-fb3e9ddd8918",
+          "username": "astraa7",
+          "global_name": "Astraa"
+        },
+        {
           "id": "630d34eb-810c-49d1-96ea-f3c3d610cfd1",
           "username": "e6b63018e",
           "global_name": "TheElectro"
-        },
-        {
-          "id": "7030de2c-f236-4de2-a9bf-5c11a6cd3f4d",
-          "username": "da7584066",
-          "global_name": "Astraa"
         },
         {
           "id": "83a6ddf0-e691-4de9-b7b0-59bc07fbd8fd",
