@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:30:10.601Z",
+  "generatedAt": "2026-12-23T20:17:39.199Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -4648,7 +4648,7 @@
         }
       ],
       "song": 1485273,
-      "edel_enjoyment": 44,
+      "edel_enjoyment": 62.66666667,
       "is_edel_pending": true,
       "gddl_tier": null,
       "nlw_tier": null,
@@ -10370,7 +10370,7 @@
         }
       ],
       "song": 467267,
-      "edel_enjoyment": 70.4,
+      "edel_enjoyment": 63.66666667,
       "is_edel_pending": true,
       "gddl_tier": null,
       "nlw_tier": null,
@@ -12310,7 +12310,7 @@
         }
       ],
       "song": 797578,
-      "edel_enjoyment": 69.42424242,
+      "edel_enjoyment": 70.17647059,
       "is_edel_pending": false,
       "gddl_tier": null,
       "nlw_tier": null,
@@ -15740,7 +15740,7 @@
         }
       ],
       "song": 10003020,
-      "edel_enjoyment": 82.5,
+      "edel_enjoyment": 83.36363636,
       "is_edel_pending": false,
       "gddl_tier": null,
       "nlw_tier": null,
@@ -18805,7 +18805,7 @@
         }
       ],
       "song": null,
-      "edel_enjoyment": 67.4,
+      "edel_enjoyment": 64,
       "is_edel_pending": false,
       "gddl_tier": null,
       "nlw_tier": null,
@@ -20060,7 +20060,7 @@
         }
       ],
       "song": 39464,
-      "edel_enjoyment": 62.625,
+      "edel_enjoyment": 62.7755102,
       "is_edel_pending": false,
       "gddl_tier": null,
       "nlw_tier": null,
