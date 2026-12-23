@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:01:09.155Z",
+  "generatedAt": "2026-12-23T14:30:10.861Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -225884,6 +225884,11 @@
         "date": "2026-12-20",
         "position": 584,
         "reason": "Moved down — Dajski was placed at #46"
+      },
+      {
+        "date": "2026-12-23",
+        "position": 585,
+        "reason": "Moved down — Embolden was placed at #581"
       }
     ],
     "304f0f25-1c21-4c64-b66a-1a0fd4737473": [
@@ -230743,6 +230748,11 @@
         "date": "2026-12-20",
         "position": 601,
         "reason": "Moved down — Dajski was placed at #46"
+      },
+      {
+        "date": "2026-12-23",
+        "position": 602,
+        "reason": "Moved down — Embolden was placed at #581"
       }
     ],
     "2e3ab25d-7517-48f4-a319-0dcaee9dd55e": [
@@ -268875,6 +268885,11 @@
         "date": "2026-12-20",
         "position": 582,
         "reason": "Moved down — Dajski was placed at #46"
+      },
+      {
+        "date": "2026-12-23",
+        "position": 583,
+        "reason": "Moved down — Embolden was placed at #581"
       }
     ],
     "40beee36-4cbd-47df-a936-f6513a2d9ed2": [
@@ -279881,6 +279896,11 @@
         "date": "2026-12-20",
         "position": 659,
         "reason": "Moved down — Dajski was placed at #46"
+      },
+      {
+        "date": "2026-12-23",
+        "position": 660,
+        "reason": "Moved down — Embolden was placed at #581"
       }
     ],
     "6e4aa435-2b39-44c4-9788-396a98487c4d": [
@@ -311630,6 +311650,11 @@
         "date": "2026-12-20",
         "position": 619,
         "reason": "Moved down — Dajski was placed at #46"
+      },
+      {
+        "date": "2026-12-23",
+        "position": 620,
+        "reason": "Moved down — Embolden was placed at #581"
       }
     ],
     "eb481554-c20d-4d2f-8465-054ce87a1a2d": [
@@ -332743,6 +332768,11 @@
         "date": "2026-12-20",
         "position": 786,
         "reason": "Moved down — Dajski was placed at #46"
+      },
+      {
+        "date": "2026-12-23",
+        "position": 787,
+        "reason": "Moved down — Embolden was placed at #581"
       }
     ],
     "01e17fa2-f8e4-4639-b2db-3bac3101846a": [
@@ -376316,6 +376346,16 @@
         "date": "2026-12-20",
         "position": 1420,
         "reason": "Moved down — Dajski was placed at #46"
+      },
+      {
+        "date": "2026-12-23",
+        "position": 1421,
+        "reason": "Moved down — Bl1odb9th was placed at #849"
+      },
+      {
+        "date": "2026-12-23",
+        "position": 1422,
+        "reason": "Moved down — Embolden was placed at #581"
       }
     ],
     "2b21bef2-3eba-489c-bac2-59ff8d74f0e1": [
@@ -436311,6 +436351,7 @@
       "9ee5a3ae-9879-45f7-a6c2-6bda86fa6d2f",
       "de0bec08-d405-4b57-8ce4-953e95a92520",
       "c127a9b9-0fd5-4eb4-8ca5-c09d737ac6a3",
+      "4833a64e-5755-4c30-85d8-bc356894cd51",
       "99d8ef40-6a70-48c9-b391-537e2306bc23",
       "3071446b-01ba-4487-842a-fd33c340a776",
       "87b0b0a1-c13f-4e9e-aa91-224308c81340",
@@ -436579,6 +436620,7 @@
       "7d66d557-cc31-4770-b815-a70dd06fb201",
       "04f03251-e67e-445c-91ca-e59717f5536e",
       "0b64557e-d8ab-4b37-9312-3ede1a09c904",
+      "6526054d-6df3-4fc0-9853-39976a3905fa",
       "12be3e84-3acd-4eba-a15f-5d576069eceb",
       "65733fce-b81c-43c9-bc48-456b53136080",
       "e8c5a8c7-aeaa-4748-8ae8-2f9b8157c83e",
@@ -439629,6 +439671,6 @@
       "b0649255-7eda-4279-900c-7f38f05b935e": "COMPOSITION PAPER",
       "131149d3-0501-4160-af5b-e296bcf5ab77": "Quantum Circles (2P)"
     },
-    "lastEventFingerprint": "2026-12-22T20:34:44.801235Z|80debb17-a030-43c6-9fa1-288c3ad32ccf|{\"Raised\":{\"new_position\":1480,\"old_position\":1493}}"
+    "lastEventFingerprint": "2026-12-23T08:59:58.419193Z|4833a64e-5755-4c30-85d8-bc356894cd51|{\"Placed\":{\"new_position\":581,\"status\":\"MainList\"}}"
   }
 }
