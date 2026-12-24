@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:17:39.199Z",
+  "generatedAt": "2026-12-24T00:26:52.346Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -6693,10 +6693,119 @@
       "custom_copies": []
     },
     {
+      "id": "d79120ff-015e-457f-a164-52e98b40f411",
+      "name": "Subterminal Point",
+      "position": 39,
+      "points": 3501,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 113599729,
+      "two_player": false,
+      "tags": [
+        {
+          "id": "cb2c6069-1491-4560-acae-4af73a133683",
+          "list_id": "classic",
+          "name": "2.2",
+          "description": "Extreme demons released in update 2.2.",
+          "category": "Version"
+        },
+        {
+          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
+          "list_id": "classic",
+          "name": "Long",
+          "description": "Extreme demons that are long in length (1-1:59 minutes).",
+          "category": "Length"
+        },
+        {
+          "id": "52c89b81-c65a-4bfe-99ac-c45249dbb727",
+          "list_id": "classic",
+          "name": "Ship",
+          "description": "Extreme demons that feature mostly ship gameplay.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
+          "list_id": "classic",
+          "name": "Wave",
+          "description": "Extreme demons that feature mostly wave gameplay.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
+          "list_id": "classic",
+          "name": "Chokepoints",
+          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "41e31113-f4df-4947-8565-e4118c264da7",
+          "list_id": "classic",
+          "name": "Slow-Paced",
+          "description": "Extreme demons with slower-paced gameplay.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+          "list_id": "classic",
+          "name": "Timings",
+          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
+          "category": "Gameplay"
+        }
+      ],
+      "song": 783614,
+      "edel_enjoyment": 36.72222222,
+      "is_edel_pending": false,
+      "gddl_tier": null,
+      "nlw_tier": null,
+      "nlw_tier_estimate": null,
+      "description": "Generally underwhelming Trueffet sequel with classic SyQual visuals. Has an incredibly low enjoyment rating with appalling chokepoints and hitboxes, paired with a bubbly song.",
+      "publisher": {
+        "id": "11f6083f-3304-481c-865a-ee4e4d7b31f3",
+        "username": "029747e6b",
+        "global_name": "SyQual"
+      },
+      "verifications": [
+        {
+          "id": "9e5b1428-3986-45d6-9dce-26f41269300b",
+          "submitted_by": {
+            "id": "b8148617-2365-4ecc-91a9-7890965ba275",
+            "username": "pocle",
+            "global_name": "PoCle"
+          },
+          "mobile": false,
+          "video_url": "https://www.youtube.com/watch?v=h2wmRMgACH4",
+          "completion_time_verified": true,
+          "achieved_at": "2024-12-29T10:00:40Z",
+          "hide_video": false,
+          "created_at": "2025-02-23T18:39:15Z",
+          "updated_at": "2025-02-23T18:39:15Z"
+        }
+      ],
+      "creators": [],
+      "updates": [],
+      "packs": [],
+      "custom_copies": [
+        {
+          "list_id": "classic",
+          "id": "b12aaf2e-2e22-4a7c-9172-3f785a491d6c",
+          "level_id": "d79120ff-015e-457f-a164-52e98b40f411",
+          "copy_id": 116291833,
+          "added_by": "975906c7-1e66-45aa-aa00-53095d43e462",
+          "id_types": [
+            "Ldm"
+          ],
+          "status": "Allowed",
+          "published": true,
+          "description": null,
+          "created_at": "2026-02-23T05:05:56.537150Z"
+        }
+      ]
+    },
+    {
       "id": "67708587-274e-4de8-9be9-55385bbcbc9f",
       "name": "Slaughterhouse ",
-      "position": 39,
-      "points": 3500,
+      "position": 40,
+      "points": 3475,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 27690100,
@@ -6973,115 +7082,6 @@
           "published": true,
           "description": null,
           "created_at": "2025-11-09T19:46:49.577669Z"
-        }
-      ]
-    },
-    {
-      "id": "d79120ff-015e-457f-a164-52e98b40f411",
-      "name": "Subterminal Point",
-      "position": 40,
-      "points": 3474,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 113599729,
-      "two_player": false,
-      "tags": [
-        {
-          "id": "cb2c6069-1491-4560-acae-4af73a133683",
-          "list_id": "classic",
-          "name": "2.2",
-          "description": "Extreme demons released in update 2.2.",
-          "category": "Version"
-        },
-        {
-          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
-          "list_id": "classic",
-          "name": "Long",
-          "description": "Extreme demons that are long in length (1-1:59 minutes).",
-          "category": "Length"
-        },
-        {
-          "id": "52c89b81-c65a-4bfe-99ac-c45249dbb727",
-          "list_id": "classic",
-          "name": "Ship",
-          "description": "Extreme demons that feature mostly ship gameplay.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
-          "list_id": "classic",
-          "name": "Wave",
-          "description": "Extreme demons that feature mostly wave gameplay.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
-          "list_id": "classic",
-          "name": "Chokepoints",
-          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "41e31113-f4df-4947-8565-e4118c264da7",
-          "list_id": "classic",
-          "name": "Slow-Paced",
-          "description": "Extreme demons with slower-paced gameplay.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
-          "list_id": "classic",
-          "name": "Timings",
-          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
-          "category": "Gameplay"
-        }
-      ],
-      "song": 783614,
-      "edel_enjoyment": 36.72222222,
-      "is_edel_pending": false,
-      "gddl_tier": null,
-      "nlw_tier": null,
-      "nlw_tier_estimate": null,
-      "description": "Generally underwhelming Trueffet sequel with classic SyQual visuals. Has an incredibly low enjoyment rating with appalling chokepoints and hitboxes, paired with a bubbly song.",
-      "publisher": {
-        "id": "11f6083f-3304-481c-865a-ee4e4d7b31f3",
-        "username": "029747e6b",
-        "global_name": "SyQual"
-      },
-      "verifications": [
-        {
-          "id": "9e5b1428-3986-45d6-9dce-26f41269300b",
-          "submitted_by": {
-            "id": "b8148617-2365-4ecc-91a9-7890965ba275",
-            "username": "pocle",
-            "global_name": "PoCle"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=h2wmRMgACH4",
-          "completion_time_verified": true,
-          "achieved_at": "2024-12-29T10:00:40Z",
-          "hide_video": false,
-          "created_at": "2025-02-23T18:39:15Z",
-          "updated_at": "2025-02-23T18:39:15Z"
-        }
-      ],
-      "creators": [],
-      "updates": [],
-      "packs": [],
-      "custom_copies": [
-        {
-          "list_id": "classic",
-          "id": "b12aaf2e-2e22-4a7c-9172-3f785a491d6c",
-          "level_id": "d79120ff-015e-457f-a164-52e98b40f411",
-          "copy_id": 116291833,
-          "added_by": "975906c7-1e66-45aa-aa00-53095d43e462",
-          "id_types": [
-            "Ldm"
-          ],
-          "status": "Allowed",
-          "published": true,
-          "description": null,
-          "created_at": "2026-02-23T05:05:56.537150Z"
         }
       ]
     },

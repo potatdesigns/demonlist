@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:17:39.357Z",
+  "generatedAt": "2026-12-24T00:26:52.549Z",
   "history": {
     "4ae11fe6-fd93-4a4b-8481-3048d3edf736": [
       {
@@ -373,6 +373,11 @@
         "date": "2026-11-21",
         "position": 39,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-23",
+        "position": 40,
+        "reason": "Swapped with Subterminal Point — moved from #39 to #40"
       }
     ],
     "c9227a33-a5d4-47d3-a025-a07781f228e1": [
@@ -414128,6 +414133,11 @@
         "date": "2026-11-21",
         "position": 40,
         "reason": "Moved down — METROPOLIS was placed at #28"
+      },
+      {
+        "date": "2026-12-23",
+        "position": 39,
+        "reason": "Swapped with Slaughterhouse — moved from #40 to #39"
       }
     ],
     "45036980-77db-4bb5-9720-59ef3001a12e": [
@@ -435809,8 +435819,8 @@
       "1085c65b-4d52-45d0-b7dd-f29e94266f4b",
       "24d0f430-f42f-45b9-af35-b6eea34be7df",
       "68de8323-1894-46b9-9d39-cda105d81155",
-      "67708587-274e-4de8-9be9-55385bbcbc9f",
       "d79120ff-015e-457f-a164-52e98b40f411",
+      "67708587-274e-4de8-9be9-55385bbcbc9f",
       "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
       "8bc567c3-7110-499a-b4bf-d0c5a2d5ac7c",
       "92b9d057-f34a-4358-820e-f8bb0af88a43",
@@ -439671,6 +439681,6 @@
       "b0649255-7eda-4279-900c-7f38f05b935e": "COMPOSITION PAPER",
       "131149d3-0501-4160-af5b-e296bcf5ab77": "Quantum Circles (2P)"
     },
-    "lastEventFingerprint": "2026-12-23T16:06:44.080842Z|b77a48c0-e68e-4d64-9aa1-77c2c856c5ea|{\"Raised\":{\"new_position\":1509,\"old_position\":1511}}"
+    "lastEventFingerprint": "2026-12-23T22:16:12.967717Z|d79120ff-015e-457f-a164-52e98b40f411|{\"Swapped\":{\"upper_position\":39,\"upper_level\":{\"id\":\"d79120ff-015e-457f-a164-52e98b40f411\",\"name\":\"Subterminal Point\",\"level_id\":113599729,\"two_player\":false},\"other_level\":{\"id\":\"67708587-274e-4de8-9be9-55385bbcbc9f\",\"name\":\"Slaughterhouse \",\"level_id\":27690100,\"two_player\":false}}}"
   }
 }
