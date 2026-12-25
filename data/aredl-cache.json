@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:56:46.996Z",
+  "generatedAt": "2026-12-25T00:58:01.819Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -539,7 +539,7 @@
       "song": 489111,
       "edel_enjoyment": 42.5,
       "is_edel_pending": true,
-      "gddl_tier": null,
+      "gddl_tier": 39,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "An official sequel to Thinking Space and former top 1. Unlike the original, its decoration is in a glow design style, but it's more similar in gameplay as it has several gameplay references to the original and is also extremely end carried. The first top 1 in many years that was not built intentionally to be top 1.",
@@ -870,6 +870,13 @@
           "category": "Gamemode"
         },
         {
+          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
+          "list_id": "classic",
+          "name": "Chokepoints",
+          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
+          "category": "Gameplay"
+        },
+        {
           "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
           "list_id": "classic",
           "name": "Fast-Paced",
@@ -877,10 +884,31 @@
           "category": "Gameplay"
         },
         {
+          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
+          "list_id": "classic",
+          "name": "High CPS",
+          "description": "Extreme demons requiring a high number of clicks per second.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
+          "list_id": "classic",
+          "name": "Learny",
+          "description": "Extreme demons that take longer than usual to memorize.",
+          "category": "Gameplay"
+        },
+        {
           "id": "ea20e1e4-2954-4511-ad58-6082931302bf",
           "list_id": "classic",
           "name": "Nerve Control",
           "description": "Extreme demons that challenge a player’s ability to stay calm near the end.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+          "list_id": "classic",
+          "name": "Timings",
+          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
           "category": "Gameplay"
         }
       ],
@@ -2828,7 +2856,7 @@
       "song": 99477,
       "edel_enjoyment": 41.91666667,
       "is_edel_pending": false,
-      "gddl_tier": null,
+      "gddl_tier": 39,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "The hardest endurance level in Geometry Dash, featuring over 7 minutes of simple yet brutal 1.0 cube timings. Its difficulty balancing and specific skillset have lead it to being very accessible for a top level. Despite its simple 1.0 aesthetic, its technically impressive background effect involved the usage of third party software developed by Absolute.",
@@ -3126,7 +3154,7 @@
       "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
       "name": "KILLSTEALER",
       "position": 17,
-      "points": 4207,
+      "points": 4208,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 138781722,
@@ -3154,6 +3182,13 @@
           "category": "Gamemode"
         },
         {
+          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
+          "list_id": "classic",
+          "name": "Chokepoints",
+          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
+          "category": "Gameplay"
+        },
+        {
           "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
           "list_id": "classic",
           "name": "Fast-Paced",
@@ -3173,10 +3208,17 @@
           "name": "Nerve Control",
           "description": "Extreme demons that challenge a player’s ability to stay calm near the end.",
           "category": "Gameplay"
+        },
+        {
+          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+          "list_id": "classic",
+          "name": "Timings",
+          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
+          "category": "Gameplay"
         }
       ],
       "song": null,
-      "edel_enjoyment": 76.33333333,
+      "edel_enjoyment": 58.5,
       "is_edel_pending": true,
       "gddl_tier": 39,
       "nlw_tier": null,
@@ -3384,7 +3426,7 @@
       "id": "596c8672-afa6-43c3-83f2-2078756a0554",
       "name": "Subsuming Vortex",
       "position": 18,
-      "points": 4168,
+      "points": 4169,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 127997391,
@@ -3416,6 +3458,27 @@
           "list_id": "classic",
           "name": "Chokepoints",
           "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
+          "list_id": "classic",
+          "name": "Fast-Paced",
+          "description": "Extreme demons with fast-paced gameplay.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ea20e1e4-2954-4511-ad58-6082931302bf",
+          "list_id": "classic",
+          "name": "Nerve Control",
+          "description": "Extreme demons that challenge a player’s ability to stay calm near the end.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "1126a7d5-658a-4b03-91cb-698160156bbc",
+          "list_id": "classic",
+          "name": "Unbalanced",
+          "description": "Extreme demons with particularly difficult sections that are hard to pass.",
           "category": "Gameplay"
         },
         {
@@ -4648,7 +4711,7 @@
         }
       ],
       "song": 1485273,
-      "edel_enjoyment": 62.66666667,
+      "edel_enjoyment": 72,
       "is_edel_pending": true,
       "gddl_tier": null,
       "nlw_tier": null,
@@ -4906,7 +4969,7 @@
       "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
       "name": "METROPOLIS",
       "position": 28,
-      "points": 3815,
+      "points": 3816,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 144560194,
@@ -4938,6 +5001,13 @@
           "list_id": "classic",
           "name": "Gimmicky",
           "description": "Extreme demons with unconventional or unique gameplay mechanics.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
+          "list_id": "classic",
+          "name": "Learny",
+          "description": "Extreme demons that take longer than usual to memorize.",
           "category": "Gameplay"
         },
         {
@@ -5340,7 +5410,7 @@
       "song": 1304920,
       "edel_enjoyment": 76.55555556,
       "is_edel_pending": false,
-      "gddl_tier": null,
+      "gddl_tier": 38,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "White, orange and black effect level with plenty of lore and an entire poem within it. Includes some incredibly unorthodox gameplay. The level's song was also created by the creator, Arraegen, specifically for this project.",
@@ -6142,7 +6212,7 @@
       "song": 404997,
       "edel_enjoyment": 78,
       "is_edel_pending": true,
-      "gddl_tier": null,
+      "gddl_tier": 38,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "Initially a top 10 made without spikes and entirely dual gameplay that avoids speed changes. The verifier somehow fluked the level from 78%.",
@@ -8332,7 +8402,7 @@
       "song": null,
       "edel_enjoyment": 68.14285714,
       "is_edel_pending": false,
-      "gddl_tier": null,
+      "gddl_tier": 37,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "",
@@ -13806,7 +13876,7 @@
         }
       ],
       "song": 493898,
-      "edel_enjoyment": 68.35294118,
+      "edel_enjoyment": 64.14285714,
       "is_edel_pending": false,
       "gddl_tier": null,
       "nlw_tier": null,
@@ -21855,7 +21925,7 @@
         }
       ],
       "song": 638150,
-      "edel_enjoyment": 74.43859649,
+      "edel_enjoyment": 74.87931034,
       "is_edel_pending": false,
       "gddl_tier": null,
       "nlw_tier": null,
@@ -23779,7 +23849,7 @@
       "song": null,
       "edel_enjoyment": 51.42857143,
       "is_edel_pending": false,
-      "gddl_tier": null,
+      "gddl_tier": 34,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "An entirely Korean megacollab with a blue colour scheme and very difficult flow gameplay. Each part is distinctive with various decoration and gameplay styles as with many Korean collabs, with chokepoints found towards the middle third of the level. The first list level to use a song from the game's built-in NCS music library.",
