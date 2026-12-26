@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:15:06.556Z",
+  "generatedAt": "2026-12-26T12:18:11.074Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -13145,14 +13145,6 @@
           "verified": false
         },
         {
-          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
-          "levelName": "The Golden",
-          "position": 124,
-          "achievedAt": "2026-11-04T00:08:41Z",
-          "videoUrl": "https://www.youtube.com/watch?v=xNav3ENzciE",
-          "verified": false
-        },
-        {
           "levelId": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
           "levelName": "UNKNOWN",
           "position": 135,
@@ -18582,6 +18574,59 @@
           "position": 114,
           "achievedAt": "2026-08-31T22:01:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=LkEPkgSvd_Y",
+          "verified": false
+        }
+      ]
+    },
+    "b3d6b4a4-88b2-4dd9-bee9-46fa7cd2333e": {
+      "name": "nik14k",
+      "levels": [
+        {
+          "levelId": "4ae11fe6-fd93-4a4b-8481-3048d3edf736",
+          "levelName": "Acheron",
+          "position": 27,
+          "achievedAt": "2026-12-23T22:51:38Z",
+          "videoUrl": "https://www.youtube.com/watch?v=oJ9gvkBx5os",
+          "verified": false
+        },
+        {
+          "levelId": "68f7dca1-2735-431b-84f5-5fe940e27da8",
+          "levelName": "Fracture",
+          "position": 65,
+          "achievedAt": "2026-09-04T23:37:21Z",
+          "videoUrl": "https://www.youtube.com/watch?v=8n3eytrHLeA",
+          "verified": false
+        },
+        {
+          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+          "levelName": "Tartarus",
+          "position": 114,
+          "achievedAt": "2025-05-25T11:42:47Z",
+          "videoUrl": "https://www.youtube.com/watch?v=8e-6TjKJrBI",
+          "verified": false
+        },
+        {
+          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
+          "levelName": "The Golden",
+          "position": 124,
+          "achievedAt": "2025-03-08T23:39:51Z",
+          "videoUrl": "https://www.youtube.com/watch?v=2r-3Vmo5ef8",
+          "verified": false
+        },
+        {
+          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
+          "levelName": "Oblivion",
+          "position": 126,
+          "achievedAt": "2025-09-04T21:16:13Z",
+          "videoUrl": "https://www.youtube.com/watch?v=kTKH5GTfd4Y",
+          "verified": false
+        },
+        {
+          "levelId": "aa141ae4-eb2e-4fa2-a26b-a244d070e54b",
+          "levelName": "Verdant Landscape",
+          "position": 131,
+          "achievedAt": "2025-01-21T19:04:32Z",
+          "videoUrl": "https://www.youtube.com/watch?v=a5G1IAtnLA4",
           "verified": false
         }
       ]
@@ -24418,6 +24463,14 @@
           "position": 114,
           "achievedAt": "2022-10-14T00:52:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=AqF8Z6AAZGk",
+          "verified": false
+        },
+        {
+          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
+          "levelName": "The Golden",
+          "position": 124,
+          "achievedAt": "2026-10-17T07:10:31Z",
+          "videoUrl": "https://www.youtube.com/watch?v=SvPyEkezQkU",
           "verified": false
         },
         {
@@ -31565,6 +31618,43 @@
           "position": 103,
           "achievedAt": "2026-08-17T07:04:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=_zUhshSPlzw",
+          "verified": false
+        }
+      ]
+    },
+    "74f40c8f-806e-4073-b4e1-80181382bb2c": {
+      "name": "JV",
+      "levels": [
+        {
+          "levelId": "67708587-274e-4de8-9be9-55385bbcbc9f",
+          "levelName": "Slaughterhouse ",
+          "position": 40,
+          "achievedAt": "2026-12-23T01:14:35Z",
+          "videoUrl": "https://www.youtube.com/watch?v=JFX5-LCv3Do",
+          "verified": false
+        },
+        {
+          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
+          "levelName": "Shukketsu",
+          "position": 138,
+          "achievedAt": "2026-06-25T20:44:30Z",
+          "videoUrl": "https://www.youtube.com/watch?v=93nTbAjAEk0",
+          "verified": false
+        },
+        {
+          "levelId": "da77ff62-f03a-40e5-a11c-4753ea7f568a",
+          "levelName": "Critical Heat",
+          "position": 142,
+          "achievedAt": "2026-10-09T14:56:32Z",
+          "videoUrl": "https://www.youtube.com/watch?v=YyINiiTL2qw",
+          "verified": false
+        },
+        {
+          "levelId": "e8324cab-fc88-47c0-993d-87ce9de64a00",
+          "levelName": "paranoia (amplitron)",
+          "position": 148,
+          "achievedAt": "2026-12-02T20:19:31Z",
+          "videoUrl": "https://www.youtube.com/watch?v=wcXKZVleSoA",
           "verified": false
         }
       ]
@@ -42479,51 +42569,6 @@
           "position": 148,
           "achievedAt": "2026-06-09T00:15:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=nBXs0BVHDBY",
-          "verified": false
-        }
-      ]
-    },
-    "b3d6b4a4-88b2-4dd9-bee9-46fa7cd2333e": {
-      "name": "nik14k",
-      "levels": [
-        {
-          "levelId": "68f7dca1-2735-431b-84f5-5fe940e27da8",
-          "levelName": "Fracture",
-          "position": 65,
-          "achievedAt": "2026-09-04T23:37:21Z",
-          "videoUrl": "https://www.youtube.com/watch?v=8n3eytrHLeA",
-          "verified": false
-        },
-        {
-          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
-          "levelName": "Tartarus",
-          "position": 114,
-          "achievedAt": "2025-05-25T11:42:47Z",
-          "videoUrl": "https://www.youtube.com/watch?v=8e-6TjKJrBI",
-          "verified": false
-        },
-        {
-          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
-          "levelName": "The Golden",
-          "position": 124,
-          "achievedAt": "2025-03-08T23:39:51Z",
-          "videoUrl": "https://www.youtube.com/watch?v=2r-3Vmo5ef8",
-          "verified": false
-        },
-        {
-          "levelId": "c18ebb6c-e93d-4fe3-982f-1ca7ba4b5376",
-          "levelName": "Oblivion",
-          "position": 126,
-          "achievedAt": "2025-09-04T21:16:13Z",
-          "videoUrl": "https://www.youtube.com/watch?v=kTKH5GTfd4Y",
-          "verified": false
-        },
-        {
-          "levelId": "aa141ae4-eb2e-4fa2-a26b-a244d070e54b",
-          "levelName": "Verdant Landscape",
-          "position": 131,
-          "achievedAt": "2025-01-21T19:04:32Z",
-          "videoUrl": "https://www.youtube.com/watch?v=a5G1IAtnLA4",
           "verified": false
         }
       ]
@@ -70933,35 +70978,6 @@
           "position": 138,
           "achievedAt": "2026-06-10T12:05:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=HuR8xWY9QVU",
-          "verified": false
-        }
-      ]
-    },
-    "74f40c8f-806e-4073-b4e1-80181382bb2c": {
-      "name": "JV",
-      "levels": [
-        {
-          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
-          "levelName": "Shukketsu",
-          "position": 138,
-          "achievedAt": "2026-06-25T20:44:30Z",
-          "videoUrl": "https://www.youtube.com/watch?v=93nTbAjAEk0",
-          "verified": false
-        },
-        {
-          "levelId": "da77ff62-f03a-40e5-a11c-4753ea7f568a",
-          "levelName": "Critical Heat",
-          "position": 142,
-          "achievedAt": "2026-10-09T14:56:32Z",
-          "videoUrl": "https://www.youtube.com/watch?v=YyINiiTL2qw",
-          "verified": false
-        },
-        {
-          "levelId": "e8324cab-fc88-47c0-993d-87ce9de64a00",
-          "levelName": "paranoia (amplitron)",
-          "position": 148,
-          "achievedAt": "2026-12-02T20:19:31Z",
-          "videoUrl": "https://www.youtube.com/watch?v=wcXKZVleSoA",
           "verified": false
         }
       ]
