@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:32:02.673Z",
+  "generatedAt": "2026-12-27T02:05:37.194Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -11299,7 +11299,7 @@
       "id": "c40aeba7-841e-47e8-8c05-9e02dddedb83",
       "name": "Loops of Fury",
       "position": 64,
-      "points": 2965,
+      "points": 2966,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 126571887,
@@ -11382,7 +11382,7 @@
       "gddl_tier": 37,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
-      "description": "Grayscale effect level that contains sections where the gameplay loops several times over (hence its name). Has a very chokeable ending.",
+      "description": "A grayscale effect level featuring many looping gameplay segments. The level is made in dedication to Enfur's dad, who unfortunately suffered a brain injury in late 2020. Many of the effects throughout the level mirror how his dad's life was for the years following. Contains an extremely chokable ending.",
       "publisher": {
         "id": "3bcbd3fc-29f1-4bfa-bcfb-08bdb624dcc2",
         "username": "enfur",
