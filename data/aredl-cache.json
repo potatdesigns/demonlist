@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:47:41.955Z",
+  "generatedAt": "2026-12-28T08:59:06.322Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -17124,129 +17124,10 @@
       ]
     },
     {
-      "id": "d7373b5b-fa60-4b67-9683-cf3c1f088a8d",
-      "name": "Climax",
-      "position": 98,
-      "points": 2473,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 95049815,
-      "two_player": false,
-      "tags": [
-        {
-          "id": "8ef590da-0cb1-4da8-89c3-b7318067d2da",
-          "list_id": "classic",
-          "name": "2.1",
-          "description": "Extreme demons released in update 2.1.",
-          "category": "Version"
-        },
-        {
-          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
-          "list_id": "classic",
-          "name": "Long",
-          "description": "Extreme demons that are long in length (1-1:59 minutes).",
-          "category": "Length"
-        },
-        {
-          "id": "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
-          "list_id": "classic",
-          "name": "Overall",
-          "description": "Extreme demons with a balanced mix of all gameplay types.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
-          "list_id": "classic",
-          "name": "Chokepoints",
-          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "ea3f89d3-d9d7-422a-b5c0-2f1639074a69",
-          "list_id": "classic",
-          "name": "Clicksync",
-          "description": "Extreme demons with gameplay synced to the music.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "ceef3cf5-9449-4736-93e5-bc5f267a1ffc",
-          "list_id": "classic",
-          "name": "Duals",
-          "description": "Extreme demons that feature mostly dual gameplay.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
-          "list_id": "classic",
-          "name": "Fast-Paced",
-          "description": "Extreme demons with fast-paced gameplay.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "a062e9a5-58de-4405-b285-1fd35e87e117",
-          "list_id": "classic",
-          "name": "Flow",
-          "description": "Extreme demons where the gameplay flows well with the music.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
-          "list_id": "classic",
-          "name": "High CPS",
-          "description": "Extreme demons requiring a high number of clicks per second.",
-          "category": "Gameplay"
-        }
-      ],
-      "song": 905108,
-      "edel_enjoyment": 48.58823529,
-      "is_edel_pending": false,
-      "gddl_tier": 36,
-      "nlw_tier": null,
-      "nlw_tier_estimate": null,
-      "description": "Typical purple glow-flow extreme heavily inspired by Kyouki, using the same song.",
-      "publisher": {
-        "id": "5fa42946-e1eb-4e15-8d34-3aa39f70e8d7",
-        "username": "2ab6a60cf",
-        "global_name": "HushLC"
-      },
-      "verifications": [
-        {
-          "id": "c1461ab7-bcc6-4a31-8810-6cf562ba0407",
-          "submitted_by": {
-            "id": "bcca37c2-91c9-4482-b251-e93039f91d7d",
-            "username": "wwa_06",
-            "global_name": "Wain"
-          },
-          "mobile": false,
-          "video_url": "https://www.youtube.com/watch?v=E4ppq2WeAAs",
-          "completion_time_verified": true,
-          "achieved_at": "2023-10-02T10:25:08Z",
-          "hide_video": false,
-          "created_at": "2023-11-21T01:59:43Z",
-          "updated_at": "2023-11-21T01:59:43Z"
-        }
-      ],
-      "creators": [
-        {
-          "id": "5fa42946-e1eb-4e15-8d34-3aa39f70e8d7",
-          "username": "2ab6a60cf",
-          "global_name": "HushLC"
-        },
-        {
-          "id": "bcca37c2-91c9-4482-b251-e93039f91d7d",
-          "username": "wwa_06",
-          "global_name": "Wain"
-        }
-      ],
-      "updates": [],
-      "packs": [],
-      "custom_copies": []
-    },
-    {
       "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
       "name": "ORDINARY",
-      "position": 99,
-      "points": 2461,
+      "position": 98,
+      "points": 2473,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 105593215,
@@ -17411,6 +17292,125 @@
           "created_at": "2026-11-09T22:06:42.711712Z"
         }
       ]
+    },
+    {
+      "id": "d7373b5b-fa60-4b67-9683-cf3c1f088a8d",
+      "name": "Climax",
+      "position": 99,
+      "points": 2461,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 95049815,
+      "two_player": false,
+      "tags": [
+        {
+          "id": "8ef590da-0cb1-4da8-89c3-b7318067d2da",
+          "list_id": "classic",
+          "name": "2.1",
+          "description": "Extreme demons released in update 2.1.",
+          "category": "Version"
+        },
+        {
+          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
+          "list_id": "classic",
+          "name": "Long",
+          "description": "Extreme demons that are long in length (1-1:59 minutes).",
+          "category": "Length"
+        },
+        {
+          "id": "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
+          "list_id": "classic",
+          "name": "Overall",
+          "description": "Extreme demons with a balanced mix of all gameplay types.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
+          "list_id": "classic",
+          "name": "Chokepoints",
+          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ea3f89d3-d9d7-422a-b5c0-2f1639074a69",
+          "list_id": "classic",
+          "name": "Clicksync",
+          "description": "Extreme demons with gameplay synced to the music.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ceef3cf5-9449-4736-93e5-bc5f267a1ffc",
+          "list_id": "classic",
+          "name": "Duals",
+          "description": "Extreme demons that feature mostly dual gameplay.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
+          "list_id": "classic",
+          "name": "Fast-Paced",
+          "description": "Extreme demons with fast-paced gameplay.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "a062e9a5-58de-4405-b285-1fd35e87e117",
+          "list_id": "classic",
+          "name": "Flow",
+          "description": "Extreme demons where the gameplay flows well with the music.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
+          "list_id": "classic",
+          "name": "High CPS",
+          "description": "Extreme demons requiring a high number of clicks per second.",
+          "category": "Gameplay"
+        }
+      ],
+      "song": 905108,
+      "edel_enjoyment": 48.58823529,
+      "is_edel_pending": false,
+      "gddl_tier": 36,
+      "nlw_tier": null,
+      "nlw_tier_estimate": null,
+      "description": "Typical purple glow-flow extreme heavily inspired by Kyouki, using the same song.",
+      "publisher": {
+        "id": "5fa42946-e1eb-4e15-8d34-3aa39f70e8d7",
+        "username": "2ab6a60cf",
+        "global_name": "HushLC"
+      },
+      "verifications": [
+        {
+          "id": "c1461ab7-bcc6-4a31-8810-6cf562ba0407",
+          "submitted_by": {
+            "id": "bcca37c2-91c9-4482-b251-e93039f91d7d",
+            "username": "wwa_06",
+            "global_name": "Wain"
+          },
+          "mobile": false,
+          "video_url": "https://www.youtube.com/watch?v=E4ppq2WeAAs",
+          "completion_time_verified": true,
+          "achieved_at": "2023-10-02T10:25:08Z",
+          "hide_video": false,
+          "created_at": "2023-11-21T01:59:43Z",
+          "updated_at": "2023-11-21T01:59:43Z"
+        }
+      ],
+      "creators": [
+        {
+          "id": "5fa42946-e1eb-4e15-8d34-3aa39f70e8d7",
+          "username": "2ab6a60cf",
+          "global_name": "HushLC"
+        },
+        {
+          "id": "bcca37c2-91c9-4482-b251-e93039f91d7d",
+          "username": "wwa_06",
+          "global_name": "Wain"
+        }
+      ],
+      "updates": [],
+      "packs": [],
+      "custom_copies": []
     },
     {
       "id": "9484f345-fbfb-4d82-bb6b-faa642aa3d80",
