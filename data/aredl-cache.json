@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:41:10.387Z",
+  "generatedAt": "2026-12-29T04:03:18.854Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -16555,17 +16555,17 @@
       "id": "9e4fe89f-e634-41f6-a1d7-c388d426856b",
       "name": "Decks Dark",
       "position": 95,
-      "points": 2509,
+      "points": 2513,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 95719795,
       "two_player": false,
       "tags": [
         {
-          "id": "cb2c6069-1491-4560-acae-4af73a133683",
+          "id": "8ef590da-0cb1-4da8-89c3-b7318067d2da",
           "list_id": "classic",
-          "name": "2.2",
-          "description": "Extreme demons released in update 2.2.",
+          "name": "2.1",
+          "description": "Extreme demons released in update 2.1.",
           "category": "Version"
         },
         {
@@ -24908,17 +24908,17 @@
       "id": "0ccd1fd2-5803-44b4-8ce3-bd749907e748",
       "name": "Crystal Crusher (Solo)",
       "position": 145,
-      "points": 2020,
+      "points": 2024,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 93732702,
       "two_player": false,
       "tags": [
         {
-          "id": "cb2c6069-1491-4560-acae-4af73a133683",
+          "id": "8ef590da-0cb1-4da8-89c3-b7318067d2da",
           "list_id": "classic",
-          "name": "2.2",
-          "description": "Extreme demons released in update 2.2.",
+          "name": "2.1",
+          "description": "Extreme demons released in update 2.1.",
           "category": "Version"
         },
         {
