@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:42:33.335Z",
+  "generatedAt": "2026-12-29T02:41:10.387Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -818,9 +818,9 @@
           "global_name": "IvashkaUA"
         },
         {
-          "id": "cbd22908-3eaf-4a82-b705-641d49952a02",
-          "username": "697033eba",
-          "global_name": "BeClaNin0"
+          "id": "fd44ef3c-94e9-4bd8-87f9-853d022439f6",
+          "username": "beclanin0",
+          "global_name": "BeClan"
         }
       ],
       "updates": [],
@@ -23322,10 +23322,108 @@
       ]
     },
     {
-      "id": "d53edfd9-3a71-48f4-8c44-862cd83fccf3",
-      "name": "Checked Steam",
+      "id": "b158e365-0f31-485e-816d-be35f8623bf2",
+      "name": "idontknowwhatthisis",
       "position": 134,
       "points": 2110,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 137334994,
+      "two_player": false,
+      "tags": [
+        {
+          "id": "cb2c6069-1491-4560-acae-4af73a133683",
+          "list_id": "classic",
+          "name": "2.2",
+          "description": "Extreme demons released in update 2.2.",
+          "category": "Version"
+        },
+        {
+          "id": "2f0b395c-56de-4adc-8fa5-4680e4782144",
+          "list_id": "classic",
+          "name": "Medium",
+          "description": "Extreme demons that are medium in length (30-59 seconds).",
+          "category": "Length"
+        },
+        {
+          "id": "87f40027-6d99-42aa-8d47-e98b1872f310",
+          "list_id": "classic",
+          "name": "Ball",
+          "description": "Extreme demons that feature mostly ball gameplay.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "41e31113-f4df-4947-8565-e4118c264da7",
+          "list_id": "classic",
+          "name": "Slow-Paced",
+          "description": "Extreme demons with slower-paced gameplay.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+          "list_id": "classic",
+          "name": "Timings",
+          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
+          "category": "Gameplay"
+        },
+        {
+          "id": "fbd44034-9db7-46bf-b283-2daa384b6af0",
+          "list_id": "classic",
+          "name": "NONG",
+          "description": "Extreme demons that use songs not found on Newgrounds.",
+          "category": "Other"
+        }
+      ],
+      "song": null,
+      "edel_enjoyment": 52.2,
+      "is_edel_pending": true,
+      "gddl_tier": null,
+      "nlw_tier": null,
+      "nlw_tier_estimate": null,
+      "description": "Cozy and relaxing audiovisual level with extremely intimidating gameplay. While it's very short, it has a high degree of compressed difficulty throughout all of it's sections, as well as featuring some gimmicks like a ship made of blue orbs and a ball using the block-climbing bug via double clicks. It was one of those levels that was considered not to be list worthy until the first victor came some time later.",
+      "publisher": {
+        "id": "69394575-3534-49bf-8dab-f9c34be511e6",
+        "username": "yelda_gd",
+        "global_name": "YeldA"
+      },
+      "verifications": [
+        {
+          "id": "2f973e49-4950-44da-b4a6-8d75a13558e2",
+          "submitted_by": {
+            "id": "69394575-3534-49bf-8dab-f9c34be511e6",
+            "username": "yelda_gd",
+            "global_name": "YeldA"
+          },
+          "mobile": false,
+          "video_url": "https://youtu.be/Dg9Q6s8EOlg?si=uJNh7Kx0dJ2PdbAu",
+          "completion_time_verified": true,
+          "achieved_at": "2026-04-04T10:30:13Z",
+          "hide_video": false,
+          "created_at": "2026-07-29T21:49:47.143269Z",
+          "updated_at": "2026-07-29T21:49:47.143269Z"
+        }
+      ],
+      "creators": [
+        {
+          "id": "327368d8-9ca7-4298-ac12-4701f0e567ff",
+          "username": "0e6f5413b",
+          "global_name": "puhyuu"
+        },
+        {
+          "id": "69394575-3534-49bf-8dab-f9c34be511e6",
+          "username": "yelda_gd",
+          "global_name": "YeldA"
+        }
+      ],
+      "updates": [],
+      "packs": [],
+      "custom_copies": []
+    },
+    {
+      "id": "d53edfd9-3a71-48f4-8c44-862cd83fccf3",
+      "name": "Checked Steam",
+      "position": 135,
+      "points": 2102,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 105748155,
@@ -23418,8 +23516,8 @@
     {
       "id": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
       "name": "UNKNOWN",
-      "position": 135,
-      "points": 2102,
+      "position": 136,
+      "points": 2093,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 88203501,
@@ -23737,8 +23835,8 @@
     {
       "id": "e1ac9cab-8dd7-438e-98c9-fd844b1f3da3",
       "name": "SPIRIT OVERCLOCK",
-      "position": 136,
-      "points": 2093,
+      "position": 137,
+      "points": 2085,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 132751236,
@@ -23810,8 +23908,8 @@
     {
       "id": "2f954949-01cb-4946-be55-a8cb76b04794",
       "name": "azure blast",
-      "position": 137,
-      "points": 2085,
+      "position": 138,
+      "points": 2077,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 120060187,
@@ -23963,8 +24061,8 @@
     {
       "id": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
       "name": "Shukketsu",
-      "position": 138,
-      "points": 2077,
+      "position": 139,
+      "points": 2068,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 75286957,
@@ -24119,8 +24217,8 @@
     {
       "id": "05c75b96-b138-47d7-847d-c13fb2650a41",
       "name": "Breakcore",
-      "position": 139,
-      "points": 2068,
+      "position": 140,
+      "points": 2060,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 123674931,
@@ -24213,104 +24311,6 @@
         }
       ],
       "creators": [],
-      "updates": [],
-      "packs": [],
-      "custom_copies": []
-    },
-    {
-      "id": "b158e365-0f31-485e-816d-be35f8623bf2",
-      "name": "idontknowwhatthisis",
-      "position": 140,
-      "points": 2060,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 137334994,
-      "two_player": false,
-      "tags": [
-        {
-          "id": "cb2c6069-1491-4560-acae-4af73a133683",
-          "list_id": "classic",
-          "name": "2.2",
-          "description": "Extreme demons released in update 2.2.",
-          "category": "Version"
-        },
-        {
-          "id": "2f0b395c-56de-4adc-8fa5-4680e4782144",
-          "list_id": "classic",
-          "name": "Medium",
-          "description": "Extreme demons that are medium in length (30-59 seconds).",
-          "category": "Length"
-        },
-        {
-          "id": "87f40027-6d99-42aa-8d47-e98b1872f310",
-          "list_id": "classic",
-          "name": "Ball",
-          "description": "Extreme demons that feature mostly ball gameplay.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "41e31113-f4df-4947-8565-e4118c264da7",
-          "list_id": "classic",
-          "name": "Slow-Paced",
-          "description": "Extreme demons with slower-paced gameplay.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
-          "list_id": "classic",
-          "name": "Timings",
-          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
-          "category": "Gameplay"
-        },
-        {
-          "id": "fbd44034-9db7-46bf-b283-2daa384b6af0",
-          "list_id": "classic",
-          "name": "NONG",
-          "description": "Extreme demons that use songs not found on Newgrounds.",
-          "category": "Other"
-        }
-      ],
-      "song": null,
-      "edel_enjoyment": 52.2,
-      "is_edel_pending": true,
-      "gddl_tier": null,
-      "nlw_tier": null,
-      "nlw_tier_estimate": null,
-      "description": "Cozy and relaxing audiovisual level with extremely intimidating gameplay. While it's very short, it has a high degree of compressed difficulty throughout all of it's sections, as well as featuring some gimmicks like a ship made of blue orbs and a ball using the block-climbing bug via double clicks. It was one of those levels that was considered not to be list worthy until the first victor came some time later.",
-      "publisher": {
-        "id": "69394575-3534-49bf-8dab-f9c34be511e6",
-        "username": "yelda_gd",
-        "global_name": "YeldA"
-      },
-      "verifications": [
-        {
-          "id": "2f973e49-4950-44da-b4a6-8d75a13558e2",
-          "submitted_by": {
-            "id": "69394575-3534-49bf-8dab-f9c34be511e6",
-            "username": "yelda_gd",
-            "global_name": "YeldA"
-          },
-          "mobile": false,
-          "video_url": "https://youtu.be/Dg9Q6s8EOlg?si=uJNh7Kx0dJ2PdbAu",
-          "completion_time_verified": true,
-          "achieved_at": "2026-04-04T10:30:13Z",
-          "hide_video": false,
-          "created_at": "2026-07-29T21:49:47.143269Z",
-          "updated_at": "2026-07-29T21:49:47.143269Z"
-        }
-      ],
-      "creators": [
-        {
-          "id": "327368d8-9ca7-4298-ac12-4701f0e567ff",
-          "username": "0e6f5413b",
-          "global_name": "puhyuu"
-        },
-        {
-          "id": "69394575-3534-49bf-8dab-f9c34be511e6",
-          "username": "yelda_gd",
-          "global_name": "YeldA"
-        }
-      ],
       "updates": [],
       "packs": [],
       "custom_copies": []
