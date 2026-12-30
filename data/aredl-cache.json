@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:00:33.805Z",
+  "generatedAt": "2026-12-30T04:59:49.424Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -73,6 +73,13 @@
           "name": "Timings",
           "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
           "category": "Gameplay"
+        },
+        {
+          "id": "4e2d5e89-a95f-4804-b9b0-d9e02977b2f6",
+          "list_id": "classic",
+          "name": "2P",
+          "description": "Extreme demons designed for two players.",
+          "category": "Other"
         }
       ],
       "song": 482872,
@@ -8810,11 +8817,6 @@
           "global_name": "Bittersweet"
         },
         {
-          "id": "746ff7d8-d849-406c-895b-54f6214994db",
-          "username": "69894b23f",
-          "global_name": "Zeroya"
-        },
-        {
           "id": "760124d8-4084-4051-aa16-f81f14622699",
           "username": "zzbray",
           "global_name": "zBray"
@@ -9005,6 +9007,11 @@
           "global_name": "haizenberg"
         },
         {
+          "id": "dce12602-fd43-4b16-bc78-340bec91c3f0",
+          "username": "zeroya",
+          "global_name": "zer ❤"
+        },
+        {
           "id": "e2594731-d1d6-459f-966e-bd790d24135f",
           "username": "da4d64c52",
           "global_name": "Yoppe"
@@ -9147,7 +9154,7 @@
         }
       ],
       "song": null,
-      "edel_enjoyment": 34,
+      "edel_enjoyment": 41,
       "is_edel_pending": false,
       "gddl_tier": 37,
       "nlw_tier": null,
@@ -12028,10 +12035,146 @@
       "custom_copies": []
     },
     {
-      "id": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
-      "name": "Deadlier Clubstep",
+      "id": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+      "name": "Stellar Night",
       "position": 69,
       "points": 2884,
+      "status": "MainList",
+      "requires_raw_footage": false,
+      "level_id": 83244159,
+      "two_player": false,
+      "tags": [
+        {
+          "id": "8ef590da-0cb1-4da8-89c3-b7318067d2da",
+          "list_id": "classic",
+          "name": "2.1",
+          "description": "Extreme demons released in update 2.1.",
+          "category": "Version"
+        },
+        {
+          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
+          "list_id": "classic",
+          "name": "Long",
+          "description": "Extreme demons that are long in length (1-1:59 minutes).",
+          "category": "Length"
+        },
+        {
+          "id": "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
+          "list_id": "classic",
+          "name": "Overall",
+          "description": "Extreme demons with a balanced mix of all gameplay types.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "52c89b81-c65a-4bfe-99ac-c45249dbb727",
+          "list_id": "classic",
+          "name": "Ship",
+          "description": "Extreme demons that feature mostly ship gameplay.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
+          "list_id": "classic",
+          "name": "Wave",
+          "description": "Extreme demons that feature mostly wave gameplay.",
+          "category": "Gamemode"
+        },
+        {
+          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
+          "list_id": "classic",
+          "name": "Chokepoints",
+          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
+          "list_id": "classic",
+          "name": "Fast-Paced",
+          "description": "Extreme demons with fast-paced gameplay.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "a062e9a5-58de-4405-b285-1fd35e87e117",
+          "list_id": "classic",
+          "name": "Flow",
+          "description": "Extreme demons where the gameplay flows well with the music.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "0ccb4d72-a68f-48fe-acce-7b1363c55698",
+          "list_id": "classic",
+          "name": "Gimmicky",
+          "description": "Extreme demons with unconventional or unique gameplay mechanics.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
+          "list_id": "classic",
+          "name": "High CPS",
+          "description": "Extreme demons requiring a high number of clicks per second.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
+          "list_id": "classic",
+          "name": "Learny",
+          "description": "Extreme demons that take longer than usual to memorize.",
+          "category": "Gameplay"
+        },
+        {
+          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+          "list_id": "classic",
+          "name": "Timings",
+          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
+          "category": "Gameplay"
+        },
+        {
+          "id": "fbd44034-9db7-46bf-b283-2daa384b6af0",
+          "list_id": "classic",
+          "name": "NONG",
+          "description": "Extreme demons that use songs not found on Newgrounds.",
+          "category": "Other"
+        }
+      ],
+      "song": null,
+      "edel_enjoyment": 83,
+      "is_edel_pending": false,
+      "gddl_tier": 37,
+      "nlw_tier": null,
+      "nlw_tier_estimate": null,
+      "description": "2.1 solo extreme by icedcave. Notable for its thorny obstacles and deep-blue gradient color scheme. Would've been top 10 if rated upon release, however it never got rated until 4 years later. As such, it was the top 1 on the UDL for a decent amount of time.",
+      "publisher": {
+        "id": "22c603cc-a546-4ef6-8229-e9c1fc6af6a4",
+        "username": "3f7122cb5",
+        "global_name": "icedcave"
+      },
+      "verifications": [
+        {
+          "id": "3b816b3f-5299-47c2-a675-78d74f45f5cf",
+          "submitted_by": {
+            "id": "5d270957-4399-42f6-891c-355fcb406867",
+            "username": "c979c1722",
+            "global_name": "Tuggy"
+          },
+          "mobile": false,
+          "video_url": "https://youtu.be/XpBY-eMYZTE?is=B3tyElDHn5wS1Grm",
+          "completion_time_verified": true,
+          "achieved_at": "2022-08-29T19:41:48Z",
+          "hide_video": false,
+          "created_at": "2026-04-02T08:34:16.887628Z",
+          "updated_at": "2026-04-02T08:34:16.887628Z"
+        }
+      ],
+      "creators": [],
+      "updates": [],
+      "packs": [],
+      "custom_copies": []
+    },
+    {
+      "id": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
+      "name": "Deadlier Clubstep",
+      "position": 70,
+      "points": 2868,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 96314787,
@@ -12172,8 +12315,8 @@
     {
       "id": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
       "name": "The Hallucination",
-      "position": 70,
-      "points": 2868,
+      "position": 71,
+      "points": 2851,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 81139702,
@@ -12336,8 +12479,8 @@
     {
       "id": "146c9eed-2b47-483c-93a2-6b336adea84a",
       "name": "COMBUSTION",
-      "position": 71,
-      "points": 2851,
+      "position": 72,
+      "points": 2835,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 94359172,
@@ -12462,8 +12605,8 @@
     {
       "id": "b2252317-dcf2-432d-ba36-59642218803c",
       "name": "Saul Goodman",
-      "position": 72,
-      "points": 2835,
+      "position": 73,
+      "points": 2819,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 90477539,
@@ -12644,8 +12787,8 @@
     {
       "id": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
       "name": "BRITNEY NO SCLEARS",
-      "position": 73,
-      "points": 2819,
+      "position": 74,
+      "points": 2804,
       "status": "MainList",
       "requires_raw_footage": false,
       "level_id": 125317359,
@@ -12765,142 +12908,6 @@
           }
         }
       ],
-      "custom_copies": []
-    },
-    {
-      "id": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-      "name": "Stellar Night",
-      "position": 74,
-      "points": 2804,
-      "status": "MainList",
-      "requires_raw_footage": false,
-      "level_id": 83244159,
-      "two_player": false,
-      "tags": [
-        {
-          "id": "8ef590da-0cb1-4da8-89c3-b7318067d2da",
-          "list_id": "classic",
-          "name": "2.1",
-          "description": "Extreme demons released in update 2.1.",
-          "category": "Version"
-        },
-        {
-          "id": "f962bff4-a4dd-44f1-91c2-47e34f554284",
-          "list_id": "classic",
-          "name": "Long",
-          "description": "Extreme demons that are long in length (1-1:59 minutes).",
-          "category": "Length"
-        },
-        {
-          "id": "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
-          "list_id": "classic",
-          "name": "Overall",
-          "description": "Extreme demons with a balanced mix of all gameplay types.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "52c89b81-c65a-4bfe-99ac-c45249dbb727",
-          "list_id": "classic",
-          "name": "Ship",
-          "description": "Extreme demons that feature mostly ship gameplay.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "7323b68e-e5c6-4ebc-a660-9241cc50df85",
-          "list_id": "classic",
-          "name": "Wave",
-          "description": "Extreme demons that feature mostly wave gameplay.",
-          "category": "Gamemode"
-        },
-        {
-          "id": "79f98946-eaaa-4fd0-ba65-e73055007701",
-          "list_id": "classic",
-          "name": "Chokepoints",
-          "description": "Extreme demons with particularly difficult clicks that commonly cause deaths.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "a5120814-7f23-46b9-97d0-18e9ccd57bff",
-          "list_id": "classic",
-          "name": "Fast-Paced",
-          "description": "Extreme demons with fast-paced gameplay.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "a062e9a5-58de-4405-b285-1fd35e87e117",
-          "list_id": "classic",
-          "name": "Flow",
-          "description": "Extreme demons where the gameplay flows well with the music.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "0ccb4d72-a68f-48fe-acce-7b1363c55698",
-          "list_id": "classic",
-          "name": "Gimmicky",
-          "description": "Extreme demons with unconventional or unique gameplay mechanics.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "422128dd-9512-40ad-958c-3dd5a8582b3e",
-          "list_id": "classic",
-          "name": "High CPS",
-          "description": "Extreme demons requiring a high number of clicks per second.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
-          "list_id": "classic",
-          "name": "Learny",
-          "description": "Extreme demons that take longer than usual to memorize.",
-          "category": "Gameplay"
-        },
-        {
-          "id": "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
-          "list_id": "classic",
-          "name": "Timings",
-          "description": "Extreme demons that focus heavily on precise timings (cube, ball, UFO, robot, spider).",
-          "category": "Gameplay"
-        },
-        {
-          "id": "fbd44034-9db7-46bf-b283-2daa384b6af0",
-          "list_id": "classic",
-          "name": "NONG",
-          "description": "Extreme demons that use songs not found on Newgrounds.",
-          "category": "Other"
-        }
-      ],
-      "song": null,
-      "edel_enjoyment": 83,
-      "is_edel_pending": false,
-      "gddl_tier": 37,
-      "nlw_tier": null,
-      "nlw_tier_estimate": null,
-      "description": "2.1 solo extreme by icedcave. Notable for its thorny obstacles and deep-blue gradient color scheme. Would've been top 10 if rated upon release, however it never got rated until 4 years later. As such, it was the top 1 on the UDL for a decent amount of time.",
-      "publisher": {
-        "id": "22c603cc-a546-4ef6-8229-e9c1fc6af6a4",
-        "username": "3f7122cb5",
-        "global_name": "icedcave"
-      },
-      "verifications": [
-        {
-          "id": "3b816b3f-5299-47c2-a675-78d74f45f5cf",
-          "submitted_by": {
-            "id": "5d270957-4399-42f6-891c-355fcb406867",
-            "username": "c979c1722",
-            "global_name": "Tuggy"
-          },
-          "mobile": false,
-          "video_url": "https://youtu.be/XpBY-eMYZTE?is=B3tyElDHn5wS1Grm",
-          "completion_time_verified": true,
-          "achieved_at": "2022-08-29T19:41:48Z",
-          "hide_video": false,
-          "created_at": "2026-04-02T08:34:16.887628Z",
-          "updated_at": "2026-04-02T08:34:16.887628Z"
-        }
-      ],
-      "creators": [],
-      "updates": [],
-      "packs": [],
       "custom_copies": []
     },
     {
