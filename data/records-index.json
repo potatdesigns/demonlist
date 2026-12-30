@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:39:36.083Z",
+  "generatedAt": "2026-12-30T13:33:03.226Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -9411,27 +9411,6 @@
         }
       ]
     },
-    "b31a706c-40f0-4ea3-b4dc-ff85186960f7": {
-      "name": "Whiteoff",
-      "levels": [
-        {
-          "levelId": "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
-          "levelName": "Ultra Paracosm",
-          "position": 21,
-          "achievedAt": "2026-12-15T01:45:15Z",
-          "videoUrl": "https://www.youtube.com/watch?v=Q7auM9Bsqd4",
-          "verified": false
-        },
-        {
-          "levelId": "b0f62595-314d-4648-b23e-12756382c126",
-          "levelName": "Sakupen Circles",
-          "position": 48,
-          "achievedAt": "2026-11-19T08:21:00Z",
-          "videoUrl": "https://www.youtube.com/watch?v=xOf8YOS4V6c",
-          "verified": false
-        }
-      ]
-    },
     "3a4cb842-c679-40fc-ae61-a900674c67e7": {
       "name": "GuillExprex52",
       "levels": [
@@ -17397,6 +17376,14 @@
           "position": 132,
           "achievedAt": "2026-12-29T08:30:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=zl0WiGPf32M",
+          "verified": false
+        },
+        {
+          "levelId": "e1ac9cab-8dd7-438e-98c9-fd844b1f3da3",
+          "levelName": "SPIRIT OVERCLOCK",
+          "position": 137,
+          "achievedAt": "2026-12-27T14:03:41Z",
+          "videoUrl": "https://www.youtube.com/watch?v=VQ4XIVMpD78",
           "verified": false
         },
         {
