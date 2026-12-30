@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:00:14.997Z",
+  "generatedAt": "2026-12-30T04:39:36.083Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -412,7 +412,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2024-02-18T23:32:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=UyIIBwfi-js",
           "verified": false
@@ -420,7 +420,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2022-10-01T00:19:22Z",
           "videoUrl": "https://www.youtube.com/watch?v=L-TCgxJAETM",
           "verified": false
@@ -428,7 +428,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2023-09-26T23:53:55Z",
           "videoUrl": "https://www.youtube.com/watch?v=UsfNCarKnTY",
           "verified": false
@@ -436,7 +436,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-05-24T19:03:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=7vvcfnfpm4s",
           "verified": false
@@ -1054,7 +1054,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2024-06-11T18:08:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=EMaRpXjRZ5w",
           "verified": false
@@ -1062,7 +1062,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2024-02-07T19:29:58Z",
           "videoUrl": "https://www.youtube.com/watch?v=ccqkzpnpaEQ",
           "verified": false
@@ -1070,7 +1070,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-06-11T23:40:43Z",
           "videoUrl": "https://www.youtube.com/watch?v=Qey_b5S3W8E",
           "verified": false
@@ -1078,7 +1078,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-11-11T21:40:34Z",
           "videoUrl": "https://www.youtube.com/watch?v=kqPcBit4urs",
           "verified": false
@@ -1686,9 +1686,17 @@
           "verified": false
         },
         {
+          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+          "levelName": "Stellar Night",
+          "position": 69,
+          "achievedAt": "2026-09-28T23:10:20.760572Z",
+          "videoUrl": "https://www.youtube.com/watch?v=2-J0PVYdMxE&t=432",
+          "verified": false
+        },
+        {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2025-05-23T05:47:02Z",
           "videoUrl": "https://www.youtube.com/watch?v=jI4sTHoQVU4",
           "verified": false
@@ -1696,7 +1704,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-07-26T08:45:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=LDnnocFvLoo",
           "verified": false
@@ -1704,7 +1712,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-03-22T10:55:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=qYZKNXlfwR8",
           "verified": false
@@ -1712,17 +1720,9 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-02-27T06:39:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=qnvtfWMC3xY",
-          "verified": false
-        },
-        {
-          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-          "levelName": "Stellar Night",
-          "position": 74,
-          "achievedAt": "2026-09-28T23:10:20.760572Z",
-          "videoUrl": "https://www.youtube.com/watch?v=2-J0PVYdMxE&t=432",
           "verified": false
         },
         {
@@ -2157,7 +2157,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-02-13T19:37:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=J_10AAqG5Vw",
           "verified": false
@@ -2165,7 +2165,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-10-12T19:52:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=-_omUcQl5fA",
           "verified": false
@@ -2383,7 +2383,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-03-14T15:44:16Z",
           "videoUrl": "https://www.youtube.com/watch?v=C2APPEfrAUg",
           "verified": false
@@ -2391,7 +2391,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-03-14T15:45:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=Iel3ULcNYO4",
           "verified": false
@@ -2399,7 +2399,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-03-14T15:43:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=9xKR6um18ug",
           "verified": false
@@ -2689,7 +2689,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-03-11T01:30:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=buCQ7BJxEYI",
           "verified": false
@@ -2697,7 +2697,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-09-20T17:48:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=PLuJhmUoo8Q",
           "verified": false
@@ -2942,7 +2942,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-09-29T04:24:55Z",
           "videoUrl": "https://www.youtube.com/watch?v=X3cY64HQ9S4",
           "verified": false
@@ -2950,7 +2950,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-05-09T04:37:52Z",
           "videoUrl": "https://www.youtube.com/watch?v=ZoIPKP3vaQQ",
           "verified": false
@@ -2958,7 +2958,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-05-03T07:25:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=Pld4bArMS7k",
           "verified": false
@@ -3200,7 +3200,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-06-07T16:45:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=u0vQz0A8jpg",
           "verified": false
@@ -3394,7 +3394,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2023-06-16T23:40:57Z",
           "videoUrl": "https://www.youtube.com/watch?v=v7VvY7PbKqU",
           "verified": false
@@ -3559,7 +3559,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2023-04-04T19:00:45Z",
           "videoUrl": "https://www.youtube.com/watch?v=nQMDCge5q0Q",
           "verified": false
@@ -3567,7 +3567,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-04-20T17:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=_053dZQw08Y",
           "verified": false
@@ -3708,7 +3708,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-03-10T23:13:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=tDNyxKt03jE",
           "verified": false
@@ -4002,7 +4002,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-01-06T16:01:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=_25-7z6VJ6c",
           "verified": false
@@ -4281,7 +4281,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-11-19T12:15:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=dg055IOMpsY",
           "verified": false
@@ -4438,7 +4438,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-11-03T08:11:49Z",
           "videoUrl": "https://www.youtube.com/watch?v=BAeYbGLZ5Bo",
           "verified": false
@@ -4446,7 +4446,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-12-13T01:42:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=fywtWKIrBpo",
           "verified": false
@@ -4592,7 +4592,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2024-09-13T15:44:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=fy1dd-B_q18",
           "verified": false
@@ -4600,7 +4600,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2024-05-27T12:27:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=RAe03eeP_nk",
           "verified": false
@@ -4608,7 +4608,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-10-05T16:40:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=7ZYmAYDdjvg",
           "verified": false
@@ -4616,7 +4616,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-11-22T16:20:16Z",
           "videoUrl": "https://www.youtube.com/watch?v=t-JcenWQHwQ",
           "verified": false
@@ -5053,7 +5053,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-06-04T17:00:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=2Cab5--5k-I",
           "verified": false
@@ -5226,7 +5226,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-01-28T19:43:51Z",
           "videoUrl": "https://www.youtube.com/watch?v=yXB2mvj7CsQ",
           "verified": false
@@ -5494,7 +5494,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-12-03T03:25:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=AP-HeKQjuIg",
           "verified": false
@@ -5502,7 +5502,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-03-28T21:01:45Z",
           "videoUrl": "https://www.youtube.com/watch?v=BRwZ3uprXek",
           "verified": false
@@ -5667,7 +5667,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-10-06T06:07:24.873963Z",
           "videoUrl": "https://www.youtube.com/watch?v=dx68Ipv5Q0E",
           "verified": false
@@ -6054,7 +6054,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-05-14T19:35:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=-m-dRwjs1vQ",
           "verified": false
@@ -6378,7 +6378,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-11-17T16:42:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=JVENQ0gj1BU",
           "verified": false
@@ -6924,7 +6924,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-08-02T02:43:55Z",
           "videoUrl": "https://www.youtube.com/watch?v=8825g6DzRRQ",
           "verified": false
@@ -6932,7 +6932,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-05-18T00:50:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=fYFJSPMGGuQ",
           "verified": false
@@ -7402,7 +7402,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-10-09T00:29:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=bHIb1vdsR_4",
           "verified": false
@@ -7599,7 +7599,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2025-05-03T23:28:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=_HlOUzEGanI",
           "verified": false
@@ -7607,7 +7607,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-04-29T21:34:23Z",
           "videoUrl": "https://www.youtube.com/watch?v=A2DdtVBcImQ",
           "verified": false
@@ -7615,7 +7615,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-04-03T03:48:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=5J-kZ9XOJ1s",
           "verified": false
@@ -7623,7 +7623,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-05-02T03:02:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=QGBtMlUwUJA",
           "verified": false
@@ -8284,7 +8284,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-01-28T21:05:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=mspz3HkmO8g",
           "verified": false
@@ -8292,7 +8292,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-12-02T02:01:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=HDJKC1S_4rM",
           "verified": false
@@ -8300,7 +8300,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-04-23T04:07:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=TOfLkLoXosk",
           "verified": false
@@ -8577,7 +8577,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-04-14T07:28:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=UST8Ge6qR4A",
           "verified": false
@@ -8585,7 +8585,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-05-18T09:41:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=Am_qxFneuIE",
           "verified": false
@@ -8694,7 +8694,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-08-13T07:06:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=Mpw4ynUSK1o",
           "verified": false
@@ -8702,7 +8702,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-06-04T01:28:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=SE3iiv3vi8k",
           "verified": false
@@ -8949,7 +8949,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-04-16T00:35:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=FS2AeAewPok",
           "verified": false
@@ -8957,7 +8957,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-10-07T20:32:36Z",
           "videoUrl": "https://www.youtube.com/watch?v=7y8tjaNjBvc",
           "verified": false
@@ -9260,7 +9260,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-07-24T15:24:40Z",
           "videoUrl": "https://www.youtube.com/watch?v=QxdUsavwKH0",
           "verified": false
@@ -9478,7 +9478,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2025-06-01T00:27:01Z",
           "videoUrl": "https://www.youtube.com/watch?v=VLavzqmInSA",
           "verified": false
@@ -9486,7 +9486,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-11-13T22:30:08Z",
           "videoUrl": "https://www.youtube.com/watch?v=FvV7RqbBrh4",
           "verified": false
@@ -9622,9 +9622,17 @@
           "verified": false
         },
         {
+          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+          "levelName": "Stellar Night",
+          "position": 69,
+          "achievedAt": "2026-05-09T23:44:57Z",
+          "videoUrl": "https://www.youtube.com/watch?v=RSqFxB3K_CY",
+          "verified": false
+        },
+        {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-03-02T21:20:21Z",
           "videoUrl": "https://www.youtube.com/watch?v=EiUd6XmxdMQ",
           "verified": false
@@ -9632,7 +9640,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-12-18T22:05:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=bdUPGxBRLD8",
           "verified": false
@@ -9640,7 +9648,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-08-10T16:47:02Z",
           "videoUrl": "https://www.youtube.com/watch?v=lwcqQuQxcxg",
           "verified": false
@@ -9648,17 +9656,9 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-08-07T00:59:57Z",
           "videoUrl": "https://www.youtube.com/watch?v=_ZJdjnurTCk",
-          "verified": false
-        },
-        {
-          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-          "levelName": "Stellar Night",
-          "position": 74,
-          "achievedAt": "2026-05-09T23:44:57Z",
-          "videoUrl": "https://www.youtube.com/watch?v=RSqFxB3K_CY",
           "verified": false
         },
         {
@@ -9955,9 +9955,17 @@
           "verified": false
         },
         {
+          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+          "levelName": "Stellar Night",
+          "position": 69,
+          "achievedAt": "2026-06-11T23:15:21Z",
+          "videoUrl": "https://www.youtube.com/watch?v=XiADNcgueO8",
+          "verified": false
+        },
+        {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-01-22T22:49:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=CDR439Kw_Ak",
           "verified": false
@@ -9965,7 +9973,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-01-04T01:09:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=uDqI7SsGlLg",
           "verified": false
@@ -9973,17 +9981,9 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-09-20T22:57:55Z",
           "videoUrl": "https://www.youtube.com/watch?v=ywW9KrTH7kc",
-          "verified": false
-        },
-        {
-          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-          "levelName": "Stellar Night",
-          "position": 74,
-          "achievedAt": "2026-06-11T23:15:21Z",
-          "videoUrl": "https://www.youtube.com/watch?v=XiADNcgueO8",
           "verified": false
         },
         {
@@ -10298,7 +10298,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-10-28T01:16:47Z",
           "videoUrl": "https://www.youtube.com/watch?v=GAAqLSMaPMw",
           "verified": false
@@ -10306,7 +10306,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-11-19T01:32:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=rFR_8izuSB4",
           "verified": false
@@ -10314,7 +10314,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-05-24T18:29:31Z",
           "videoUrl": "https://www.youtube.com/watch?v=HalqUFemkQk",
           "verified": false
@@ -10647,7 +10647,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-22T13:47:21Z",
           "videoUrl": "https://www.youtube.com/watch?v=25gYhfOdhyY",
           "verified": false
@@ -10708,7 +10708,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-06-12T19:16:52Z",
           "videoUrl": "https://www.youtube.com/watch?v=uc_5D1r5aGE",
           "verified": false
@@ -10817,7 +10817,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-08-02T00:44:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=hYl_Bud-MQE",
           "verified": false
@@ -10998,7 +10998,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-06-17T11:40:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=stDgloPJozk",
           "verified": false
@@ -11006,7 +11006,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-06-23T18:03:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=2T8RbBo5Rdc",
           "verified": false
@@ -11203,7 +11203,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-06-26T02:19:16Z",
           "videoUrl": "https://www.youtube.com/watch?v=oUIRf1kPD5c",
           "verified": false
@@ -11211,7 +11211,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-12-22T20:24:52Z",
           "videoUrl": "https://www.youtube.com/watch?v=OS3coZi-8VY",
           "verified": false
@@ -11485,7 +11485,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-13T16:21:35Z",
           "videoUrl": "https://www.youtube.com/watch?v=R_WUQ4IzBU4",
           "verified": false
@@ -11642,7 +11642,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-03-24T22:43:03Z",
           "videoUrl": "https://www.twitch.tv/videos/2099323748",
           "verified": false
@@ -12044,7 +12044,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-09-11T19:55:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=f3Wy2tusGXk",
           "verified": false
@@ -12052,7 +12052,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-10-10T01:19:24Z",
           "videoUrl": "https://www.youtube.com/watch?v=sri75EutiWI",
           "verified": false
@@ -12270,7 +12270,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-06-22T12:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=8FiMwBkAIKE",
           "verified": false
@@ -12597,7 +12597,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2025-05-09T22:06:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=JcickbEAQ14",
           "verified": false
@@ -12605,7 +12605,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-12-19T20:32:20Z",
           "videoUrl": "https://www.youtube.com/watch?v=cff7XY7EqO4",
           "verified": false
@@ -12613,7 +12613,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-10-17T18:46:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=8rtOQYNcSmY",
           "verified": false
@@ -12621,7 +12621,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-07-06T20:23:40Z",
           "videoUrl": "https://www.youtube.com/watch?v=FfWq5-ra34g",
           "verified": false
@@ -13301,7 +13301,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-12-31T23:03:35Z",
           "videoUrl": "https://www.youtube.com/watch?v=C6VaB7ptN_0",
           "verified": false
@@ -13309,7 +13309,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-08-31T01:13:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=9p9m40_ovPU",
           "verified": false
@@ -13535,7 +13535,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-08-31T20:50:08Z",
           "videoUrl": "https://www.youtube.com/watch?v=UA1T6IDRbOw",
           "verified": false
@@ -13543,7 +13543,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-11-19T03:54:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=TT-9NsPeeg4",
           "verified": false
@@ -13764,7 +13764,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-06-30T01:01:02Z",
           "videoUrl": "https://www.youtube.com/watch?v=RIX46H8FIJE",
           "verified": false
@@ -13772,7 +13772,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-05-30T02:58:16Z",
           "videoUrl": "https://www.youtube.com/watch?v=99XvnEZjzJk",
           "verified": false
@@ -14051,7 +14051,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-09-14T21:07:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=d4W0zpuJbp0",
           "verified": false
@@ -14314,7 +14314,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2024-12-29T22:45:27Z",
           "videoUrl": "https://www.youtube.com/watch?v=oeufBzOTnYY",
           "verified": false
@@ -14322,7 +14322,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-12-03T19:17:40Z",
           "videoUrl": "https://www.youtube.com/watch?v=YrFFF0Y5sFY",
           "verified": false
@@ -14330,7 +14330,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-09-08T22:38:36Z",
           "videoUrl": "https://www.youtube.com/watch?v=kYJHG_wGlnM",
           "verified": false
@@ -14500,7 +14500,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2024-04-08T21:09:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=Hn_Tg-j_nPM",
           "verified": false
@@ -14508,7 +14508,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2023-03-13T21:27:40Z",
           "videoUrl": "https://www.youtube.com/watch?v=0dSTYFV1ydA",
           "verified": false
@@ -14516,7 +14516,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2023-10-17T23:25:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=yRyWpyXLdVw",
           "verified": false
@@ -14524,7 +14524,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-07-02T05:02:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=hxEBOg0_KnM",
           "verified": false
@@ -14532,7 +14532,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-05-19T18:27:50Z",
           "videoUrl": "https://www.youtube.com/watch?v=7U0VRriNmc4",
           "verified": false
@@ -14928,7 +14928,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-01-29T01:04:29Z",
           "videoUrl": "https://www.youtube.com/watch?v=dD7dS-6d5ac",
           "verified": false
@@ -14936,7 +14936,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-10-23T04:49:36Z",
           "videoUrl": "https://www.youtube.com/watch?v=e_837OnE2HQ",
           "verified": false
@@ -14944,7 +14944,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-11-17T00:15:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=Cb-Gc9iSpDs",
           "verified": false
@@ -15133,7 +15133,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2025-11-24T09:42:31Z",
           "videoUrl": "https://www.youtube.com/watch?v=KeeDjBDfCZY",
           "verified": false
@@ -15141,7 +15141,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-10-27T18:33:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=Z6aTZ6__50g",
           "verified": false
@@ -15149,7 +15149,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-10-20T13:54:40Z",
           "videoUrl": "https://www.youtube.com/watch?v=D_CpyWColGw",
           "verified": false
@@ -15540,7 +15540,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-01-16T22:40:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=qE09V2eLrow",
           "verified": false
@@ -15705,7 +15705,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-01-16T20:08:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=qabUO1SrYGQ&list=PLvW91ewFIGutnQLQqPOQT9NcTtlKORDuM",
           "verified": false
@@ -15713,7 +15713,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-06-25T20:15:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=7Xxhv4UBVjk",
           "verified": false
@@ -15939,7 +15939,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-12-31T16:37:23Z",
           "videoUrl": "https://www.youtube.com/watch?v=g3BqSA5s6Jk",
           "verified": false
@@ -15947,7 +15947,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-07-19T23:52:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=qew9aMaioPQ",
           "verified": false
@@ -15955,7 +15955,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-04-12T22:33:29Z",
           "videoUrl": "https://www.youtube.com/watch?v=S_eoewveECY",
           "verified": false
@@ -16205,7 +16205,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-08-14T16:49:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=_qw6gREUINA",
           "verified": false
@@ -16306,7 +16306,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-01-24T15:31:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=cS3CkjKF0as",
           "verified": false
@@ -16314,7 +16314,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-05-29T14:57:02Z",
           "videoUrl": "https://www.youtube.com/watch?v=iLgI0qLfRLU",
           "verified": false
@@ -16455,7 +16455,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-06-17T18:16:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=ejMcqoLPbqE",
           "verified": false
@@ -16787,7 +16787,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2023-12-27T04:16:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=8lpgy-WCacI",
           "verified": false
@@ -16795,7 +16795,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-05-26T22:15:08Z",
           "videoUrl": "https://www.youtube.com/watch?v=dNQMt4aQdWE",
           "verified": false
@@ -17202,7 +17202,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2024-08-06T21:09:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=wlwXCpRYuNc",
           "verified": false
@@ -17210,7 +17210,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-11-02T23:35:16Z",
           "videoUrl": "https://www.youtube.com/watch?v=o21vY3RwAcw",
           "verified": false
@@ -17540,7 +17540,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-11-22T08:43:50Z",
           "videoUrl": "https://www.youtube.com/watch?v=Ydy6qo_Rm2M",
           "verified": false
@@ -17681,7 +17681,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-09-28T15:59:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=2bVuT606ksw",
           "verified": false
@@ -17875,7 +17875,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-12-16T08:00:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=yAQDTkvRsG0",
           "verified": false
@@ -18035,9 +18035,17 @@
           "verified": false
         },
         {
+          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+          "levelName": "Stellar Night",
+          "position": 69,
+          "achievedAt": "2026-12-20T20:00:09Z",
+          "videoUrl": "https://www.youtube.com/watch?v=PI42Sz-fA-Q",
+          "verified": false
+        },
+        {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-12-19T19:00:09Z",
           "videoUrl": "https://www.youtube.com/watch?v=ZhC85bmnNuI&t=5s",
           "verified": false
@@ -18045,7 +18053,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-01-28T20:51:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=vBQFjvigUcg",
           "verified": false
@@ -18053,17 +18061,9 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-12-22T20:00:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=bvBEJM7vY1s",
-          "verified": false
-        },
-        {
-          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-          "levelName": "Stellar Night",
-          "position": 74,
-          "achievedAt": "2026-12-20T20:00:09Z",
-          "videoUrl": "https://www.youtube.com/watch?v=PI42Sz-fA-Q",
           "verified": false
         },
         {
@@ -18274,7 +18274,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-09-20T22:08:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=UWdCc-Tj42k",
           "verified": false
@@ -18282,7 +18282,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-06-14T15:59:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=DbmFDJ8YEQE",
           "verified": false
@@ -18595,7 +18595,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-06-02T14:07:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=2tLu_139fNA",
           "verified": false
@@ -18722,7 +18722,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-03-10T13:35:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=-lS7i91VdmE",
           "verified": false
@@ -18730,7 +18730,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-02T16:15:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=0zPdWniJhlc",
           "verified": false
@@ -18929,7 +18929,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2024-11-05T22:42:27Z",
           "videoUrl": "https://www.youtube.com/watch?v=UMHIRBDQ0qc",
           "verified": false
@@ -18982,7 +18982,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-10-12T13:52:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=tUijpHxmWSo&t=17s",
           "verified": false
@@ -19051,7 +19051,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-05-19T03:09:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=g3ITFb8UTr8",
           "verified": false
@@ -19239,7 +19239,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-04-29T17:57:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=7CN82T7zdvI",
           "verified": false
@@ -19247,7 +19247,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-10-23T18:27:58Z",
           "videoUrl": "https://www.youtube.com/watch?v=_SVLhLydIcw",
           "verified": false
@@ -19340,7 +19340,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-09-08T11:21:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=944iIuY2mC4&list=PLnvu499YjZJioGYHx9-MRpJL8FMQ1G4o8",
           "verified": false
@@ -19459,7 +19459,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-08-18T14:41:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=UD7RLZsXFXs",
           "verified": false
@@ -19871,7 +19871,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-11-03T01:08:49Z",
           "videoUrl": "https://www.youtube.com/watch?v=v3JW5H4SZ-8",
           "verified": false
@@ -20017,7 +20017,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-01-19T01:09:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=z3E2NZbhEgU",
           "verified": false
@@ -20364,7 +20364,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-03-22T21:50:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=TumwKuX-FJ4",
           "verified": false
@@ -20372,7 +20372,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-10-19T16:29:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=Y7A6TFoD3Ak",
           "verified": false
@@ -20510,7 +20510,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-05-03T15:24:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=Mzz-wCH1C6g",
           "verified": false
@@ -20518,7 +20518,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-07-17T18:25:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=OCiYM-W2754",
           "verified": false
@@ -20619,7 +20619,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-12-07T14:18:52Z",
           "videoUrl": "https://www.youtube.com/watch?v=QJpc6IPHH40",
           "verified": false
@@ -20860,7 +20860,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2024-09-30T21:40:45Z",
           "videoUrl": "https://www.youtube.com/watch?v=6BKKuX4NIUU",
           "verified": false
@@ -20868,7 +20868,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-04-05T16:53:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=GsIOmt1tq_0",
           "verified": false
@@ -20977,7 +20977,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2022-08-16T06:35:51Z",
           "videoUrl": "https://www.youtube.com/watch?v=TPBYxVnA6p0",
           "verified": false
@@ -20985,7 +20985,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-09-22T02:17:51Z",
           "videoUrl": "https://www.youtube.com/watch?v=wBDI7f2TphY",
           "verified": false
@@ -21394,7 +21394,7 @@
         {
           "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
           "levelName": "Stellar Night",
-          "position": 74,
+          "position": 69,
           "achievedAt": "2026-08-19T23:56:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=Idm3bfterK0",
           "verified": false
@@ -21471,7 +21471,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-04-20T09:07:49Z",
           "videoUrl": "https://www.youtube.com/watch?v=yEZq5mCxSDk",
           "verified": false
@@ -21665,7 +21665,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2024-07-21T03:59:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=m4Zg7mPUS9Q",
           "verified": false
@@ -21673,7 +21673,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-10-16T03:37:34Z",
           "videoUrl": "https://www.youtube.com/watch?v=KykQ-xF3PCs",
           "verified": false
@@ -21681,7 +21681,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-04-10T11:47:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=uuKSZc46HYM",
           "verified": false
@@ -21870,7 +21870,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-01-09T23:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=H07qNXu-niE",
           "verified": false
@@ -21878,7 +21878,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-06-11T07:34:50Z",
           "videoUrl": "https://www.youtube.com/watch?v=wU8D-q4pEbA",
           "verified": false
@@ -22003,7 +22003,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-01-25T14:29:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=hazLncTQrf8",
           "verified": false
@@ -22088,7 +22088,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-08-17T18:35:24Z",
           "videoUrl": "https://www.youtube.com/watch?v=5VYowrcs1dM",
           "verified": false
@@ -22335,7 +22335,7 @@
         {
           "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
           "levelName": "Stellar Night",
-          "position": 74,
+          "position": 69,
           "achievedAt": "2026-07-31T17:20:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=d2Ez3AOG9f0",
           "verified": false
@@ -22500,7 +22500,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-06-12T05:26:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=12FFAznROf4",
           "verified": false
@@ -22904,7 +22904,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-12-22T19:23:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=38k01kRw3pQ",
           "verified": false
@@ -22912,7 +22912,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-10-03T22:15:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=jHs_uUcCDUI",
           "verified": false
@@ -23207,7 +23207,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-09-29T07:01:38Z",
           "videoUrl": "https://www.youtube.com/watch?v=DCNygjljSW8",
           "verified": false
@@ -23284,7 +23284,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-11-17T00:14:23Z",
           "videoUrl": "https://www.youtube.com/watch?v=5WK-P7AjK1E",
           "verified": false
@@ -23292,7 +23292,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-10-24T22:43:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=MKTqmAStNlA",
           "verified": false
@@ -23353,7 +23353,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-07-02T09:39:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=hJ9yeKYV46c",
           "verified": false
@@ -23361,7 +23361,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-01T19:16:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=Dr9AozD1MQE",
           "verified": false
@@ -23523,7 +23523,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-12-25T16:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=fC-LvxgyiXw",
           "verified": false
@@ -23653,7 +23653,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-09-25T01:59:11Z",
           "videoUrl": "https://www.youtube.com/watch?v=7nPdtdsgqvI",
           "verified": false
@@ -23897,7 +23897,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-06-25T09:29:09Z",
           "videoUrl": "https://www.youtube.com/watch?v=RWa0CZUdpkI",
           "verified": false
@@ -24066,6 +24066,67 @@
         }
       ]
     },
+    "0cf602f5-7508-44d5-9da8-75bab66d6aff": {
+      "name": "𒐫꧅𒈙͝𒈙﷽꧅﷽ဪ",
+      "levels": [
+        {
+          "levelId": "1085c65b-4d52-45d0-b7dd-f29e94266f4b",
+          "levelName": "cognitohazard",
+          "position": 36,
+          "achievedAt": "2026-12-23T10:58:35Z",
+          "videoUrl": "https://www.youtube.com/watch?v=yee5eQ4l-98",
+          "verified": false
+        },
+        {
+          "levelId": "210ae17a-e6bf-4851-91be-85501194dbf3",
+          "levelName": "Voltage (ThePurgatory)",
+          "position": 62,
+          "achievedAt": "2026-07-30T13:48:35Z",
+          "videoUrl": "https://www.youtube.com/watch?v=8BcTdzs3n9c",
+          "verified": false
+        },
+        {
+          "levelId": "56d52163-e3e2-4357-9843-29002b100e07",
+          "levelName": "NOMAD",
+          "position": 63,
+          "achievedAt": "2026-08-23T14:57:20Z",
+          "videoUrl": "https://www.youtube.com/watch?v=zverfW-kM9A",
+          "verified": false
+        },
+        {
+          "levelId": "0029b449-c191-4a9b-91a2-40a3c96037f6",
+          "levelName": "Codependence (Solo)",
+          "position": 85,
+          "achievedAt": "2025-03-12T22:24:10Z",
+          "videoUrl": "https://www.youtube.com/watch?v=mfhuuFJodP8",
+          "verified": false
+        },
+        {
+          "levelId": "fe68a17e-503f-4d9c-bec0-fde6bd847a69",
+          "levelName": "Make Paul Dance",
+          "position": 92,
+          "achievedAt": "2026-08-31T15:57:55Z",
+          "videoUrl": "https://www.youtube.com/watch?v=hzGT6mZT5w8",
+          "verified": false
+        },
+        {
+          "levelId": "03bbc794-51e3-4ad7-8c13-28070b97c9e9",
+          "levelName": "Viprin UFO",
+          "position": 127,
+          "achievedAt": "2025-07-05T19:41:14Z",
+          "videoUrl": "https://www.youtube.com/watch?v=zscQwJ0hIYg",
+          "verified": false
+        },
+        {
+          "levelId": "d53edfd9-3a71-48f4-8c44-862cd83fccf3",
+          "levelName": "Checked Steam",
+          "position": 135,
+          "achievedAt": "2024-10-21T20:14:37Z",
+          "videoUrl": "https://www.youtube.com/watch?v=rtH35JCU3ys",
+          "verified": false
+        }
+      ]
+    },
     "648141fe-e34a-40a8-9231-e05e773602a2": {
       "name": "lavatrex",
       "levels": [
@@ -24109,7 +24170,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2022-12-12T00:23:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=k4M3eBgW04o",
           "verified": false
@@ -24117,7 +24178,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-10-22T23:05:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=tVU3jVVZak0",
           "verified": false
@@ -24593,7 +24654,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-03-26T01:18:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=XzTBrp8OHqs",
           "verified": false
@@ -24678,7 +24739,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2025-05-15T18:15:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=sXVCQTFWnzQ",
           "verified": false
@@ -24771,7 +24832,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-04-28T18:27:34Z",
           "videoUrl": "https://www.youtube.com/watch?v=nkyA-qEqNSk",
           "verified": false
@@ -24864,7 +24925,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-11-03T20:15:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=BE0rEvxnteo",
           "verified": false
@@ -24941,7 +25002,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-03-13T19:57:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=KRB9oAkTJ8o",
           "verified": false
@@ -25026,7 +25087,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2025-03-29T23:30:50Z",
           "videoUrl": "https://www.youtube.com/watch?v=Ys2ZDyqmPdc",
           "verified": false
@@ -25034,7 +25095,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-01-04T02:40:01Z",
           "videoUrl": "https://www.youtube.com/watch?v=eEBmqB6mu4Y",
           "verified": false
@@ -25042,7 +25103,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-07-06T19:22:39Z",
           "videoUrl": "https://www.youtube.com/watch?v=KYEM4IGBjKw",
           "verified": false
@@ -25464,7 +25525,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-04-19T03:46:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=6CIHbfktDpM",
           "verified": false
@@ -25472,7 +25533,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-05-01T17:59:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=xcYFlgIfoX0",
           "verified": false
@@ -26371,7 +26432,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-01-17T22:52:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=Sf65FpflBYg",
           "verified": false
@@ -26379,7 +26440,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-02-02T20:19:31Z",
           "videoUrl": "https://www.youtube.com/watch?v=aWjgvKlqYU8",
           "verified": false
@@ -26387,7 +26448,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-02-07T06:49:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=GC455QZjZXU",
           "verified": false
@@ -26554,7 +26615,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2023-06-01T17:17:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=MfViu-SqLcA",
           "verified": false
@@ -26623,7 +26684,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-06-19T17:30:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=vZJobJr-WyE",
           "verified": false
@@ -26758,7 +26819,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-12-15T16:28:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=fyVu2dXVuHs",
           "verified": false
@@ -27091,7 +27152,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-04-08T06:57:47Z",
           "videoUrl": "https://www.youtube.com/watch?v=oNoF_muqVAg",
           "verified": false
@@ -27369,7 +27430,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-01-16T01:18:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=gDVRs3quFJc",
           "verified": false
@@ -27377,7 +27438,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-06-15T00:21:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=jUOZdO0bW2E",
           "verified": false
@@ -27385,7 +27446,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-03-08T19:44:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=uNXoK7K0bps",
           "verified": false
@@ -27462,7 +27523,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-03-22T01:59:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=DrGau_IX6zw",
           "verified": false
@@ -27804,7 +27865,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-02-16T17:58:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=DhIw16j_e0w",
           "verified": false
@@ -27873,7 +27934,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-01-13T01:22:02Z",
           "videoUrl": "https://www.youtube.com/watch?v=lMXaqck3zSU",
           "verified": false
@@ -28345,7 +28406,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-02-17T16:52:45Z",
           "videoUrl": "https://www.youtube.com/watch?v=qxOLuiZt8ps",
           "verified": false
@@ -28568,7 +28629,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-07-18T13:11:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=7CazWIygpgI",
           "verified": false
@@ -28677,7 +28738,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-09-21T22:00:09Z",
           "videoUrl": "https://www.youtube.com/watch?v=FJdQVzF8TVg",
           "verified": false
@@ -29153,7 +29214,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-10-04T23:26:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=6G3sTkGHJls",
           "verified": false
@@ -29161,7 +29222,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-04-30T00:29:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=0HjwJqUn0Ks",
           "verified": false
@@ -29323,7 +29384,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-05-08T15:49:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=8TenLkfgxlk",
           "verified": false
@@ -29331,7 +29392,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-03-19T19:33:24Z",
           "videoUrl": "https://www.youtube.com/watch?v=s9eroN-8ZZY",
           "verified": false
@@ -29339,7 +29400,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-12-19T21:24:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=xoybIRegaUo",
           "verified": false
@@ -29543,7 +29604,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-03-20T01:26:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=--G2G4L0AYQ",
           "verified": false
@@ -30600,6 +30661,14 @@
           "achievedAt": "2026-10-17T07:06:28Z",
           "videoUrl": "https://www.youtube.com/watch?v=guHZxpE65kM",
           "verified": false
+        },
+        {
+          "levelId": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
+          "levelName": "KOCMOC",
+          "position": 41,
+          "achievedAt": "2026-12-24T06:00:08Z",
+          "videoUrl": "https://www.youtube.com/watch?v=6xnOo6jrIRE",
+          "verified": false
         }
       ]
     },
@@ -31103,7 +31172,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-12-02T23:03:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=2RA0xwbiimw",
           "verified": false
@@ -31302,7 +31371,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-11-30T14:15:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=VpCP1WwHwlo",
           "verified": false
@@ -31310,7 +31379,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-02-18T18:35:01Z",
           "videoUrl": "https://www.youtube.com/watch?v=bji3VGTgY6I",
           "verified": false
@@ -31492,7 +31561,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-24T20:00:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=Ld1L1BpoDIM",
           "verified": false
@@ -31698,7 +31767,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-05-17T15:23:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=9TOtVpIVhxs",
           "verified": false
@@ -31796,7 +31865,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-02T21:42:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=SWZjT3B1rjw",
           "verified": false
@@ -31891,7 +31960,7 @@
         {
           "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
           "levelName": "Stellar Night",
-          "position": 74,
+          "position": 69,
           "achievedAt": "2026-11-08T15:00:27Z",
           "videoUrl": "https://www.youtube.com/watch?v=h0G9gp77hYQ",
           "verified": false
@@ -32066,7 +32135,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2024-02-03T10:31:21Z",
           "videoUrl": "https://www.youtube.com/watch?v=QC6Ii1T-ybg",
           "verified": false
@@ -32074,7 +32143,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-02-25T04:13:47Z",
           "videoUrl": "https://www.youtube.com/watch?v=DsPj7rsSHEU",
           "verified": false
@@ -32082,7 +32151,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-09-12T04:03:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=ORzdGtpdr7c",
           "verified": false
@@ -32359,7 +32428,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-10-21T12:21:27Z",
           "videoUrl": "https://www.youtube.com/watch?v=Xn8qPKqpfUc",
           "verified": false
@@ -33016,7 +33085,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-09-04T11:37:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=2LAZIex0IgM",
           "verified": false
@@ -33197,7 +33266,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2025-08-29T04:36:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=ff_mQSXwjhU",
           "verified": true
@@ -33529,7 +33598,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-02T21:30:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=Twy2PSGIaXo",
           "verified": false
@@ -33805,7 +33874,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-11-03T20:40:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=yca7GCioYDY",
           "verified": false
@@ -33898,7 +33967,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-01-26T20:15:04Z",
           "videoUrl": "https://www.youtube.com/watch?v=dfBOugHJ9-w",
           "verified": false
@@ -34212,7 +34281,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-04-20T16:19:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=ozdXdGynSEc",
           "verified": false
@@ -34297,7 +34366,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-04-10T02:23:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=_7LgqLiAZCM",
           "verified": false
@@ -34403,7 +34472,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-04-12T22:00:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=3V-farukmlU",
           "verified": false
@@ -34854,7 +34923,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-01-15T10:47:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=u0BQ8UrGd-o",
           "verified": false
@@ -34931,7 +35000,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-12-02T00:51:41Z",
           "videoUrl": "https://www.youtube.com/watch?v=MLnOHl18PC8",
           "verified": false
@@ -35053,7 +35122,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2025-11-10T21:09:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=R6djUkDivZA",
           "verified": false
@@ -35119,7 +35188,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-05-17T16:39:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=vGKxa23FTNY",
           "verified": false
@@ -35127,7 +35196,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-07-17T13:36:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=L00fCjUc6tU",
           "verified": false
@@ -35252,7 +35321,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-12-06T04:59:55Z",
           "videoUrl": "https://www.youtube.com/watch?v=o9Y3FjuMhZE",
           "verified": false
@@ -35260,7 +35329,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-08-14T01:08:01Z",
           "videoUrl": "https://www.youtube.com/watch?v=NCVJsO9rsd8",
           "verified": false
@@ -35268,7 +35337,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-09-19T17:26:23Z",
           "videoUrl": "https://www.youtube.com/watch?v=OH4KQuqAJrw",
           "verified": false
@@ -35422,7 +35491,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-01-26T06:18:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=yyrUHG8aym4",
           "verified": false
@@ -35531,7 +35600,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-08-20T20:56:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=5ti8V-vKtZQ",
           "verified": false
@@ -35539,7 +35608,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-02-09T22:47:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=xe0eeK1-HuE",
           "verified": false
@@ -35547,7 +35616,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-04-21T21:20:29Z",
           "videoUrl": "https://www.youtube.com/watch?v=BhgcFAdPMBU",
           "verified": false
@@ -36421,7 +36490,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-01-22T06:35:44Z",
           "videoUrl": "https://www.youtube.com/watch?v=xUkllaNOg-U",
           "verified": false
@@ -36542,7 +36611,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-06-08T17:37:02Z",
           "videoUrl": "https://www.youtube.com/watch?v=Gr0XgDJ32Iw",
           "verified": false
@@ -36795,7 +36864,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-07-18T07:49:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=jF8GkrhNCdA",
           "verified": false
@@ -37046,7 +37115,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-11-10T21:04:08Z",
           "videoUrl": "https://www.youtube.com/watch?v=kSYkdxN7Sb0",
           "verified": false
@@ -37096,7 +37165,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-06-11T19:10:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=A4daQE7V9MA&list=PLg_5OBTSp1xnZkFSGimij_TbPO_wpqT2W",
           "verified": false
@@ -37499,7 +37568,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-04-29T17:30:55Z",
           "videoUrl": "https://www.youtube.com/watch?v=X-Gl-dhw1sI&t=8s",
           "verified": false
@@ -38361,7 +38430,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-07-06T22:23:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=15cd9ZAHlbA",
           "verified": false
@@ -38369,7 +38438,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-11-17T21:00:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=s7QAKcp8zZw",
           "verified": false
@@ -38678,7 +38747,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-12-18T15:21:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=7E9bMduDrUQ",
           "verified": false
@@ -38961,7 +39030,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-03-08T21:39:39Z",
           "videoUrl": "https://www.youtube.com/watch?v=r1oaH1px7bs",
           "verified": false
@@ -39106,7 +39175,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-08-25T16:10:30Z",
           "videoUrl": "https://www.youtube.com/watch?v=lda6cbj7iJo",
           "verified": false
@@ -39460,7 +39529,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-04-12T03:17:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=3DxGAJgdkoo",
           "verified": false
@@ -39468,7 +39537,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-09-14T02:34:58Z",
           "videoUrl": "https://www.youtube.com/watch?v=drkGBE46ldk",
           "verified": false
@@ -39640,7 +39709,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-10-18T22:58:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=eO7ZX_sVeG0&t=9s",
           "verified": false
@@ -39846,7 +39915,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-09-06T16:24:16Z",
           "videoUrl": "https://www.youtube.com/watch?v=ZhCauBuKwaM&t=169s",
           "verified": false
@@ -40275,7 +40344,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-01-01T18:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=2D24ts_q-4k",
           "verified": false
@@ -41063,7 +41132,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2023-10-20T19:30:43Z",
           "videoUrl": "https://www.youtube.com/watch?v=eRhgaF0r5Q0",
           "verified": true
@@ -41490,7 +41559,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-07-16T00:02:51Z",
           "videoUrl": "https://www.youtube.com/watch?v=JQPiRoQz8W8",
           "verified": false
@@ -41681,7 +41750,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-08-16T04:37:39Z",
           "videoUrl": "https://www.youtube.com/watch?v=Z3OJLhZ-cXU",
           "verified": false
@@ -41689,7 +41758,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-12-07T15:00:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=nVU-zGrumIo",
           "verified": false
@@ -41940,59 +42009,6 @@
         }
       ]
     },
-    "0cf602f5-7508-44d5-9da8-75bab66d6aff": {
-      "name": "𒐫꧅𒈙͝𒈙﷽꧅﷽ဪ",
-      "levels": [
-        {
-          "levelId": "210ae17a-e6bf-4851-91be-85501194dbf3",
-          "levelName": "Voltage (ThePurgatory)",
-          "position": 62,
-          "achievedAt": "2026-07-30T13:48:35Z",
-          "videoUrl": "https://www.youtube.com/watch?v=8BcTdzs3n9c",
-          "verified": false
-        },
-        {
-          "levelId": "56d52163-e3e2-4357-9843-29002b100e07",
-          "levelName": "NOMAD",
-          "position": 63,
-          "achievedAt": "2026-08-23T14:57:20Z",
-          "videoUrl": "https://www.youtube.com/watch?v=zverfW-kM9A",
-          "verified": false
-        },
-        {
-          "levelId": "0029b449-c191-4a9b-91a2-40a3c96037f6",
-          "levelName": "Codependence (Solo)",
-          "position": 85,
-          "achievedAt": "2025-03-12T22:24:10Z",
-          "videoUrl": "https://www.youtube.com/watch?v=mfhuuFJodP8",
-          "verified": false
-        },
-        {
-          "levelId": "fe68a17e-503f-4d9c-bec0-fde6bd847a69",
-          "levelName": "Make Paul Dance",
-          "position": 92,
-          "achievedAt": "2026-08-31T15:57:55Z",
-          "videoUrl": "https://www.youtube.com/watch?v=hzGT6mZT5w8",
-          "verified": false
-        },
-        {
-          "levelId": "03bbc794-51e3-4ad7-8c13-28070b97c9e9",
-          "levelName": "Viprin UFO",
-          "position": 127,
-          "achievedAt": "2025-07-05T19:41:14Z",
-          "videoUrl": "https://www.youtube.com/watch?v=zscQwJ0hIYg",
-          "verified": false
-        },
-        {
-          "levelId": "d53edfd9-3a71-48f4-8c44-862cd83fccf3",
-          "levelName": "Checked Steam",
-          "position": 135,
-          "achievedAt": "2024-10-21T20:14:37Z",
-          "videoUrl": "https://www.youtube.com/watch?v=rtH35JCU3ys",
-          "verified": false
-        }
-      ]
-    },
     "3ac6f971-d192-483a-bc41-a4f5f0185095": {
       "name": "Rooski",
       "levels": [
@@ -42049,7 +42065,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-11-02T13:17:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=d9uo2wjdi3E",
           "verified": false
@@ -42442,7 +42458,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-08-25T20:32:56Z",
           "videoUrl": "https://www.youtube.com/watch?v=gPp1yuMUq7g",
           "verified": false
@@ -42500,7 +42516,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-05-09T09:41:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=atczggYHo7s",
           "verified": false
@@ -42929,7 +42945,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-06-26T16:55:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=zXMqNEHNKgw",
           "verified": false
@@ -42987,7 +43003,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-08-23T06:03:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=UhLN9da4L4A",
           "verified": false
@@ -43255,7 +43271,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-02-27T04:26:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=j_QZvBAqMBI",
           "verified": false
@@ -43459,7 +43475,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-12-11T20:09:09Z",
           "videoUrl": "https://www.youtube.com/watch?v=I4giTS8TMLU&list=PLjrXw1qcrGr03egYdgpObf68SOMi5_Ubi",
           "verified": false
@@ -43629,7 +43645,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-06-25T21:52:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=-Q7Cxp0ETqo",
           "verified": false
@@ -43637,7 +43653,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-11-18T22:27:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=oc4ukX3-q6I",
           "verified": false
@@ -43931,7 +43947,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-03-22T18:17:29Z",
           "videoUrl": "https://www.youtube.com/watch?v=NSYwGLyLn7s",
           "verified": false
@@ -44421,7 +44437,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-09-25T08:31:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=USHKgC3nmP4",
           "verified": false
@@ -44738,7 +44754,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-08-14T15:59:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=e0_RdrbGcEE",
           "verified": false
@@ -44823,7 +44839,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-12-08T16:40:12Z",
           "videoUrl": "https://www.youtube.com/watch?v=ePT0cQd6QlU",
           "verified": false
@@ -44831,7 +44847,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-16T16:05:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=ASwhLcwLtV8",
           "verified": false
@@ -44900,7 +44916,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-10-03T17:08:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=r1PmgdJbobg",
           "verified": false
@@ -44908,7 +44924,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-09-21T10:30:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=_oisxiyEhdE",
           "verified": false
@@ -44990,7 +45006,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-09-08T22:47:30Z",
           "videoUrl": "https://www.youtube.com/watch?v=yjTsM7UJF6o&t=177s",
           "verified": false
@@ -45527,7 +45543,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-05-09T22:01:21Z",
           "videoUrl": "https://www.youtube.com/watch?v=nimcXq47N0w",
           "verified": false
@@ -45738,13 +45754,179 @@
         }
       ]
     },
+    "5d270957-4399-42f6-891c-355fcb406867": {
+      "name": "Tuggy",
+      "levels": [
+        {
+          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+          "levelName": "Stellar Night",
+          "position": 69,
+          "achievedAt": "2022-08-29T19:41:48Z",
+          "videoUrl": "https://youtu.be/XpBY-eMYZTE?is=B3tyElDHn5wS1Grm",
+          "verified": true
+        }
+      ]
+    },
+    "2e3a3e60-949d-44fa-a279-f712c3910502": {
+      "name": "zSquidKnight",
+      "levels": [
+        {
+          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+          "levelName": "Stellar Night",
+          "position": 69,
+          "achievedAt": "2023-08-13T22:13:51Z",
+          "videoUrl": "https://www.youtube.com/watch?v=j_3luQZLJSI&list=PLk33hsYT6emOSLJ5sPY2TtuskqoiLWlB3",
+          "verified": false
+        }
+      ]
+    },
+    "227f4eb3-cbf9-483d-b187-d37ad74c3ab1": {
+      "name": "lowercasebeef",
+      "levels": [
+        {
+          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+          "levelName": "Stellar Night",
+          "position": 69,
+          "achievedAt": "2026-06-20T00:30:59Z",
+          "videoUrl": "https://www.youtube.com/watch?v=Wfix1Q7mF6E",
+          "verified": false
+        },
+        {
+          "levelId": "80533210-51be-417f-a492-22edff194d94",
+          "levelName": "Cimmerian Shade",
+          "position": 105,
+          "achievedAt": "2026-07-12T20:01:08Z",
+          "videoUrl": "https://www.youtube.com/watch?v=xiGv3CQA3R8",
+          "verified": false
+        },
+        {
+          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
+          "levelName": "Tartarus",
+          "position": 114,
+          "achievedAt": "2025-06-01T19:56:14Z",
+          "videoUrl": "https://www.youtube.com/watch?v=pvvhvWaC0XI",
+          "verified": false
+        },
+        {
+          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
+          "levelName": "The Golden",
+          "position": 124,
+          "achievedAt": "2024-06-24T22:14:19Z",
+          "videoUrl": "https://www.youtube.com/watch?v=cuvNVL8BdH0",
+          "verified": false
+        }
+      ]
+    },
+    "0cf6541f-cbf3-447d-a085-4facf8f46eb5": {
+      "name": "nei",
+      "levels": [
+        {
+          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+          "levelName": "Stellar Night",
+          "position": 69,
+          "achievedAt": "2026-06-25T17:13:38Z",
+          "videoUrl": "https://www.youtube.com/watch?v=NeSjEp64u-A",
+          "verified": false
+        },
+        {
+          "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
+          "levelName": "Saul Goodman",
+          "position": 73,
+          "achievedAt": "2024-10-26T12:00:27Z",
+          "videoUrl": "https://www.youtube.com/watch?v=LT9Ks76FbLI",
+          "verified": false
+        },
+        {
+          "levelId": "174221f2-19ab-48b4-8a81-50733db8bd3f",
+          "levelName": "Midnight",
+          "position": 103,
+          "achievedAt": "2023-11-02T18:01:11Z",
+          "videoUrl": "https://www.youtube.com/watch?v=NhkN_a9cNi8",
+          "verified": true
+        },
+        {
+          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
+          "levelName": "Jigsaw",
+          "position": 117,
+          "achievedAt": "2024-05-04T13:33:13Z",
+          "videoUrl": "https://www.youtube.com/watch?v=n6D2Czjrdao",
+          "verified": false
+        },
+        {
+          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
+          "levelName": "Shukketsu",
+          "position": 139,
+          "achievedAt": "2022-09-10T15:23:20Z",
+          "videoUrl": "https://www.youtube.com/watch?v=3HMGLRW6QXg",
+          "verified": false
+        }
+      ]
+    },
+    "8c6b8b39-0446-4bd7-8149-e6cf5df67ade": {
+      "name": "pacsalinta",
+      "levels": [
+        {
+          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+          "levelName": "Stellar Night",
+          "position": 69,
+          "achievedAt": "2026-09-08T21:19:52Z",
+          "videoUrl": "https://www.youtube.com/watch?v=_yXOSz_jyQY&t=1s",
+          "verified": false
+        },
+        {
+          "levelId": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
+          "levelName": "Trickshot",
+          "position": 118,
+          "achievedAt": "2026-09-15T22:09:22Z",
+          "videoUrl": "https://www.youtube.com/watch?v=oMzZKAF89x4",
+          "verified": false
+        },
+        {
+          "levelId": "e8324cab-fc88-47c0-993d-87ce9de64a00",
+          "levelName": "paranoia (amplitron)",
+          "position": 148,
+          "achievedAt": "2026-04-30T18:25:21Z",
+          "videoUrl": "https://www.youtube.com/watch?v=HLuzPkdWVLY",
+          "verified": false
+        }
+      ]
+    },
+    "94f74a2c-2671-494a-a230-df20e396d61a": {
+      "name": "Billzer",
+      "levels": [
+        {
+          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+          "levelName": "Stellar Night",
+          "position": 69,
+          "achievedAt": "2026-10-15T02:21:07Z",
+          "videoUrl": "https://www.youtube.com/watch?v=ewz1iwsvpjY",
+          "verified": false
+        },
+        {
+          "levelId": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
+          "levelName": "ORDINARY",
+          "position": 98,
+          "achievedAt": "2026-03-12T01:00:06Z",
+          "videoUrl": "https://www.youtube.com/watch?v=UUC55q7LmMQ",
+          "verified": false
+        },
+        {
+          "levelId": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
+          "levelName": "Trickshot",
+          "position": 118,
+          "achievedAt": "2026-09-04T02:00:02Z",
+          "videoUrl": "https://www.youtube.com/watch?v=X8EIiCYx5KY",
+          "verified": false
+        }
+      ]
+    },
     "7a44f34d-ece9-4030-966c-7580fbf9f056": {
       "name": "Clara",
       "levels": [
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2024-10-06T02:32:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=Sbge2WtaNUk",
           "verified": false
@@ -45752,7 +45934,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-12-12T18:48:37Z",
           "videoUrl": "https://www.youtube.com/watch?v=mmitmf0af0Y",
           "verified": false
@@ -45765,7 +45947,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-01-17T01:03:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=OaKe4yj7Ydw",
           "verified": false
@@ -45794,7 +45976,7 @@
         {
           "levelId": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
           "levelName": "Deadlier Clubstep",
-          "position": 69,
+          "position": 70,
           "achievedAt": "2026-02-28T19:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=25-rXwNKjtA",
           "verified": false
@@ -45807,7 +45989,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2022-06-19T12:08:58Z",
           "videoUrl": "https://www.youtube.com/watch?v=tYbXsNkO9HE",
           "verified": true
@@ -45820,7 +46002,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2024-02-23T01:46:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=h7mmP-nwUv4",
           "verified": false
@@ -45897,7 +46079,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2024-07-08T17:14:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=unpvJ-LDhLo",
           "verified": false
@@ -45918,7 +46100,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2024-10-03T17:54:46Z",
           "videoUrl": "https://www.youtube.com/watch?v=CF-M33c9ZGw",
           "verified": false
@@ -45979,7 +46161,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-05-16T16:23:40Z",
           "videoUrl": "https://www.youtube.com/watch?v=U53dNcoTgww",
           "verified": false
@@ -46016,7 +46198,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-06-20T21:33:27Z",
           "videoUrl": "https://www.youtube.com/watch?v=YMLk6MVWkT8",
           "verified": false
@@ -46061,7 +46243,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2025-07-20T20:15:59Z",
           "videoUrl": "https://www.youtube.com/watch?v=ubxTFM2U71s",
           "verified": false
@@ -46162,7 +46344,7 @@
         {
           "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
           "levelName": "The Hallucination",
-          "position": 70,
+          "position": 71,
           "achievedAt": "2026-08-08T17:35:31Z",
           "videoUrl": "https://www.youtube.com/watch?v=N4sUUb6iOXg",
           "verified": false
@@ -46201,13 +46383,34 @@
         }
       ]
     },
+    "01821699-93e6-4c5e-b709-c150e6657919": {
+      "name": "Natsuyo",
+      "levels": [
+        {
+          "levelId": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
+          "levelName": "The Hallucination",
+          "position": 71,
+          "achievedAt": "2026-12-27T14:36:04Z",
+          "videoUrl": "https://www.youtube.com/watch?v=uXUs4o_4zdw",
+          "verified": false
+        },
+        {
+          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
+          "levelName": "Shukketsu",
+          "position": 139,
+          "achievedAt": "2025-07-12T03:31:11Z",
+          "videoUrl": "https://www.youtube.com/watch?v=VFg-6EeuSt0",
+          "verified": false
+        }
+      ]
+    },
     "7b8a402b-0c7f-4501-9f56-1aaa54970dd8": {
       "name": "Slithium",
       "levels": [
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2023-09-11T03:01:02Z",
           "videoUrl": "https://www.youtube.com/watch?v=3cTR4XUcA28",
           "verified": true
@@ -46215,7 +46418,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-07-16T22:33:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=1qUQccpP9mA",
           "verified": false
@@ -46244,7 +46447,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2024-12-28T06:45:33Z",
           "videoUrl": "https://www.youtube.com/watch?v=P14zhASZiek",
           "verified": false
@@ -46281,7 +46484,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-04-11T23:43:10Z",
           "videoUrl": "https://drive.google.com/file/d/1HFurG95pw7u5aRsBeh48mGeskG4Pz4Oi",
           "verified": false
@@ -46326,7 +46529,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-05-25T05:21:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=sCH2Ymfa2e4",
           "verified": false
@@ -46347,7 +46550,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2025-06-23T15:00:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=G9vHVluQETY",
           "verified": false
@@ -46368,7 +46571,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-01-06T04:50:03Z",
           "videoUrl": "https://www.youtube.com/watch?v=bttKyOXWDbE",
           "verified": false
@@ -46413,7 +46616,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-01-15T20:31:02Z",
           "videoUrl": "https://www.youtube.com/watch?v=kndBDSWM1VU",
           "verified": false
@@ -46514,7 +46717,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-01-24T22:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=muR_DGJsYrw",
           "verified": false
@@ -46607,7 +46810,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-03-08T17:57:24Z",
           "videoUrl": "https://www.youtube.com/watch?v=3Qjf_w_DDSc",
           "verified": false
@@ -46636,7 +46839,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-03-26T13:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=CAT0hFY3uHQ",
           "verified": false
@@ -46665,7 +46868,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-07-01T22:22:25Z",
           "videoUrl": "https://www.youtube.com/watch?v=PRF5FrgnjyE",
           "verified": false
@@ -46702,7 +46905,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-08-20T05:40:36Z",
           "videoUrl": "https://www.youtube.com/watch?v=qqQen1WGujs",
           "verified": false
@@ -46747,7 +46950,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-10-03T20:40:38Z",
           "videoUrl": "https://www.youtube.com/watch?v=Q2s3nJ5K3EA",
           "verified": false
@@ -46808,7 +47011,7 @@
         {
           "levelId": "146c9eed-2b47-483c-93a2-6b336adea84a",
           "levelName": "COMBUSTION",
-          "position": 71,
+          "position": 72,
           "achievedAt": "2026-11-27T20:00:07Z",
           "videoUrl": "https://www.youtube.com/watch?v=7dnfCQjlQLE",
           "verified": false
@@ -46816,7 +47019,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-08-28T21:00:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=IM8H8p_jC1A",
           "verified": false
@@ -46853,7 +47056,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2023-05-03T04:45:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=hjs5PjUaw9k",
           "verified": true
@@ -46866,7 +47069,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-02-10T20:14:58Z",
           "videoUrl": "https://www.youtube.com/watch?v=9OrjvVLXyiY",
           "verified": false
@@ -46927,7 +47130,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-10-12T11:00:23Z",
           "videoUrl": "https://www.youtube.com/watch?v=taNiSIluf-c",
           "verified": false
@@ -46998,58 +47201,13 @@
         }
       ]
     },
-    "0cf6541f-cbf3-447d-a085-4facf8f46eb5": {
-      "name": "nei",
-      "levels": [
-        {
-          "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
-          "levelName": "Saul Goodman",
-          "position": 72,
-          "achievedAt": "2024-10-26T12:00:27Z",
-          "videoUrl": "https://www.youtube.com/watch?v=LT9Ks76FbLI",
-          "verified": false
-        },
-        {
-          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-          "levelName": "Stellar Night",
-          "position": 74,
-          "achievedAt": "2026-06-25T17:13:38Z",
-          "videoUrl": "https://www.youtube.com/watch?v=NeSjEp64u-A",
-          "verified": false
-        },
-        {
-          "levelId": "174221f2-19ab-48b4-8a81-50733db8bd3f",
-          "levelName": "Midnight",
-          "position": 103,
-          "achievedAt": "2023-11-02T18:01:11Z",
-          "videoUrl": "https://www.youtube.com/watch?v=NhkN_a9cNi8",
-          "verified": true
-        },
-        {
-          "levelId": "ab157b89-82de-436e-817a-24e4ad8a38ba",
-          "levelName": "Jigsaw",
-          "position": 117,
-          "achievedAt": "2024-05-04T13:33:13Z",
-          "videoUrl": "https://www.youtube.com/watch?v=n6D2Czjrdao",
-          "verified": false
-        },
-        {
-          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
-          "levelName": "Shukketsu",
-          "position": 139,
-          "achievedAt": "2022-09-10T15:23:20Z",
-          "videoUrl": "https://www.youtube.com/watch?v=3HMGLRW6QXg",
-          "verified": false
-        }
-      ]
-    },
     "2b65099e-17ad-4977-b8ab-a53b07286696": {
       "name": "LHenrique",
       "levels": [
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2024-10-27T21:30:05Z",
           "videoUrl": "https://www.youtube.com/watch?v=xqjczt-_dpU",
           "verified": false
@@ -47110,7 +47268,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-02-23T01:05:16Z",
           "videoUrl": "https://www.youtube.com/watch?v=e7yRSg8uwVQ",
           "verified": false
@@ -47203,7 +47361,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-04-03T15:49:57Z",
           "videoUrl": "https://www.youtube.com/watch?v=wHjFQQPKRnA",
           "verified": false
@@ -47224,7 +47382,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2025-11-01T20:52:32Z",
           "videoUrl": "https://www.youtube.com/watch?v=UHSie6cHYCY",
           "verified": false
@@ -47261,7 +47419,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-01-07T10:17:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=rpiCmXosN70",
           "verified": false
@@ -47306,7 +47464,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-02-24T05:21:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=KQb6Q0P1mNs",
           "verified": false
@@ -47335,7 +47493,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-03-05T03:35:10Z",
           "videoUrl": "https://www.youtube.com/watch?v=FfEKPB2dcUg",
           "verified": false
@@ -47404,7 +47562,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-03-28T11:18:23Z",
           "videoUrl": "https://www.youtube.com/watch?v=IDdNafGm1h8",
           "verified": false
@@ -47425,7 +47583,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-04-05T19:35:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=lm-FdVDZYxs",
           "verified": false
@@ -47478,7 +47636,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-04-17T02:09:09Z",
           "videoUrl": "https://www.youtube.com/watch?v=sLyddHoEAaw",
           "verified": false
@@ -47491,7 +47649,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-04-19T19:33:14Z",
           "videoUrl": "https://www.youtube.com/watch?v=iwtqUCOjAM8",
           "verified": false
@@ -47520,7 +47678,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-05-15T02:38:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=VvTXMKar6eE",
           "verified": false
@@ -47541,7 +47699,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-06-11T19:02:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=F3CRG5zDYDc",
           "verified": false
@@ -47594,7 +47752,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-06-23T09:08:42Z",
           "videoUrl": "https://www.youtube.com/watch?v=kJ-FUBNEhr8",
           "verified": false
@@ -47655,7 +47813,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-07-01T18:03:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=mT_ZwYmyqxU",
           "verified": false
@@ -47724,7 +47882,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-07-13T17:03:26Z",
           "videoUrl": "https://www.youtube.com/watch?v=7mHizEYzgBY",
           "verified": false
@@ -47753,7 +47911,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-07-24T16:00:06Z",
           "videoUrl": "https://www.youtube.com/watch?v=4bfObDbMwO4",
           "verified": false
@@ -47766,7 +47924,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-08-12T08:40:15Z",
           "videoUrl": "https://www.youtube.com/watch?v=y6tvop9GeEg",
           "verified": false
@@ -47795,7 +47953,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-08-22T04:30:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=yb5nnfBVEdI",
           "verified": false
@@ -47848,7 +48006,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-09-24T22:32:38Z",
           "videoUrl": "https://www.youtube.com/watch?v=XTNPaVRj0ao",
           "verified": false
@@ -47917,7 +48075,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-10-11T01:16:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=zUOZ7hN9KeI",
           "verified": false
@@ -47930,7 +48088,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-10-11T13:42:48Z",
           "videoUrl": "https://www.youtube.com/watch?v=F8eZ3mhn37A",
           "verified": false
@@ -47975,7 +48133,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-06T13:46:53Z",
           "videoUrl": "https://www.youtube.com/watch?v=KUy5xu031uA",
           "verified": false
@@ -47996,7 +48154,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-06T16:40:00Z",
           "videoUrl": "https://www.youtube.com/watch?v=pM4UkjpviFY",
           "verified": false
@@ -48033,7 +48191,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-23T05:06:18Z",
           "videoUrl": "https://www.youtube.com/watch?v=B0_8hx2AZZU",
           "verified": false
@@ -48078,7 +48236,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-11-24T00:13:17Z",
           "videoUrl": "https://www.youtube.com/watch?v=cqvk0VG0PJs",
           "verified": false
@@ -48107,7 +48265,7 @@
         {
           "levelId": "b2252317-dcf2-432d-ba36-59642218803c",
           "levelName": "Saul Goodman",
-          "position": 72,
+          "position": 73,
           "achievedAt": "2026-12-03T04:19:54Z",
           "videoUrl": "https://www.youtube.com/watch?v=_2Wqc5ylhog",
           "verified": false
@@ -48144,7 +48302,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-07-05T03:26:13Z",
           "videoUrl": "https://www.youtube.com/watch?v=_utShWePouY",
           "verified": false
@@ -48165,7 +48323,7 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-09-15T01:59:52Z",
           "videoUrl": "https://www.youtube.com/watch?v=Pb20kodDdL8",
           "verified": false
@@ -48186,130 +48344,9 @@
         {
           "levelId": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
           "levelName": "BRITNEY NO SCLEARS",
-          "position": 73,
+          "position": 74,
           "achievedAt": "2026-10-10T23:45:49Z",
           "videoUrl": "https://www.youtube.com/watch?v=64ldHwWOUZo",
-          "verified": false
-        }
-      ]
-    },
-    "5d270957-4399-42f6-891c-355fcb406867": {
-      "name": "Tuggy",
-      "levels": [
-        {
-          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-          "levelName": "Stellar Night",
-          "position": 74,
-          "achievedAt": "2022-08-29T19:41:48Z",
-          "videoUrl": "https://youtu.be/XpBY-eMYZTE?is=B3tyElDHn5wS1Grm",
-          "verified": true
-        }
-      ]
-    },
-    "2e3a3e60-949d-44fa-a279-f712c3910502": {
-      "name": "zSquidKnight",
-      "levels": [
-        {
-          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-          "levelName": "Stellar Night",
-          "position": 74,
-          "achievedAt": "2023-08-13T22:13:51Z",
-          "videoUrl": "https://www.youtube.com/watch?v=j_3luQZLJSI&list=PLk33hsYT6emOSLJ5sPY2TtuskqoiLWlB3",
-          "verified": false
-        }
-      ]
-    },
-    "227f4eb3-cbf9-483d-b187-d37ad74c3ab1": {
-      "name": "lowercasebeef",
-      "levels": [
-        {
-          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-          "levelName": "Stellar Night",
-          "position": 74,
-          "achievedAt": "2026-06-20T00:30:59Z",
-          "videoUrl": "https://www.youtube.com/watch?v=Wfix1Q7mF6E",
-          "verified": false
-        },
-        {
-          "levelId": "80533210-51be-417f-a492-22edff194d94",
-          "levelName": "Cimmerian Shade",
-          "position": 105,
-          "achievedAt": "2026-07-12T20:01:08Z",
-          "videoUrl": "https://www.youtube.com/watch?v=xiGv3CQA3R8",
-          "verified": false
-        },
-        {
-          "levelId": "dee17e9e-bdfb-4183-a18b-894f24df5edf",
-          "levelName": "Tartarus",
-          "position": 114,
-          "achievedAt": "2025-06-01T19:56:14Z",
-          "videoUrl": "https://www.youtube.com/watch?v=pvvhvWaC0XI",
-          "verified": false
-        },
-        {
-          "levelId": "0c48d5ac-3c9b-42d1-af39-1b6806c8ef7b",
-          "levelName": "The Golden",
-          "position": 124,
-          "achievedAt": "2024-06-24T22:14:19Z",
-          "videoUrl": "https://www.youtube.com/watch?v=cuvNVL8BdH0",
-          "verified": false
-        }
-      ]
-    },
-    "8c6b8b39-0446-4bd7-8149-e6cf5df67ade": {
-      "name": "pacsalinta",
-      "levels": [
-        {
-          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-          "levelName": "Stellar Night",
-          "position": 74,
-          "achievedAt": "2026-09-08T21:19:52Z",
-          "videoUrl": "https://www.youtube.com/watch?v=_yXOSz_jyQY&t=1s",
-          "verified": false
-        },
-        {
-          "levelId": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
-          "levelName": "Trickshot",
-          "position": 118,
-          "achievedAt": "2026-09-15T22:09:22Z",
-          "videoUrl": "https://www.youtube.com/watch?v=oMzZKAF89x4",
-          "verified": false
-        },
-        {
-          "levelId": "e8324cab-fc88-47c0-993d-87ce9de64a00",
-          "levelName": "paranoia (amplitron)",
-          "position": 148,
-          "achievedAt": "2026-04-30T18:25:21Z",
-          "videoUrl": "https://www.youtube.com/watch?v=HLuzPkdWVLY",
-          "verified": false
-        }
-      ]
-    },
-    "94f74a2c-2671-494a-a230-df20e396d61a": {
-      "name": "Billzer",
-      "levels": [
-        {
-          "levelId": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-          "levelName": "Stellar Night",
-          "position": 74,
-          "achievedAt": "2026-10-15T02:21:07Z",
-          "videoUrl": "https://www.youtube.com/watch?v=ewz1iwsvpjY",
-          "verified": false
-        },
-        {
-          "levelId": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
-          "levelName": "ORDINARY",
-          "position": 98,
-          "achievedAt": "2026-03-12T01:00:06Z",
-          "videoUrl": "https://www.youtube.com/watch?v=UUC55q7LmMQ",
-          "verified": false
-        },
-        {
-          "levelId": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
-          "levelName": "Trickshot",
-          "position": 118,
-          "achievedAt": "2026-09-04T02:00:02Z",
-          "videoUrl": "https://www.youtube.com/watch?v=X8EIiCYx5KY",
           "verified": false
         }
       ]
@@ -70776,7 +70813,7 @@
       ]
     },
     "fdf30062-85a0-49a7-91fa-104c395c735d": {
-      "name": "Shyzuu",
+      "name": "YzuuSh",
       "levels": [
         {
           "levelId": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
@@ -71412,19 +71449,6 @@
           "position": 141,
           "achievedAt": "2026-08-18T19:50:19Z",
           "videoUrl": "https://www.youtube.com/watch?v=qsLwWmVBaSw",
-          "verified": false
-        }
-      ]
-    },
-    "01821699-93e6-4c5e-b709-c150e6657919": {
-      "name": "Natsuyo",
-      "levels": [
-        {
-          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
-          "levelName": "Shukketsu",
-          "position": 139,
-          "achievedAt": "2025-07-12T03:31:11Z",
-          "videoUrl": "https://www.youtube.com/watch?v=VFg-6EeuSt0",
           "verified": false
         }
       ]
