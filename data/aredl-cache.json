@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:52:53.328Z",
+  "generatedAt": "2026-12-31T21:39:10.274Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -1415,11 +1415,6 @@
           "global_name": "skub"
         },
         {
-          "id": "c42118e9-2c23-4886-a36d-efe8f5807ccb",
-          "username": "903c4dafc",
-          "global_name": "PiksC"
-        },
-        {
           "id": "c5ccc982-e1d4-45a3-8a86-b02bc77491dd",
           "username": "1a7c354ac",
           "global_name": "Aelula"
@@ -1468,6 +1463,11 @@
           "id": "df27af7b-e320-47d3-8b0a-e4557a4f05c0",
           "username": "ec5f043f5",
           "global_name": "DreamTide"
+        },
+        {
+          "id": "df662c50-1dc9-4786-8e35-a6325e858f8b",
+          "username": "sauvojen_tuntija",
+          "global_name": "PiskC"
         },
         {
           "id": "dfd8f342-90bc-479c-9a2f-103765bc1120",
@@ -13899,7 +13899,7 @@
       "song": 493898,
       "edel_enjoyment": 64.14285714,
       "is_edel_pending": false,
-      "gddl_tier": 36.916666666666664,
+      "gddl_tier": 36.84615384615385,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "A remake of Solar Circles, with warm colours and blue highlights. Consists of unique structuring and a lot of movements on the structures. Also features Janet, the sun at the halfway point.",
@@ -17667,11 +17667,6 @@
           "global_name": "D3lteX"
         },
         {
-          "id": "4789dc47-0f7c-4acb-b1ea-2f4f5df0b380",
-          "username": "0b0a2ebf4",
-          "global_name": "RewrtTT"
-        },
-        {
           "id": "479cc1b8-08ff-49df-a974-43bbe3cb2662",
           "username": "402505b19",
           "global_name": "Axel996"
@@ -17970,6 +17965,11 @@
           "id": "de3b2754-b402-4cab-8220-21c7a43177c5",
           "username": "b72c7c108",
           "global_name": "Chaotrix"
+        },
+        {
+          "id": "df662c50-1dc9-4786-8e35-a6325e858f8b",
+          "username": "sauvojen_tuntija",
+          "global_name": "PiskC"
         },
         {
           "id": "dfa2096a-79b1-432a-a5ac-21ae7e3414ad",
@@ -20939,7 +20939,7 @@
       "song": 953530,
       "edel_enjoyment": 72.26086957,
       "is_edel_pending": false,
-      "gddl_tier": 35.625,
+      "gddl_tier": 35.55555555555556,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "Vonic's participation for Twister's #DemonTime event, where participants each made a demon of any difficulty by a certain due date. A solo top 75 that took the creator 25 days to make start to finish and only 3 days to verify. Contains energetic and high-cps gameplay with difficulty spikes in its first half while resembling a decoration seemingly inspired by TamaN's style.",
@@ -21948,7 +21948,7 @@
       "song": 638150,
       "edel_enjoyment": 74.87931034,
       "is_edel_pending": false,
-      "gddl_tier": 35,
+      "gddl_tier": 35.02439024390244,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "Legendary green and yellow jungle themed extreme that reigned as top 1 for over 100 days. Known for its extremely difficult wave sections and dark atmosphere. A remake of LMAnubis' El Dorado that very nearly didn't exist. I verified the golden lets go ",
@@ -24149,7 +24149,7 @@
       "song": null,
       "edel_enjoyment": 66.37209302,
       "is_edel_pending": false,
-      "gddl_tier": 34.857142857142854,
+      "gddl_tier": 34.86666666666667,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "Learny Kowareta inspired \"art-core\" level with a groovy breakbeat song and colorful desaturated visuals. Features a slight garden theme and is flooded with community inside jokes and memes. The gameplay itself is clicksync and fast paced, with many chokepoints throughout the level. ",
@@ -25463,7 +25463,7 @@
       "song": null,
       "edel_enjoyment": 61.88461538,
       "is_edel_pending": false,
-      "gddl_tier": 35,
+      "gddl_tier": 34.8,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "An Amplitron solo with a floral theme that features a PinkPantheress song. It focuses primarily on high CPS with an abundance of triple clicks and difficult wave bursts. Contains a notable ship at 16% and is widely considered to be second half heavy.",
@@ -25568,7 +25568,7 @@
       "song": 445475,
       "edel_enjoyment": 70.33333333,
       "is_edel_pending": false,
-      "gddl_tier": 35,
+      "gddl_tier": 34.5,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
       "description": "A megacollab with an entirely Polish creator roster notable for its muted colours, timing-based gameplay and difficult wave sections near the end. Much of the difficulty also lies in the first half, and contains the occasional fixed hitbox here and there.",
