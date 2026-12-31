@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:48:53.952Z",
+  "generatedAt": "2026-12-31T23:03:53.480Z",
   "players": {
     "07b9abc9-2273-47bf-b462-22c2b2b213ee": {
       "name": "Doggie",
@@ -24954,7 +24954,7 @@
           "levelName": "walter white",
           "position": 90,
           "achievedAt": "2026-12-16T00:40:30Z",
-          "videoUrl": "https://www.youtube.com/watch?v=C5-0XE_Dutg",
+          "videoUrl": "https://www.youtube.com/watch?v=iMhsGytDe4M",
           "verified": false
         },
         {
@@ -31928,7 +31928,7 @@
           "levelName": "Slaughterhouse ",
           "position": 40,
           "achievedAt": "2026-12-23T01:14:35Z",
-          "videoUrl": "https://www.youtube.com/watch?v=JFX5-LCv3Do",
+          "videoUrl": "https://www.youtube.com/watch?v=QwUSsX7ESbo",
           "verified": false
         },
         {
@@ -49587,11 +49587,27 @@
           "verified": false
         },
         {
+          "levelId": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
+          "levelName": "Solar Flare",
+          "position": 81,
+          "achievedAt": "2026-12-23T22:36:03Z",
+          "videoUrl": "https://www.youtube.com/watch?v=BUGK9ny0zv8",
+          "verified": false
+        },
+        {
           "levelId": "20c0ea80-99d8-4474-87c8-2bd814a1ea73",
           "levelName": "UNKNOWN",
           "position": 136,
           "achievedAt": "2026-09-06T05:57:38Z",
           "videoUrl": "https://www.youtube.com/watch?v=dgIa8WwQDpk",
+          "verified": false
+        },
+        {
+          "levelId": "c28f68fa-f20c-40ed-a2fc-d3ac7e4634cc",
+          "levelName": "Shukketsu",
+          "position": 139,
+          "achievedAt": "2026-12-21T19:00:09Z",
+          "videoUrl": "https://www.youtube.com/watch?v=_eBRo6Zb2Is",
           "verified": false
         }
       ]
