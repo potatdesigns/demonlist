@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:29:25.389Z",
+  "generatedAt": "2027-01-01T07:00:31.450Z",
   "levels": {
     "94fddf8f-5edf-4db6-8ba7-9106d5b67d08": {
       "name": "Society",
@@ -2689,27 +2689,6 @@
       },
       "discoveredAt": "2026-12-31T16:10:09.371Z"
     },
-    "fc8ff1d3-9cec-4f59-9ea9-25b9f61fcd87": {
-      "name": "Starlit Stroll",
-      "position": 150,
-      "verifier": {
-        "id": "U7MM74dTXuI",
-        "url": "https://www.youtube.com/watch?v=U7MM74dTXuI",
-        "title": "[NEW TOP 75 VERIFIED] STARLIT STROLL by EnfurGD & xCork \\\\ Geometry Dash 2.2",
-        "channel": "Nocta XI",
-        "viewCount": 34092,
-        "viewsCheckedAt": "2027-01-01T01:29:24.661Z"
-      },
-      "showcase": {
-        "id": "sKs_tfeTXHo",
-        "url": "https://www.youtube.com/watch?v=sKs_tfeTXHo",
-        "title": "【4K】\"Starlit Stroll\" by Enfur & More (Extreme Demon) | GD 2.2",
-        "channel": "zof",
-        "viewCount": 21276,
-        "viewsCheckedAt": "2027-01-01T01:29:24.661Z"
-      },
-      "discoveredAt": "2026-12-31T16:10:09.371Z"
-    },
     "51200df7-7a51-455c-b2c8-25cc6f6f0114": {
       "name": "NervHell",
       "position": 59,
@@ -3150,12 +3129,33 @@
         "viewsCheckedAt": "2027-01-01T01:29:24.661Z"
       },
       "discoveredAt": "2026-12-31T16:10:09.371Z"
+    },
+    "0f466e33-c430-47c6-ad43-7ccfeb6757cb": {
+      "name": "GRAPH PAPER X",
+      "position": 124,
+      "verifier": {
+        "id": "PAn5x4Rgasg",
+        "url": "https://www.youtube.com/watch?v=PAn5x4Rgasg",
+        "title": "Graph Paper X Verification | New Hardest",
+        "channel": "BreadDemon",
+        "viewCount": 2590,
+        "viewsCheckedAt": "2027-01-01T07:00:31.450Z"
+      },
+      "showcase": {
+        "id": "3h8lyl5hE7I",
+        "url": "https://www.youtube.com/watch?v=3h8lyl5hE7I",
+        "title": "【4K】 \"GRAPH PAPER X\" by overfishing | Geometry Dash 2.2",
+        "channel": "Newly Rated Extremes",
+        "viewCount": 72,
+        "viewsCheckedAt": "2027-01-01T07:00:31.450Z"
+      },
+      "discoveredAt": "2027-01-01T07:00:31.450Z"
     }
   },
   "channelIndex": {
     "UCZwP1iUQiAKYQp5w-9mJb_w": {
       "name": "Nexus",
-      "newestVideoId": "pSgtrijO5tc",
+      "newestVideoId": "oZH2XCMvXIU",
       "oldestPageToken": null,
       "backfillDone": true,
       "videos": {
@@ -33541,12 +33541,22 @@
           ],
           "description": "Level: HelioPOSSIBLE by KazaGD\nID: 139861912\nSong: Bee Hunter - Apoplexy",
           "checkedAt": "2026-12-31T16:09:26.208Z"
+        },
+        "oZH2XCMvXIU": {
+          "title": "\"Cogwork\" by EliziumTeam // Full Showcase",
+          "channel": "Nexus [GD]",
+          "viewCount": 45001,
+          "levelIds": [
+            "154934235"
+          ],
+          "description": "Happy New Year everyone!\n\nHosted by Tenermul, iten47\n\nLevel: Cogwork by EliziumTeam\nID: 154934235\n\nCreators: Ynvie, iten47, K4mel, Mittiran, LKerle, OUH, R7nty, kiragdmj, ReBu, Hashinoby\nMerge and Transitions by R7nty\n\nSong: Christopher Larkin - Cogwork Core",
+          "checkedAt": "2027-01-01T07:00:27.595Z"
         }
       }
     },
     "UCCj0f5y47A94_dahjTbem-A": {
       "name": "Neiro",
-      "newestVideoId": "3jdl3W_FP6I",
+      "newestVideoId": "eL-16mG1RMw",
       "oldestPageToken": null,
       "backfillDone": true,
       "videos": {
@@ -59151,6 +59161,16 @@
             "151778326"
           ],
           "checkedAt": "2026-12-30T15:54:55.042Z"
+        },
+        "eL-16mG1RMw": {
+          "title": "The Last Video of 2026",
+          "channel": "Neiro",
+          "viewCount": 6087,
+          "levelIds": [
+            "1381223",
+            "154301921"
+          ],
+          "checkedAt": "2027-01-01T07:00:28.413Z"
         }
       }
     },
@@ -107508,7 +107528,7 @@
     },
     "UClz5PjabyNVXnb0UsoQn0cw": {
       "name": "Newly Rated Extremes",
-      "newestVideoId": "eSiuBl0fRQY",
+      "newestVideoId": "UZUeVb7J5jU",
       "oldestPageToken": null,
       "backfillDone": true,
       "videos": {
@@ -116558,6 +116578,16 @@
             "805318"
           ],
           "checkedAt": "2026-12-31T16:09:28.784Z"
+        },
+        "UZUeVb7J5jU": {
+          "title": "【4K】 \"DIODE\" by amberette | Geometry Dash 2.2",
+          "channel": "Newly Rated Extremes",
+          "viewCount": 386,
+          "levelIds": [
+            "115129588",
+            "658059"
+          ],
+          "checkedAt": "2027-01-01T07:00:30.482Z"
         }
       }
     },
