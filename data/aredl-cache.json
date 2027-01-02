@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:39:21.347Z",
+  "generatedAt": "2027-01-02T00:23:14.456Z",
   "levels": [
     {
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
@@ -83,8 +83,8 @@
         }
       ],
       "song": 482872,
-      "edel_enjoyment": null,
-      "is_edel_pending": false,
+      "edel_enjoyment": 10,
+      "is_edel_pending": true,
       "gddl_tier": 39,
       "nlw_tier": null,
       "nlw_tier_estimate": null,
